@@ -1,6 +1,6 @@
 # [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
 
-[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md)
+[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md) · [Mentions & Credits](../MENTIONS.md)
 
 > freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
 

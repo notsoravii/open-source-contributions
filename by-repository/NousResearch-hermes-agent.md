@@ -1,6 +1,6 @@
 # [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
-[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md)
+[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md) · [Mentions & Credits](../MENTIONS.md)
 
 > The agent that grows with you
 
@@ -13,6 +13,18 @@
 | **License** | See repo |
 | **Pull Requests** | **4** (0 merged, 1 landed on `main`, 3 open, 0 closed unmerged) |
 | **Total Diff** | `+204 / -5` across 9 file changes |
+
+---
+
+## Maintainer Mentions & Upstream Credits
+
+| Date | By | Reference | Status | Quote / Note |
+| :---: | :--- | :--- | :---: | :--- |
+| 2026-12-28 | `@teknium1` | [fix(desktop): HTML previews fill the panel in medium windows and on phones, and open from Overview in the Webapp (#178029)](https://github.com/NousResearch/hermes-agent/pull/178029) ([`6a52c0a7`](https://github.com/NousResearch/hermes-agent/commit/6a52c0a7f41994317f8b7bbbbe47b372b2dc30df)) | MERGED | **Credit** — Salvage of #176663 by @notsoravii |
+| 2026-12-28 | `@teknium1` | [Closing thank-you on PR #176663](https://github.com/NousResearch/hermes-agent/pull/176663#issuecomment-8147819154) | CLOSED (landed via #178029) | Thank you @notsoravii. Your change is now on main as part of #178029 (merged as 6a52c0a7f4), with your commits and authorship kept: the HTML preview shows in windows and phones narrower than 1024px. |
+| 2026-12-29 | `@teknium1` | [Maintainer review on PR #176661 (past-chat search row title & icon)](https://github.com/NousResearch/hermes-agent/pull/176661#pullrequestreview-6549283022) | OPEN (keep_open) | Verdict: `keep_open`, `salvageability=high` — "Thanks for covering both the direct and bridged search rows. The mismatch remains on current main..." |
+| 2026-12-26 | `@Jtporter9` | [Contributor thank-you & E2E collaboration on PR #176663](https://github.com/NousResearch/hermes-agent/pull/176663#issuecomment-8087595279) | CLOSED (landed via #178029) | Thank you, @notsoravii, I greatly appreciate it! Great work on this fix: it's a small, clean rule that solves the problem right where it happens. Thanks for adding the test so quickly, and for the co-author credit. |
+| 2026-12-26 | `@whyyagswhy` | [Independent VERIFIED reviews on all 4 PRs (#176660, #176661, #176663, #176664)](https://github.com/NousResearch/hermes-agent/pull/176660#issuecomment-8084682152) | VERIFIED (4/4) | `VERIFIED` on all four PRs (`#176660` at `0b51aadf`, `#176661` at `fb1c41ce`, `#176663` at `09e61d2a`, `#176664` at `accb2754`) — tests, lint, typecheck, checks, and health passing, with new cases failing on `main`. |
 
 ---
 

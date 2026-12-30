@@ -1,6 +1,6 @@
 # Detailed Open-Source Pull Request Log
 
-[← Back to README](README.md) · [Machine-Readable Data](data/contributions.json)
+[← Back to README](README.md) · [Mentions & Credits](MENTIONS.md) · [Machine-Readable Data](data/contributions.json)
 
 Complete, detailed log of all **21 external public pull requests** authored by [@notsoravii](https://github.com/notsoravii) as of **2026-12-30**.
 
@@ -14,11 +14,11 @@ Complete, detailed log of all **21 external public pull requests** authored by [
 
 ## Third-Party Upstream Pull Requests
 
-> **16 PRs** across **7 repositories** (combined **1,092,876 stars**): **2 merged directly**, **3 landed on `main` with author/co-author credit**, **5 open**, **6 closed unmerged**.
+> **16 PRs** across **7 repositories** (combined **1,092,876 stars**): **2 merged directly**, **4 landed on `main` with author/co-author credit**, **5 open**, **5 closed unmerged**.
 
 ### [garrytan/gstack#5886](https://github.com/garrytan/gstack/pull/5886) — Warn when a declared test dependency can never select a test (#5377)
 
-![Closed](https://img.shields.io/badge/Closed-6e7781?style=flat-square&logo=github) · **Enhancement** · **Pregate / CLI**
+![Landed on main](https://img.shields.io/badge/Landed_on_main-2ea44f?style=flat-square&logo=git) · **Enhancement** · **Pregate / CLI**
 
 **Opened:** 2026-12-26 · **Closed:** 2026-12-26 · **Updated:** 2026-12-26
 
@@ -28,7 +28,7 @@ Complete, detailed log of all **21 external public pull requests** authored by [
 
 **Testing / Verification:** Added test coverage in `test/pregate-selection.test.ts`, docs update in `docs/pregate.md`, and changelog fragment.
 
-**Status & Maintainer Notes:** Self-closed shortly after opening. Maintainer bot `@capy-ai` later commented that the work was useful and confirmed the validation gap still existed on `main`.
+**Status & Maintainer Notes:** Self-closed shortly after opening, then referenced in [#5904](https://github.com/garrytan/gstack/pull/5904) for handling imported helpers properly. Rebuilt and merged onto `main` by `@garrytan` in [#5965](https://github.com/garrytan/gstack/pull/5965) (commit [`217199ec`](https://github.com/garrytan/gstack/commit/217199ec0b7544a9524b9271c1b0d58a5421d6f9)) with `Co-authored-by: notsoravii`.
 
 <details>
 <summary>Files changed (5)</summary>
@@ -57,7 +57,7 @@ Complete, detailed log of all **21 external public pull requests** authored by [
 
 **Testing / Verification:** Compiled `browse` and verified live against a daemon on Windows 11 with `HTTPS_PROXY=ftp://proxy.corp:21`; added `browse/test/proxy-env.test.ts` cases.
 
-**Status & Maintainer Notes:** Landed on `main` via [#5906](https://github.com/garrytan/gstack/pull/5906) with `@notsoravii` credited as co-author, verified against a real system proxy on both macOS and Windows.
+**Status & Maintainer Notes:** Rebuilt and merged onto `main` by `@garrytan` in [#5906](https://github.com/garrytan/gstack/pull/5906) (commit [`7625229f`](https://github.com/garrytan/gstack/commit/7625229f53fcb9145dbca51843e0d091391c6c25)) with `Co-authored-by: notsoravii` ("Found by @notsoravii in #5885 and reported in #3454"). Also credited on issue [#3454](https://github.com/garrytan/gstack/issues/3454#issuecomment-8095404321).
 
 <details>
 <summary>Files changed (5)</summary>
@@ -86,7 +86,7 @@ Complete, detailed log of all **21 external public pull requests** authored by [
 
 **Testing / Verification:** Compiled `browse` and verified live on Windows 11 against a running daemon. Independent contributor `@Barack-zero-to-one` confirmed all 6 proxy setups cleared cleanly (vs. 1/6 on `main`).
 
-**Status & Maintainer Notes:** Rebuilt and landed on `main` with credit in [#5983](https://github.com/garrytan/gstack/pull/5983) (commit [`8399c65`](https://github.com/garrytan/gstack/commit/8399c6519f47713465f3589ecdb317eb859188c1)). Closed by `@notsoravii` after landing.
+**Status & Maintainer Notes:** Rebuilt by `@garrytan` in [#5967](https://github.com/garrytan/gstack/pull/5967) and landed on `main` in [#5983](https://github.com/garrytan/gstack/pull/5983) (commit [`8399c651`](https://github.com/garrytan/gstack/commit/8399c6519f47713465f3589ecdb317eb859188c1)) with `Co-authored-by: notsoravii`. Also credited on issue [#3456](https://github.com/garrytan/gstack/issues/3456#issuecomment-8175153555).
 
 <details>
 <summary>Files changed (5)</summary>

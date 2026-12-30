@@ -1,6 +1,6 @@
 # [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)
 
-[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md)
+[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md) · [Mentions & Credits](../MENTIONS.md)
 
 > 🙌 OpenHands: AI-Driven Development
 

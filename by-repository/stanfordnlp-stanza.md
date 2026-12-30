@@ -1,6 +1,6 @@
 # [stanfordnlp/stanza](https://github.com/stanfordnlp/stanza)
 
-[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md)
+[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md) · [Mentions & Credits](../MENTIONS.md)
 
 > Stanford NLP Python library for tokenization, sentence segmentation, NER, and parsing of many human languages
 

@@ -1,6 +1,6 @@
 # [google/zx](https://github.com/google/zx)
 
-[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md)
+[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md) · [Mentions & Credits](../MENTIONS.md)
 
 > A tool for writing better scripts
 

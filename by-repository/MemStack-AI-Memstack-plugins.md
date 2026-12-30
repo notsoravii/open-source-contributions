@@ -1,6 +1,6 @@
 # [MemStack-AI/Memstack-plugins](https://github.com/MemStack-AI/Memstack-plugins)
 
-[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md)
+[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md) · [Mentions & Credits](../MENTIONS.md)
 
 > Open-source repository.
 

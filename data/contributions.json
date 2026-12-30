@@ -7,9 +7,9 @@
       "repositories": 8,
       "combinedStars": 1092877,
       "merged": 7,
-      "landedUpstream": 3,
+      "landedUpstream": 4,
       "open": 5,
-      "closedUnmerged": 6,
+      "closedUnmerged": 5,
       "githubMerged": 7,
       "githubOpen": 5,
       "githubClosed": 9,
@@ -23,9 +23,9 @@
       "repositories": 7,
       "combinedStars": 1092876,
       "merged": 2,
-      "landedUpstream": 3,
+      "landedUpstream": 4,
       "open": 5,
-      "closedUnmerged": 6,
+      "closedUnmerged": 5,
       "githubMerged": 2,
       "githubOpen": 5,
       "githubClosed": 9,
@@ -51,6 +51,164 @@
       "commits": 5
     }
   },
+  "mentions": [
+    {
+      "repository": "garrytan/gstack",
+      "kind": "pr_and_commit_credit",
+      "author": "garrytan",
+      "date": "2026-12-26",
+      "title": "browse says when the system's proxy can still apply (#5906)",
+      "url": "https://github.com/garrytan/gstack/pull/5906",
+      "commitSha": "7625229f53fcb9145dbca51843e0d091391c6c25",
+      "commitUrl": "https://github.com/garrytan/gstack/commit/7625229f53fcb9145dbca51843e0d091391c6c25",
+      "relatedPR": "garrytan/gstack#5885",
+      "status": "MERGED",
+      "quote": "Found by @notsoravii in #5885 and reported in #3454; `Co-authored-by: notsoravii <286130588+notsoravii@users.noreply.github.com>`"
+    },
+    {
+      "repository": "garrytan/gstack",
+      "kind": "pr_and_commit_credit",
+      "author": "garrytan",
+      "date": "2026-12-29",
+      "title": "`gstack-pregate` runs `*.test.sh` suites and names dependency entries that select no test (#5965)",
+      "url": "https://github.com/garrytan/gstack/pull/5965",
+      "commitSha": "217199ec0b7544a9524b9271c1b0d58a5421d6f9",
+      "commitUrl": "https://github.com/garrytan/gstack/commit/217199ec0b7544a9524b9271c1b0d58a5421d6f9",
+      "relatedPR": "garrytan/gstack#5886",
+      "status": "MERGED",
+      "quote": "Rebuilt from #5904 by @ferqis, with @notsoravii and @Barack-zero-to-one; reported in #5377 by @Markhenn and @st-h. Both new tests fail on the old code. (Co-authored-by: notsoravii)"
+    },
+    {
+      "repository": "garrytan/gstack",
+      "kind": "pr_credit",
+      "author": "garrytan",
+      "date": "2026-12-29",
+      "title": "The proxy advice from `browse` names every variable to unset (#5967)",
+      "url": "https://github.com/garrytan/gstack/pull/5967",
+      "commitSha": "cf3e59d5d472bc731e80b38cf3704cf28fe1895a",
+      "commitUrl": "https://github.com/garrytan/gstack/commit/cf3e59d5d472bc731e80b38cf3704cf28fe1895a",
+      "relatedPR": "garrytan/gstack#5884",
+      "status": "CLOSED (landed via #5983)",
+      "quote": "Rebuilt from #5884 by @notsoravii, with @Barack-zero-to-one; reported in #3456. The two new tests fail on the old code."
+    },
+    {
+      "repository": "garrytan/gstack",
+      "kind": "pr_and_commit_credit",
+      "author": "garrytan",
+      "date": "2026-12-29",
+      "title": "Ten fixes from people outside the project, tested and landed together (#5983)",
+      "url": "https://github.com/garrytan/gstack/pull/5983",
+      "commitSha": "8399c6519f47713465f3589ecdb317eb859188c1",
+      "commitUrl": "https://github.com/garrytan/gstack/commit/8399c6519f47713465f3589ecdb317eb859188c1",
+      "relatedPR": "garrytan/gstack#5884",
+      "status": "MERGED",
+      "quote": "| The proxy advice from `browse` names every variable to unset | #5967 | @notsoravii, @Barack-zero-to-one (#5884, #3456) | (Co-authored-by: notsoravii)"
+    },
+    {
+      "repository": "garrytan/gstack",
+      "kind": "pr_comment_mention",
+      "author": "capy-ai[bot]",
+      "date": "2026-12-26",
+      "title": "Referenced on PR #5904 (Recognize shell test suites and warn about dead dependency mappings)",
+      "url": "https://github.com/garrytan/gstack/pull/5904#issuecomment-8102213316",
+      "commitSha": null,
+      "commitUrl": null,
+      "relatedPR": "garrytan/gstack#5886",
+      "status": "OPEN",
+      "quote": "Cited `@notsoravii's #5886` in both the 2026-12-26 and 2026-12-27 review comments on `#5904` for correctly distinguishing shared helpers imported by tests."
+    },
+    {
+      "repository": "garrytan/gstack",
+      "kind": "issue_comment_mention",
+      "author": "capy-ai[bot]",
+      "date": "2026-12-26",
+      "title": "Credited on issue #3454 (browse macOS/Windows proxy warning)",
+      "url": "https://github.com/garrytan/gstack/issues/3454#issuecomment-8095404321",
+      "commitSha": null,
+      "commitUrl": null,
+      "relatedPR": "garrytan/gstack#5885",
+      "status": "CLOSED",
+      "quote": "The second part is fixed on `main` (#5906, thanks to @notsoravii) and will be in the next release."
+    },
+    {
+      "repository": "garrytan/gstack",
+      "kind": "issue_comment_mention",
+      "author": "capy-ai[bot]",
+      "date": "2026-12-29",
+      "title": "Credited on issue #3456 (browse proxy mismatch remedy)",
+      "url": "https://github.com/garrytan/gstack/issues/3456#issuecomment-8175153555",
+      "commitSha": null,
+      "commitUrl": null,
+      "relatedPR": "garrytan/gstack#5884",
+      "status": "OPEN",
+      "quote": "Two more leftovers from this one are fixed on `main` in #5983 (8399c65)... Thank you @notsoravii and @Barack-zero-to-one."
+    },
+    {
+      "repository": "NousResearch/hermes-agent",
+      "kind": "pr_credit",
+      "author": "teknium1",
+      "date": "2026-12-28",
+      "title": "fix(desktop): HTML previews fill the panel in medium windows and on phones, and open from Overview in the Webapp (#178029)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/178029",
+      "commitSha": "6a52c0a7f41994317f8b7bbbbe47b372b2dc30df",
+      "commitUrl": "https://github.com/NousResearch/hermes-agent/commit/6a52c0a7f41994317f8b7bbbbe47b372b2dc30df",
+      "relatedPR": "NousResearch/hermes-agent#176663",
+      "status": "MERGED",
+      "quote": "**Credit** — Salvage of #176663 by @notsoravii"
+    },
+    {
+      "repository": "NousResearch/hermes-agent",
+      "kind": "pr_comment_mention",
+      "author": "teknium1",
+      "date": "2026-12-28",
+      "title": "Closing thank-you on PR #176663",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/176663#issuecomment-8147819154",
+      "commitSha": null,
+      "commitUrl": null,
+      "relatedPR": "NousResearch/hermes-agent#176663",
+      "status": "CLOSED (landed via #178029)",
+      "quote": "Thank you @notsoravii. Your change is now on main as part of #178029 (merged as 6a52c0a7f4), with your commits and authorship kept: the HTML preview shows in windows and phones narrower than 1024px."
+    },
+    {
+      "repository": "NousResearch/hermes-agent",
+      "kind": "pr_review",
+      "author": "teknium1",
+      "date": "2026-12-29",
+      "title": "Maintainer review on PR #176661 (past-chat search row title & icon)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/176661#pullrequestreview-6549283022",
+      "commitSha": null,
+      "commitUrl": null,
+      "relatedPR": "NousResearch/hermes-agent#176661",
+      "status": "OPEN (keep_open)",
+      "quote": "Verdict: `keep_open`, `salvageability=high` — \"Thanks for covering both the direct and bridged search rows. The mismatch remains on current main...\""
+    },
+    {
+      "repository": "NousResearch/hermes-agent",
+      "kind": "pr_comment_mention",
+      "author": "Jtporter9",
+      "date": "2026-12-26",
+      "title": "Contributor thank-you & E2E collaboration on PR #176663",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/176663#issuecomment-8087595279",
+      "commitSha": null,
+      "commitUrl": null,
+      "relatedPR": "NousResearch/hermes-agent#176663",
+      "status": "CLOSED (landed via #178029)",
+      "quote": "Thank you, @notsoravii, I greatly appreciate it! Great work on this fix: it's a small, clean rule that solves the problem right where it happens. Thanks for adding the test so quickly, and for the co-author credit."
+    },
+    {
+      "repository": "NousResearch/hermes-agent",
+      "kind": "pr_verification",
+      "author": "whyyagswhy",
+      "date": "2026-12-26",
+      "title": "Independent VERIFIED reviews on all 4 PRs (#176660, #176661, #176663, #176664)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/176660#issuecomment-8084682152",
+      "commitSha": null,
+      "commitUrl": null,
+      "relatedPR": "NousResearch/hermes-agent#176660, #176661, #176663, #176664",
+      "status": "VERIFIED (4/4)",
+      "quote": "`VERIFIED` on all four PRs (`#176660` at `0b51aadf`, `#176661` at `fb1c41ce`, `#176663` at `09e61d2a`, `#176664` at `accb2754`) — tests, lint, typecheck, checks, and health passing, with new cases failing on `main`."
+    }
+  ],
   "contributions": [
     {
       "key": "garrytan/gstack#5886",
@@ -75,8 +233,8 @@
       "title": "Warn when a declared test dependency can never select a test (#5377)",
       "url": "https://github.com/garrytan/gstack/pull/5886",
       "githubState": "CLOSED",
-      "outcome": "closed_unmerged",
-      "outcomeLabel": "Closed (Unmerged)",
+      "outcome": "landed_upstream",
+      "outcomeLabel": "Landed on `main` (#5965)",
       "category": "Enhancement",
       "area": "Pregate / CLI",
       "isDraft": false,
@@ -129,7 +287,7 @@
       ],
       "summary": "Adds a warning in `gstack-pregate validate` when a declared `dependencies` entry references a target that can never select a test (e.g., an unrecognized `*.test.sh` file), while keeping policy validation passing and avoiding false positives for shared helpers imported by tests. Reuses the selection import graph lazily only when an entry looks suspicious.",
       "testing": "Added test coverage in `test/pregate-selection.test.ts`, docs update in `docs/pregate.md`, and changelog fragment.",
-      "maintainerNote": "Self-closed shortly after opening. Maintainer bot `@capy-ai` later commented that the work was useful and confirmed the validation gap still existed on `main`."
+      "maintainerNote": "Self-closed shortly after opening, then referenced in [#5904](https://github.com/garrytan/gstack/pull/5904) for handling imported helpers properly. Rebuilt and merged onto `main` by `@garrytan` in [#5965](https://github.com/garrytan/gstack/pull/5965) (commit [`217199ec`](https://github.com/garrytan/gstack/commit/217199ec0b7544a9524b9271c1b0d58a5421d6f9)) with `Co-authored-by: notsoravii`."
     },
     {
       "key": "garrytan/gstack#5885",
@@ -208,7 +366,7 @@
       ],
       "summary": "Fixes the misleading proxy warning on macOS and Windows when an unusable proxy environment variable (such as `ftp://...`) is ignored. Previously it claimed \"browse connects directly\", even though Chromium only receives a direct-connection switch on Linux and still follows system proxy settings on macOS/Windows. Updated warning text, docs (`BROWSER.md`), and tests while preserving the direct wording in public-only mode.",
       "testing": "Compiled `browse` and verified live against a daemon on Windows 11 with `HTTPS_PROXY=ftp://proxy.corp:21`; added `browse/test/proxy-env.test.ts` cases.",
-      "maintainerNote": "Landed on `main` via [#5906](https://github.com/garrytan/gstack/pull/5906) with `@notsoravii` credited as co-author, verified against a real system proxy on both macOS and Windows."
+      "maintainerNote": "Rebuilt and merged onto `main` by `@garrytan` in [#5906](https://github.com/garrytan/gstack/pull/5906) (commit [`7625229f`](https://github.com/garrytan/gstack/commit/7625229f53fcb9145dbca51843e0d091391c6c25)) with `Co-authored-by: notsoravii` (\"Found by @notsoravii in #5885 and reported in #3454\"). Also credited on issue [#3454](https://github.com/garrytan/gstack/issues/3454#issuecomment-8095404321)."
     },
     {
       "key": "garrytan/gstack#5884",
@@ -287,7 +445,7 @@
       ],
       "summary": "Fixes proxy-mismatch refusal advice on macOS and Windows to list every set proxy variable to unset instead of only the highest-precedence variable (which previously caused users to hit a second refusal after unsetting just one). Also ensures unsupported schemes written without slashes (e.g., `socks4:bob:pw@host:1080`) trigger the unsupported-scheme warning instead of being parsed as `http://`.",
       "testing": "Compiled `browse` and verified live on Windows 11 against a running daemon. Independent contributor `@Barack-zero-to-one` confirmed all 6 proxy setups cleared cleanly (vs. 1/6 on `main`).",
-      "maintainerNote": "Rebuilt and landed on `main` with credit in [#5983](https://github.com/garrytan/gstack/pull/5983) (commit [`8399c65`](https://github.com/garrytan/gstack/commit/8399c6519f47713465f3589ecdb317eb859188c1)). Closed by `@notsoravii` after landing."
+      "maintainerNote": "Rebuilt by `@garrytan` in [#5967](https://github.com/garrytan/gstack/pull/5967) and landed on `main` in [#5983](https://github.com/garrytan/gstack/pull/5983) (commit [`8399c651`](https://github.com/garrytan/gstack/commit/8399c6519f47713465f3589ecdb317eb859188c1)) with `Co-authored-by: notsoravii`. Also credited on issue [#3456](https://github.com/garrytan/gstack/issues/3456#issuecomment-8175153555)."
     },
     {
       "key": "NousResearch/hermes-agent#176664",

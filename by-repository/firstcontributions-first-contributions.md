@@ -1,6 +1,6 @@
 # [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions)
 
-[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md)
+[← Back to README](../README.md) · [All PR Details](../CONTRIBUTIONS.md) · [Mentions & Credits](../MENTIONS.md)
 
 > 🚀✨ Help beginners to contribute to open source projects
 

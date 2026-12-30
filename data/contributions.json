@@ -3,36 +3,36 @@
     "snapshotDate": "2026-12-30",
     "username": "notsoravii",
     "allExternal": {
-      "totalPRs": 21,
-      "repositories": 8,
-      "combinedStars": 1092877,
+      "totalPRs": 22,
+      "repositories": 9,
+      "combinedStars": 1092926,
       "merged": 7,
       "landedUpstream": 4,
-      "open": 5,
+      "open": 6,
       "closedUnmerged": 5,
       "githubMerged": 7,
-      "githubOpen": 5,
+      "githubOpen": 6,
       "githubClosed": 9,
-      "additions": 4222,
-      "deletions": 537,
-      "changedFiles": 138,
-      "commits": 27
+      "additions": 4353,
+      "deletions": 538,
+      "changedFiles": 141,
+      "commits": 28
     },
     "upstream": {
-      "totalPRs": 16,
-      "repositories": 7,
-      "combinedStars": 1092876,
+      "totalPRs": 17,
+      "repositories": 8,
+      "combinedStars": 1092925,
       "merged": 2,
       "landedUpstream": 4,
-      "open": 5,
+      "open": 6,
       "closedUnmerged": 5,
       "githubMerged": 2,
-      "githubOpen": 5,
+      "githubOpen": 6,
       "githubClosed": 9,
-      "additions": 2034,
-      "deletions": 186,
-      "changedFiles": 70,
-      "commits": 22
+      "additions": 2165,
+      "deletions": 187,
+      "changedFiles": 73,
+      "commits": 23
     },
     "organization": {
       "totalPRs": 5,
@@ -210,6 +210,73 @@
     }
   ],
   "contributions": [
+    {
+      "key": "nextjs/adapter-vercel#211",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "nextjs/adapter-vercel",
+        "url": "https://github.com/nextjs/adapter-vercel",
+        "description": "The Next.js adapter for Vercel ",
+        "stars": 49,
+        "forks": 28,
+        "language": "TypeScript",
+        "license": "See repo",
+        "topics": []
+      },
+      "number": 211,
+      "title": "fix: omit images config when unoptimized or using a custom loader",
+      "url": "https://github.com/nextjs/adapter-vercel/pull/211",
+      "githubState": "OPEN",
+      "outcome": "open",
+      "outcomeLabel": "Open",
+      "category": "Bug Fix",
+      "area": "Images Config / Parity",
+      "isDraft": false,
+      "authorAssociation": "NONE",
+      "createdAt": "2026-12-30T12:52:18Z",
+      "updatedAt": "2026-12-30T12:52:25Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "headRefName": "fix/images-config-unoptimized-loader",
+      "baseRefName": "main",
+      "additions": 131,
+      "deletions": 1,
+      "changedFiles": 3,
+      "commits": 1,
+      "comments": 1,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [
+        {
+          "number": 133,
+          "title": "getImagesConfig ignores images.unoptimized (and loader): Vercel Image Optimization stays enabled",
+          "url": "https://github.com/nextjs/adapter-vercel/issues/133"
+        }
+      ],
+      "files": [
+        {
+          "path": ".changeset/fix-images-config-unoptimized-loader.md",
+          "changeType": "ADDED",
+          "additions": 5,
+          "deletions": 0
+        },
+        {
+          "path": "packages/adapter/src/utils.test.ts",
+          "changeType": "ADDED",
+          "additions": 117,
+          "deletions": 0
+        },
+        {
+          "path": "packages/adapter/src/utils.ts",
+          "changeType": "MODIFIED",
+          "additions": 9,
+          "deletions": 1
+        }
+      ],
+      "summary": "Fixes `getImagesConfig` ignoring `images.unoptimized: true` and non-default `images.loader` values, which caused `.vercel/output/config.json` to keep Vercel's managed `/_next/image` optimizer enabled even when explicitly disabled. Returns `undefined` when `(images.loader ?? 'default') !== 'default' || images.unoptimized === true`, matching `VercelConfig['images']` and legacy `@vercel/next` (`vercel/vercel@71cc4ca`).",
+      "testing": "Added 9 unit tests in `packages/adapter/src/utils.test.ts` (6 failed on `upstream/main`, 9 passed after fix). `tsc --noEmit`, `oxlint` (0 errors), `oxfmt --check` on touched files, husky pre-commit hook, and package build all passed.",
+      "maintainerNote": "Open and mergeable with 3/3 checks passing (`Socket Security: Project Report`, `Socket Security: Pull Request Alerts`, `Vercel Internal Security Review`)."
+    },
     {
       "key": "garrytan/gstack#5886",
       "group": "upstream",

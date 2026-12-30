@@ -2,9 +2,9 @@
 
 A complete, verified record of every external public pull request authored by **armin** ([@notsoravii](https://github.com/notsoravii)).
 
-![External PRs](https://img.shields.io/badge/External_PRs-21-0969da?style=flat-square&logo=github) ![Upstream Repos](https://img.shields.io/badge/Upstream_Repos-7-24292f?style=flat-square) ![Merged](https://img.shields.io/badge/Directly_Merged-7-6f42c1?style=flat-square) ![Landed on main](https://img.shields.io/badge/Landed_on_main-4-2ea44f?style=flat-square) ![Open](https://img.shields.io/badge/Open-5-bf8700?style=flat-square) ![Snapshot](https://img.shields.io/badge/Snapshot-2026--12--30-57606a?style=flat-square)
+![External PRs](https://img.shields.io/badge/External_PRs-22-0969da?style=flat-square&logo=github) ![Upstream Repos](https://img.shields.io/badge/Upstream_Repos-8-24292f?style=flat-square) ![Merged](https://img.shields.io/badge/Directly_Merged-7-6f42c1?style=flat-square) ![Landed on main](https://img.shields.io/badge/Landed_on_main-4-2ea44f?style=flat-square) ![Open](https://img.shields.io/badge/Open-6-bf8700?style=flat-square) ![Snapshot](https://img.shields.io/badge/Snapshot-2026--12--30-57606a?style=flat-square)
 
-> **Transparency note:** Counts strictly separate **third-party upstream open-source PRs** (`16` PRs across `7` repos) from **organization open-source releases** (`5` PRs in `MemStack-AI/Memstack-plugins`) and **personal fork staging PRs** (`12` PRs in `notsoravii/freeCodeCamp`). Every closed PR includes its exact outcome from maintainer comments.
+> **Transparency note:** Counts strictly separate **third-party upstream open-source PRs** (`17` PRs across `8` repos) from **organization open-source releases** (`5` PRs in `MemStack-AI/Memstack-plugins`) and **personal fork staging PRs** (`12` PRs in `notsoravii/freeCodeCamp`). Every closed PR includes its exact outcome from maintainer comments.
 
 ---
 
@@ -12,16 +12,16 @@ A complete, verified record of every external public pull request authored by **
 
 | Scope | Repositories | Total PRs | Directly Merged | Landed on `main`* | Open | Closed (Unmerged) | Lines (`+ / -`) | Files |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Third-Party Upstream** | 7 | **16** | 2 | 4 | 5 | 5 | `+2,034 / -186` | 70 |
+| **Third-Party Upstream** | 8 | **17** | 2 | 4 | 6 | 5 | `+2,165 / -187` | 73 |
 | **Org Open-Source (`MemStack-AI`)** | 1 | **5** | 5 | 0 | 0 | 0 | `+2,188 / -351` | 68 |
-| **All External Public PRs** | **8** | **21** | **7** | **4** | **5** | **5** | **`+4,222 / -537`** | **138** |
+| **All External Public PRs** | **9** | **22** | **7** | **4** | **6** | **5** | **`+4,353 / -538`** | **141** |
 
 \* *"Landed on `main`" = closed pull requests whose fix was merged into upstream `main` via another maintainer PR with `@notsoravii` credited as author or co-author (`garrytan/gstack#5885` → `#5906`, `garrytan/gstack#5886` → `#5965`, `garrytan/gstack#5884` → `#5967` / `#5983`, `NousResearch/hermes-agent#176663` → `#178029`).*
 
-- **Combined stars across 7 third-party upstream repositories:** **1,092,876**
+- **Combined stars across 8 third-party upstream repositories:** **1,092,925**
 - **Core focus areas:** AI agent desktop UX, mobile responsiveness, CLI/proxy diagnostics, NLP/ML library bug fixes, shell security, accessibility, and developer tooling plugins
 - **Languages touched:** TypeScript, Python, JavaScript, CSS, Markdown
-- **Active window:** `2026-08-23` → `2026-12-26` (snapshot refreshed `2026-12-30`)
+- **Active window:** `2026-08-23` → `2026-12-30` (snapshot refreshed `2026-12-30`)
 
 ---
 
@@ -36,6 +36,7 @@ A complete, verified record of every external public pull request authored by **
 | [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | 57,381 | Documentation / Markdown | **1** | 1 merged | [View](by-repository/firstcontributions-first-contributions.md) |
 | [google/zx](https://github.com/google/zx) | 45,897 | JavaScript | **1** | 1 closed | [View](by-repository/google-zx.md) |
 | [stanfordnlp/stanza](https://github.com/stanfordnlp/stanza) | 7,960 | Python | **3** | 1 merged, 2 closed | [View](by-repository/stanfordnlp-stanza.md) |
+| [nextjs/adapter-vercel](https://github.com/nextjs/adapter-vercel) | 49 | TypeScript | **1** | 1 open | [View](by-repository/nextjs-adapter-vercel.md) |
 | [MemStack-AI/Memstack-plugins](https://github.com/MemStack-AI/Memstack-plugins) *(org)* | 1 | JavaScript | **5** | 5 merged | [View](by-repository/MemStack-AI-Memstack-plugins.md) |
 
 ---
@@ -79,12 +80,13 @@ Full verbatim log with every PR, commit SHA, issue comment, and review link is i
 
 ---
 
-## All Third-Party Upstream Pull Requests (16)
+## All Third-Party Upstream Pull Requests (17)
 
 Full per-PR write-ups (summary, testing notes, maintainer comments, and every modified file) are in [**CONTRIBUTIONS.md**](CONTRIBUTIONS.md).
 
 | PR | Title | Type | Status | Date | Diff | Outcome Note |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| [nextjs/adapter-vercel#211](https://github.com/nextjs/adapter-vercel/pull/211) | fix: omit images config when unoptimized or using a custom loader | Bug Fix | 🟡 Open | 2026-12-30 | `+131/-1` (3f) | Open & mergeable; 3/3 checks green (Fixes #133) |
 | [garrytan/gstack#5886](https://github.com/garrytan/gstack/pull/5886) | Warn when a declared test dependency can never select a test (#5377) | Enhancement | 🟢 Landed on `main`* | 2026-12-26 | `+38/-2` (5f) | Landed on `main` via #5965 (`217199ec`, co-author) |
 | [garrytan/gstack#5885](https://github.com/garrytan/gstack/pull/5885) | Say where traffic goes when browse ignores an unusable proxy variable (#3454) | Bug Fix | 🟢 Landed on `main`* | 2026-12-26 | `+23/-6` (5f) | Landed on `main` via #5906 (`7625229f`, co-author) |
 | [garrytan/gstack#5884](https://github.com/garrytan/gstack/pull/5884) | Name every proxy variable to unset when browse refuses a running daemon (#3456) | Bug Fix | 🟢 Landed on `main`* | 2026-12-26 | `+48/-7` (5f) | Landed on `main` via #5967 / #5983 (`8399c651`, co-author) |
@@ -122,7 +124,7 @@ Public plugin releases authored by `@notsoravii` in [`MemStack-AI/Memstack-plugi
 
 | Month | Upstream PRs | Org PRs | Key Activity |
 | :--- | :---: | :---: | :--- |
-| **Dec 2026** | 9 | 5 | Bug fixes & features in `NousResearch/hermes-agent` (4), `garrytan/gstack` (3), and `OpenHands/OpenHands` (2); `MemStack-AI/Memstack-plugins` releases `0.1.3`–`0.1.6` |
+| **Dec 2026** | 10 | 5 | Fixes & features in `NousResearch/hermes-agent` (4), `garrytan/gstack` (3), `OpenHands/OpenHands` (2), and `nextjs/adapter-vercel` (1); `MemStack-AI/Memstack-plugins` releases `0.1.3`–`0.1.6` |
 | **Nov 2026** | 3 | 0 | `stanfordnlp/stanza#1751` (bundled 5-issue attempt) and `freeCodeCamp/freeCodeCamp#71812`–`#71813` (a11y + client state fixes) |
 | **Aug 2026** | 4 | 0 | First merged upstream bug fix (`stanfordnlp/stanza#1668`, superseding `#1667`), security fix (`google/zx#1508`), and `first-contributions#123686` |
 
@@ -140,8 +142,8 @@ Public plugin releases authored by `@notsoravii` in [`MemStack-AI/Memstack-plugi
 open-source-contributions/
 ├── README.md                        # Overview, metrics, maintainer mentions & complete PR index
 ├── MENTIONS.md                      # Every Garry Tan (CEO of YC) & Nous Research mention, credit & review
-├── CONTRIBUTIONS.md                 # Full write-up of all 21 external PRs + changed file lists
-├── by-repository/                   # Dedicated markdown page for each of the 8 repositories
+├── CONTRIBUTIONS.md                 # Full write-up of all 22 external PRs + changed file lists
+├── by-repository/                   # Dedicated markdown page for each of the 9 repositories
 ├── data/contributions.json          # Structured JSON snapshot (all metadata & stats)
 ├── scripts/update_contributions.py  # Refresh script powered by GitHub CLI (`gh`)
 └── LICENSE                          # MIT License

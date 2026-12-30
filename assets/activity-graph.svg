@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="ag-title ag-desc">
+  <title id="ag-title">@notsoravii · contribution activity</title>
+  <desc id="ag-desc">Animated chart of 3129 GitHub contributions over the last 12 months: weekly bars, cumulative line and summary stats.</desc>
+  <defs>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3fb950"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+    <linearGradient id="cumGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8250df" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8250df" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shimGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="plotClip"><rect x="62" y="90" width="808" height="230" rx="6"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    .fade { animation: fadein .7s ease backwards; }
+    .bar { transform-box: view-box; animation: grow .85s cubic-bezier(.22,1,.36,1) backwards; }
+    @keyframes grow { from { transform: scaleY(0); opacity: .35; } to { transform: scaleY(1); opacity: 1; } }
+    .cum { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 2s cubic-bezier(.4,0,.2,1) .85s backwards; }
+    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    .cum-area { animation: fadein 1.2s ease 2.3s backwards; }
+    .cum-dot { animation: fadein .4s ease 2.8s backwards; }
+    .ping { transform-box: view-box; opacity: 0; animation: ping 2.6s ease-out 3.2s infinite; }
+    @keyframes ping { 0% { transform: scale(.6); opacity: .6; } 60%, 100% { transform: scale(3.4); opacity: 0; } }
+    .pop { animation: pop .55s cubic-bezier(.22,1,.36,1) backwards; }
+    @keyframes pop { from { opacity: 0; transform: translateY(6px); } }
+    .card { animation: rise .55s cubic-bezier(.22,1,.36,1) backwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+    .shimmer { opacity: 0; animation: sweep 7s ease-in-out 2.8s infinite; }
+    @keyframes sweep { 0% { transform: translateX(0); opacity: 0; } 6% { opacity: .5; } 26% { transform: translateX(950px); opacity: 0; } 100% { transform: translateX(950px); opacity: 0; } }
+    @keyframes fadein { from { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .fade, .bar, .cum, .cum-area, .cum-dot, .ping, .pop, .card, .shimmer { animation: none !important; }
+      .ping, .shimmer { opacity: 0 !important; }
+      .cum { stroke-dashoffset: 0 !important; }
+    }
+  </style>
+  <rect width="900" height="470" fill="#ffffff"/>
+  <text x="32" y="36" font-size="21" font-weight="700" fill="#1f2328" class="fade">@notsoravii · contribution activity</text>
+  <text x="32" y="56" font-size="11" fill="#57606a" class="fade" style="animation-delay:120ms">Dec 28, 2025 – Dec 30, 2026 · updated Dec 30, 2026 · public + private</text>
+  <text x="868" y="42" text-anchor="end" font-size="34" font-weight="700" fill="#1a7f37" class="fade" style="animation-delay:200ms">3,129</text>
+  <text x="868" y="60" text-anchor="end" font-size="11" fill="#57606a" class="fade" style="animation-delay:260ms">contributions</text>
+  <rect x="64" y="79" width="9" height="9" rx="2" fill="url(#barGrad)"/>
+  <text x="78" y="87" font-size="10.5" fill="#57606a">weekly contributions</text>
+  <line x1="232" y1="84" x2="250" y2="84" stroke="#8250df" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="250" cy="84" r="3" fill="#8250df"/>
+  <text x="258" y="87" font-size="10.5" fill="#57606a">cumulative</text>
+  <line x1="64" y1="318.0" x2="868" y2="318.0" stroke="#d0d7de" stroke-width="1"/>
+  <text x="56" y="321.5" text-anchor="end" font-size="10" fill="#8c959f">0</text>
+  <line x1="64" y1="246.7" x2="868" y2="246.7" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="56" y="250.2" text-anchor="end" font-size="10" fill="#8c959f">100</text>
+  <line x1="64" y1="175.3" x2="868" y2="175.3" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="56" y="178.8" text-anchor="end" font-size="10" fill="#8c959f">200</text>
+  <line x1="64" y1="104.0" x2="868" y2="104.0" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="56" y="107.5" text-anchor="end" font-size="10" fill="#8c959f">300</text>
+  <g clip-path="url(#plotClip)">
+<rect x="66.9" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="82.1" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="97.2" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="112.4" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="127.6" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="142.7" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="157.9" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="173.1" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="188.2" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="203.4" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="218.6" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="233.8" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="248.9" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="264.1" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="279.3" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="294.4" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="309.6" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="324.8" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="339.9" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect x="355.1" y="316" width="9.4" height="2" rx="1" fill="#eaeef2"/>
+<rect class="bar" x="370.3" y="297.3" width="9.4" height="20.7" rx="3.0" fill="url(#barGrad)" style="transform-origin:375.0px 318px; animation-delay:280ms"/>
+<rect class="bar" x="385.4" y="270.2" width="9.4" height="47.8" rx="3.0" fill="url(#barGrad)" style="transform-origin:390.2px 318px; animation-delay:291ms"/>
+<rect class="bar" x="400.6" y="276.6" width="9.4" height="41.4" rx="3.0" fill="url(#barGrad)" style="transform-origin:405.3px 318px; animation-delay:302ms"/>
+<rect class="bar" x="415.8" y="265.9" width="9.4" height="52.1" rx="3.0" fill="url(#barGrad)" style="transform-origin:420.5px 318px; animation-delay:313ms"/>
+<rect class="bar" x="431.0" y="277.3" width="9.4" height="40.7" rx="3.0" fill="url(#barGrad)" style="transform-origin:435.7px 318px; animation-delay:324ms"/>
+<rect class="bar" x="446.1" y="276.6" width="9.4" height="41.4" rx="3.0" fill="url(#barGrad)" style="transform-origin:450.8px 318px; animation-delay:335ms"/>
+<rect class="bar" x="461.3" y="268.1" width="9.4" height="49.9" rx="3.0" fill="url(#barGrad)" style="transform-origin:466.0px 318px; animation-delay:346ms"/>
+<rect class="bar" x="476.5" y="268.8" width="9.4" height="49.2" rx="3.0" fill="url(#barGrad)" style="transform-origin:481.2px 318px; animation-delay:357ms"/>
+<rect class="bar" x="491.6" y="274.5" width="9.4" height="43.5" rx="3.0" fill="url(#barGrad)" style="transform-origin:496.3px 318px; animation-delay:368ms"/>
+<rect class="bar" x="506.8" y="265.9" width="9.4" height="52.1" rx="3.0" fill="url(#barGrad)" style="transform-origin:511.5px 318px; animation-delay:379ms"/>
+<rect class="bar" x="522.0" y="271.6" width="9.4" height="46.4" rx="3.0" fill="url(#barGrad)" style="transform-origin:526.7px 318px; animation-delay:390ms"/>
+<rect class="bar" x="537.1" y="275.2" width="9.4" height="42.8" rx="3.0" fill="url(#barGrad)" style="transform-origin:541.8px 318px; animation-delay:401ms"/>
+<rect class="bar" x="552.3" y="272.3" width="9.4" height="45.7" rx="3.0" fill="url(#barGrad)" style="transform-origin:557.0px 318px; animation-delay:412ms"/>
+<rect class="bar" x="567.5" y="260.9" width="9.4" height="57.1" rx="3.0" fill="url(#barGrad)" style="transform-origin:572.2px 318px; animation-delay:423ms"/>
+<rect class="bar" x="582.7" y="266.6" width="9.4" height="51.4" rx="3.0" fill="url(#barGrad)" style="transform-origin:587.4px 318px; animation-delay:434ms"/>
+<rect class="bar" x="597.8" y="263.1" width="9.4" height="54.9" rx="3.0" fill="url(#barGrad)" style="transform-origin:602.5px 318px; animation-delay:445ms"/>
+<rect class="bar" x="613.0" y="274.5" width="9.4" height="43.5" rx="3.0" fill="url(#barGrad)" style="transform-origin:617.7px 318px; animation-delay:456ms"/>
+<rect class="bar" x="628.2" y="268.1" width="9.4" height="49.9" rx="3.0" fill="url(#barGrad)" style="transform-origin:632.9px 318px; animation-delay:467ms"/>
+<rect class="bar" x="643.3" y="254.5" width="9.4" height="63.5" rx="3.0" fill="url(#barGrad)" style="transform-origin:648.0px 318px; animation-delay:478ms"/>
+<rect class="bar" x="658.5" y="264.5" width="9.4" height="53.5" rx="3.0" fill="url(#barGrad)" style="transform-origin:663.2px 318px; animation-delay:489ms"/>
+<rect class="bar" x="673.7" y="285.9" width="9.4" height="32.1" rx="3.0" fill="url(#barGrad)" style="transform-origin:678.4px 318px; animation-delay:500ms"/>
+<rect class="bar" x="688.8" y="287.3" width="9.4" height="30.7" rx="3.0" fill="url(#barGrad)" style="transform-origin:693.5px 318px; animation-delay:511ms"/>
+<rect class="bar" x="704.0" y="286.6" width="9.4" height="31.4" rx="3.0" fill="url(#barGrad)" style="transform-origin:708.7px 318px; animation-delay:522ms"/>
+<rect class="bar" x="719.2" y="290.9" width="9.4" height="27.1" rx="3.0" fill="url(#barGrad)" style="transform-origin:723.9px 318px; animation-delay:533ms"/>
+<rect class="bar" x="734.4" y="256.7" width="9.4" height="61.3" rx="3.0" fill="url(#barGrad)" style="transform-origin:739.1px 318px; animation-delay:544ms"/>
+<rect class="bar" x="749.5" y="201.0" width="9.4" height="117.0" rx="3.0" fill="url(#barGrad)" style="transform-origin:754.2px 318px; animation-delay:555ms"/>
+<rect class="bar" x="764.7" y="194.6" width="9.4" height="123.4" rx="3.0" fill="url(#barGrad)" style="transform-origin:769.4px 318px; animation-delay:566ms"/>
+<rect class="bar" x="779.9" y="158.2" width="9.4" height="159.8" rx="3.0" fill="url(#barGrad)" style="transform-origin:784.6px 318px; animation-delay:577ms"/>
+<rect class="bar" x="795.0" y="221.7" width="9.4" height="96.3" rx="3.0" fill="url(#barGrad)" style="transform-origin:799.7px 318px; animation-delay:588ms"/>
+<rect class="bar" x="810.2" y="110.4" width="9.4" height="207.6" rx="3.0" fill="url(#barGrad)" style="transform-origin:814.9px 318px; animation-delay:599ms"/>
+<rect class="bar" x="825.4" y="213.1" width="9.4" height="104.9" rx="3.0" fill="url(#barGrad)" style="transform-origin:830.1px 318px; animation-delay:610ms"/>
+<rect class="bar" x="840.5" y="111.1" width="9.4" height="206.9" rx="3.0" fill="url(#barGrad)" style="transform-origin:845.2px 318px; animation-delay:621ms"/>
+<rect class="bar" x="855.7" y="231.7" width="9.4" height="86.3" rx="3.0" fill="url(#barGrad)" style="transform-origin:860.4px 318px; animation-delay:632ms"/>
+    <path class="cum-area" d="M 64.0 318.0 L 71.6 318.0 L 86.8 318.0 L 101.9 318.0 L 117.1 318.0 L 132.3 318.0 L 147.4 318.0 L 162.6 318.0 L 177.8 318.0 L 192.9 318.0 L 208.1 318.0 L 223.3 318.0 L 238.5 318.0 L 253.6 318.0 L 268.8 318.0 L 284.0 318.0 L 299.1 318.0 L 314.3 318.0 L 329.5 318.0 L 344.6 318.0 L 359.8 318.0 L 375.0 316.1 L 390.2 311.6 L 405.3 307.8 L 420.5 302.9 L 435.7 299.2 L 450.8 295.3 L 466.0 290.7 L 481.2 286.1 L 496.3 282.0 L 511.5 277.2 L 526.7 272.9 L 541.8 268.9 L 557.0 264.7 L 572.2 259.4 L 587.4 254.6 L 602.5 249.5 L 617.7 245.4 L 632.9 240.8 L 648.0 234.9 L 663.2 229.9 L 678.4 226.9 L 693.5 224.1 L 708.7 221.1 L 723.9 218.6 L 739.1 212.9 L 754.2 202.0 L 769.4 190.6 L 784.6 175.7 L 799.7 166.7 L 814.9 147.4 L 830.1 137.7 L 845.2 118.4 L 860.4 110.4 L 860.4 318 L 64 318 Z" fill="url(#cumGrad)"/>
+    <path class="cum" d="M 64.0 318.0 L 71.6 318.0 L 86.8 318.0 L 101.9 318.0 L 117.1 318.0 L 132.3 318.0 L 147.4 318.0 L 162.6 318.0 L 177.8 318.0 L 192.9 318.0 L 208.1 318.0 L 223.3 318.0 L 238.5 318.0 L 253.6 318.0 L 268.8 318.0 L 284.0 318.0 L 299.1 318.0 L 314.3 318.0 L 329.5 318.0 L 344.6 318.0 L 359.8 318.0 L 375.0 316.1 L 390.2 311.6 L 405.3 307.8 L 420.5 302.9 L 435.7 299.2 L 450.8 295.3 L 466.0 290.7 L 481.2 286.1 L 496.3 282.0 L 511.5 277.2 L 526.7 272.9 L 541.8 268.9 L 557.0 264.7 L 572.2 259.4 L 587.4 254.6 L 602.5 249.5 L 617.7 245.4 L 632.9 240.8 L 648.0 234.9 L 663.2 229.9 L 678.4 226.9 L 693.5 224.1 L 708.7 221.1 L 723.9 218.6 L 739.1 212.9 L 754.2 202.0 L 769.4 190.6 L 784.6 175.7 L 799.7 166.7 L 814.9 147.4 L 830.1 137.7 L 845.2 118.4 L 860.4 110.4" fill="none" stroke="#8250df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+    <rect class="shimmer" x="-66" y="90" width="130" height="230" fill="url(#shimGrad)"/>
+  </g>
+  <circle class="ping" cx="860.4" cy="110.4" r="5" fill="none" stroke="#8250df" stroke-width="2" style="transform-origin:860.4px 110.4px"/>
+  <circle class="cum-dot" cx="860.4" cy="110.4" r="4.5" fill="#8250df" stroke="#ffffff" stroke-width="1.5"/>
+  <text class="pop" x="784.0" y="103.4" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1a7f37" style="animation-delay:1499ms">+291 · week of Dec 6</text>
+  <text class="fade" x="86.8" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Jan '26</text>
+  <text class="fade" x="147.4" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Feb</text>
+  <text class="fade" x="208.1" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Mar</text>
+  <text class="fade" x="284.0" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Apr</text>
+  <text class="fade" x="344.6" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">May</text>
+  <text class="fade" x="420.5" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Jun</text>
+  <text class="fade" x="481.2" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Jul</text>
+  <text class="fade" x="541.8" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Aug</text>
+  <text class="fade" x="617.7" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Sep</text>
+  <text class="fade" x="678.4" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Oct</text>
+  <text class="fade" x="739.1" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Nov</text>
+  <text class="fade" x="814.9" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Dec</text>
+  <g class="card" style="animation-delay:1250ms">
+    <rect x="32.0" y="348" width="132.7" height="94" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="98.3" y="386" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">3,129</text>
+    <text x="98.3" y="407" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="0.7" fill="#57606a">CONTRIBUTIONS</text>
+    <text x="98.3" y="424" text-anchor="middle" font-size="9.5" fill="#8c959f">last 12 months</text>
+  </g>
+  <g class="card" style="animation-delay:1320ms">
+    <rect x="172.7" y="348" width="132.7" height="94" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="239.0" y="386" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">103</text>
+    <text x="239.0" y="407" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="0.7" fill="#57606a">COMMITS</text>
+    <text x="239.0" y="424" text-anchor="middle" font-size="9.5" fill="#8c959f">last 12 months</text>
+  </g>
+  <g class="card" style="animation-delay:1390ms">
+    <rect x="313.3" y="348" width="132.7" height="94" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="379.7" y="386" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">59</text>
+    <text x="379.7" y="407" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="0.7" fill="#57606a">ISSUES OPENED</text>
+    <text x="379.7" y="424" text-anchor="middle" font-size="9.5" fill="#8c959f">last 12 months</text>
+  </g>
+  <g class="card" style="animation-delay:1460ms">
+    <rect x="454.0" y="348" width="132.7" height="94" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="520.3" y="386" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">40</text>
+    <text x="520.3" y="407" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="0.7" fill="#57606a">PULL REQUESTS</text>
+    <text x="520.3" y="424" text-anchor="middle" font-size="9.5" fill="#8c959f">last 12 months</text>
+  </g>
+  <g class="card" style="animation-delay:1530ms">
+    <rect x="594.7" y="348" width="132.7" height="94" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="661.0" y="386" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">14</text>
+    <text x="661.0" y="407" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="0.7" fill="#57606a">REVIEWS</text>
+    <text x="661.0" y="424" text-anchor="middle" font-size="9.5" fill="#8c959f">last 12 months</text>
+  </g>
+  <g class="card" style="animation-delay:1600ms">
+    <rect x="735.3" y="348" width="132.7" height="94" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="801.7" y="386" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">197 days</text>
+    <text x="801.7" y="407" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="0.7" fill="#57606a">LONGEST STREAK</text>
+    <text x="801.7" y="424" text-anchor="middle" font-size="9.5" fill="#8c959f">current: 9 days</text>
+  </g>
+</svg>

@@ -29,8 +29,8 @@ jobs:
 
       - name: Refresh animated activity graph
         env:
-          # Optional PAT (repo scope) to include private contributions.
-          # Falls back to the built-in token, which sees public activity only.
+          # Optional override token; defaults to the built-in GITHUB_TOKEN
+          # (the contribution calendar includes public + private counts).
           GH_TOKEN: ${{ secrets.ACTIVITY_TOKEN || secrets.GITHUB_TOKEN }}
         run: python scripts/generate_activity_graph.py
 

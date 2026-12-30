@@ -194,11 +194,7 @@ This writes a fresh raw pull request snapshot to `data/raw_prs_latest.json` so c
 
 [`.github/workflows/activity-graph.yml`](.github/workflows/activity-graph.yml) runs every 6 hours (and on demand via **Actions → Update activity graph → Run workflow**). It runs `scripts/generate_activity_graph.py` and commits `assets/activity-graph.svg` + `data/activity.json` when they change.
 
-By default the workflow uses the built-in `GITHUB_TOKEN`, which can only see **public** contributions. To include **private** contributions in the graph, add a repository secret named `ACTIVITY_TOKEN` holding a personal access token with `repo` scope (Settings → Secrets and variables → Actions), or with GitHub CLI:
-
-```bash
-gh secret set ACTIVITY_TOKEN --repo notsoravii/open-source-contributions
-```
+No extra secrets are required: the workflow uses the built-in `GITHUB_TOKEN` (`contents: write`) and records both public and private contributions from the GitHub contribution calendar.
 
 To refresh the graph manually (uses `GH_TOKEN`/`GITHUB_TOKEN`, else `gh auth token`):
 

@@ -120,6 +120,25 @@ Public plugin releases authored by `@notsoravii` in [`MemStack-AI/Memstack-plugi
 
 ---
 
+## External Code Reviews (6)
+
+Technical `COMMENT` reviews submitted on third-party open pull requests on `2026-12-30`:
+
+| Date | Repository & PR | Focus |
+| :---: | :--- | :--- |
+| 2026-12-30 | [nextjs/adapter-vercel#208](https://github.com/nextjs/adapter-vercel/pull/208) | `[[...slug]]` pre-extraction bug, `.segment.rsc` fallback regression, bucket precedence change, URL fast-path divergence, `~` encoding mismatch, sync/async contract change |
+| 2026-12-30 | [nextjs/adapter-vercel#210](https://github.com/nextjs/adapter-vercel/pull/210) | Silent hung response if `render404` is undefined, loose `includes(modulePath)` check, missing rethrow tests |
+| 2026-12-30 | [nextjs/adapter-vercel#207](https://github.com/nextjs/adapter-vercel/pull/207) | Behavior equivalence check, changeset/test overlap with `#208`, resolved-entry assertion suggestion |
+| 2026-12-30 | [nextjs/adapter-vercel#206](https://github.com/nextjs/adapter-vercel/pull/206) | `findIndex(...) + 1` edge case, unused `500.html` write, preview deploy check note |
+| 2026-12-30 | [garrytan/gstack#6016](https://github.com/garrytan/gstack/pull/6016) | `scope.isConnected` form-field shadowing and `ElementHandle` leaks on error paths |
+| 2026-12-30 | [garrytan/gstack#6003](https://github.com/garrytan/gstack/pull/6003) | `isCoveredByExclusion` empty-string / trailing-slash edge cases and `archivesHiddenNote` wording |
+
+## Tracked Upstream Audit Findings
+
+- [**`nextjs/adapter-vercel`** — 23 verified bugs](by-repository/nextjs-adapter-vercel.md#tracked-audit-findings-23) tracked as issues [`#1`–`#23`](https://github.com/notsoravii/open-source-contributions/issues) in this repository (deduplicated against upstream open issues and PRs).
+
+---
+
 ## Timeline
 
 | Month | Upstream PRs | Org PRs | Key Activity |

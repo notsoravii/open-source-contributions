@@ -12,6 +12,7 @@
 | **Primary Language** | TypeScript |
 | **License** | MIT |
 | **Pull Requests** | **3** (0 merged, 3 landed on `main`, 0 open, 0 closed unmerged) |
+| **External Code Reviews** | **2** (`#6016`, `#6003`) |
 | **Total Diff** | `+109 / -15` across 15 file changes |
 
 ---
@@ -116,5 +117,14 @@
 | `ADDED` | `changelog.d/browse-proxy-mismatch-remedy.md` | `+1 / -0` |
 
 </details>
+
+---
+
+## Code Reviews Submitted (2)
+
+| Date | PR | Type | Summary |
+| :---: | :--- | :---: | :--- |
+| 2026-12-30 | [garrytan/gstack#6016](https://github.com/garrytan/gstack/pull/6016) | `COMMENT` | Flagged `scope.isConnected` form-field shadowing (vs prototype calls below it) and `ElementHandle` leaks on error paths in `clean-text.ts:552` and `server.ts:1144`. |
+| 2026-12-30 | [garrytan/gstack#6003](https://github.com/garrytan/gstack/pull/6003) | `COMMENT` | Noted empty-string and trailing-slash edge cases in `isCoveredByExclusion` and minor `archivesHiddenNote` wording when matching `Xcode/Archives` directly. |
 
 ---

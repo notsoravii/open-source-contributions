@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="ag-title ag-desc">
   <title id="ag-title">@notsoravii · contribution activity</title>
-  <desc id="ag-desc">Animated chart of 3129 GitHub contributions over the last 12 months: weekly bars, cumulative line and summary stats.</desc>
+  <desc id="ag-desc">Animated chart of 3130 GitHub contributions over the last 12 months: weekly bars, cumulative line and summary stats.</desc>
   <defs>
     <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#3fb950"/>
@@ -44,7 +44,7 @@
   <rect width="900" height="470" fill="#ffffff"/>
   <text x="32" y="36" font-size="21" font-weight="700" fill="#1f2328" class="fade">@notsoravii · contribution activity</text>
   <text x="32" y="56" font-size="11" fill="#57606a" class="fade" style="animation-delay:120ms">Dec 28, 2025 – Dec 30, 2026 · updated Dec 30, 2026 · public + private</text>
-  <text x="868" y="42" text-anchor="end" font-size="34" font-weight="700" fill="#1a7f37" class="fade" style="animation-delay:200ms">3,129</text>
+  <text x="868" y="42" text-anchor="end" font-size="34" font-weight="700" fill="#1a7f37" class="fade" style="animation-delay:200ms">3,130</text>
   <text x="868" y="60" text-anchor="end" font-size="11" fill="#57606a" class="fade" style="animation-delay:260ms">contributions</text>
   <rect x="64" y="79" width="9" height="9" rx="2" fill="url(#barGrad)"/>
   <text x="78" y="87" font-size="10.5" fill="#57606a">weekly contributions</text>
@@ -112,9 +112,9 @@
 <rect class="bar" x="810.2" y="110.4" width="9.4" height="207.6" rx="3.0" fill="url(#barGrad)" style="transform-origin:814.9px 318px; animation-delay:599ms"/>
 <rect class="bar" x="825.4" y="213.1" width="9.4" height="104.9" rx="3.0" fill="url(#barGrad)" style="transform-origin:830.1px 318px; animation-delay:610ms"/>
 <rect class="bar" x="840.5" y="111.1" width="9.4" height="206.9" rx="3.0" fill="url(#barGrad)" style="transform-origin:845.2px 318px; animation-delay:621ms"/>
-<rect class="bar" x="855.7" y="231.7" width="9.4" height="86.3" rx="3.0" fill="url(#barGrad)" style="transform-origin:860.4px 318px; animation-delay:632ms"/>
-    <path class="cum-area" d="M 64.0 318.0 L 71.6 318.0 L 86.8 318.0 L 101.9 318.0 L 117.1 318.0 L 132.3 318.0 L 147.4 318.0 L 162.6 318.0 L 177.8 318.0 L 192.9 318.0 L 208.1 318.0 L 223.3 318.0 L 238.5 318.0 L 253.6 318.0 L 268.8 318.0 L 284.0 318.0 L 299.1 318.0 L 314.3 318.0 L 329.5 318.0 L 344.6 318.0 L 359.8 318.0 L 375.0 316.1 L 390.2 311.6 L 405.3 307.8 L 420.5 302.9 L 435.7 299.2 L 450.8 295.3 L 466.0 290.7 L 481.2 286.1 L 496.3 282.0 L 511.5 277.2 L 526.7 272.9 L 541.8 268.9 L 557.0 264.7 L 572.2 259.4 L 587.4 254.6 L 602.5 249.5 L 617.7 245.4 L 632.9 240.8 L 648.0 234.9 L 663.2 229.9 L 678.4 226.9 L 693.5 224.1 L 708.7 221.1 L 723.9 218.6 L 739.1 212.9 L 754.2 202.0 L 769.4 190.6 L 784.6 175.7 L 799.7 166.7 L 814.9 147.4 L 830.1 137.7 L 845.2 118.4 L 860.4 110.4 L 860.4 318 L 64 318 Z" fill="url(#cumGrad)"/>
-    <path class="cum" d="M 64.0 318.0 L 71.6 318.0 L 86.8 318.0 L 101.9 318.0 L 117.1 318.0 L 132.3 318.0 L 147.4 318.0 L 162.6 318.0 L 177.8 318.0 L 192.9 318.0 L 208.1 318.0 L 223.3 318.0 L 238.5 318.0 L 253.6 318.0 L 268.8 318.0 L 284.0 318.0 L 299.1 318.0 L 314.3 318.0 L 329.5 318.0 L 344.6 318.0 L 359.8 318.0 L 375.0 316.1 L 390.2 311.6 L 405.3 307.8 L 420.5 302.9 L 435.7 299.2 L 450.8 295.3 L 466.0 290.7 L 481.2 286.1 L 496.3 282.0 L 511.5 277.2 L 526.7 272.9 L 541.8 268.9 L 557.0 264.7 L 572.2 259.4 L 587.4 254.6 L 602.5 249.5 L 617.7 245.4 L 632.9 240.8 L 648.0 234.9 L 663.2 229.9 L 678.4 226.9 L 693.5 224.1 L 708.7 221.1 L 723.9 218.6 L 739.1 212.9 L 754.2 202.0 L 769.4 190.6 L 784.6 175.7 L 799.7 166.7 L 814.9 147.4 L 830.1 137.7 L 845.2 118.4 L 860.4 110.4" fill="none" stroke="#8250df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+<rect class="bar" x="855.7" y="231.0" width="9.4" height="87.0" rx="3.0" fill="url(#barGrad)" style="transform-origin:860.4px 318px; animation-delay:632ms"/>
+    <path class="cum-area" d="M 64.0 318.0 L 71.6 318.0 L 86.8 318.0 L 101.9 318.0 L 117.1 318.0 L 132.3 318.0 L 147.4 318.0 L 162.6 318.0 L 177.8 318.0 L 192.9 318.0 L 208.1 318.0 L 223.3 318.0 L 238.5 318.0 L 253.6 318.0 L 268.8 318.0 L 284.0 318.0 L 299.1 318.0 L 314.3 318.0 L 329.5 318.0 L 344.6 318.0 L 359.8 318.0 L 375.0 316.1 L 390.2 311.6 L 405.3 307.8 L 420.5 302.9 L 435.7 299.2 L 450.8 295.3 L 466.0 290.7 L 481.2 286.1 L 496.3 282.1 L 511.5 277.2 L 526.7 272.9 L 541.8 268.9 L 557.0 264.7 L 572.2 259.4 L 587.4 254.6 L 602.5 249.5 L 617.7 245.4 L 632.9 240.8 L 648.0 234.9 L 663.2 229.9 L 678.4 226.9 L 693.5 224.1 L 708.7 221.2 L 723.9 218.7 L 739.1 212.9 L 754.2 202.1 L 769.4 190.6 L 784.6 175.7 L 799.7 166.8 L 814.9 147.5 L 830.1 137.7 L 845.2 118.5 L 860.4 110.4 L 860.4 318 L 64 318 Z" fill="url(#cumGrad)"/>
+    <path class="cum" d="M 64.0 318.0 L 71.6 318.0 L 86.8 318.0 L 101.9 318.0 L 117.1 318.0 L 132.3 318.0 L 147.4 318.0 L 162.6 318.0 L 177.8 318.0 L 192.9 318.0 L 208.1 318.0 L 223.3 318.0 L 238.5 318.0 L 253.6 318.0 L 268.8 318.0 L 284.0 318.0 L 299.1 318.0 L 314.3 318.0 L 329.5 318.0 L 344.6 318.0 L 359.8 318.0 L 375.0 316.1 L 390.2 311.6 L 405.3 307.8 L 420.5 302.9 L 435.7 299.2 L 450.8 295.3 L 466.0 290.7 L 481.2 286.1 L 496.3 282.1 L 511.5 277.2 L 526.7 272.9 L 541.8 268.9 L 557.0 264.7 L 572.2 259.4 L 587.4 254.6 L 602.5 249.5 L 617.7 245.4 L 632.9 240.8 L 648.0 234.9 L 663.2 229.9 L 678.4 226.9 L 693.5 224.1 L 708.7 221.2 L 723.9 218.7 L 739.1 212.9 L 754.2 202.1 L 769.4 190.6 L 784.6 175.7 L 799.7 166.8 L 814.9 147.5 L 830.1 137.7 L 845.2 118.5 L 860.4 110.4" fill="none" stroke="#8250df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
     <rect class="shimmer" x="-66" y="90" width="130" height="230" fill="url(#shimGrad)"/>
   </g>
   <circle class="ping" cx="860.4" cy="110.4" r="5" fill="none" stroke="#8250df" stroke-width="2" style="transform-origin:860.4px 110.4px"/>
@@ -134,13 +134,13 @@
   <text class="fade" x="814.9" y="336" text-anchor="middle" font-size="10.5" fill="#57606a" style="animation-delay:700ms">Dec</text>
   <g class="card" style="animation-delay:1250ms">
     <rect x="32.0" y="348" width="132.7" height="94" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-    <text x="98.3" y="386" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">3,129</text>
+    <text x="98.3" y="386" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">3,130</text>
     <text x="98.3" y="407" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="0.7" fill="#57606a">CONTRIBUTIONS</text>
     <text x="98.3" y="424" text-anchor="middle" font-size="9.5" fill="#8c959f">last 12 months</text>
   </g>
   <g class="card" style="animation-delay:1320ms">
     <rect x="172.7" y="348" width="132.7" height="94" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-    <text x="239.0" y="386" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">103</text>
+    <text x="239.0" y="386" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">104</text>
     <text x="239.0" y="407" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="0.7" fill="#57606a">COMMITS</text>
     <text x="239.0" y="424" text-anchor="middle" font-size="9.5" fill="#8c959f">last 12 months</text>
   </g>

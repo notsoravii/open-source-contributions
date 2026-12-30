@@ -8,6 +8,14 @@ A complete, verified record of every external public pull request authored by **
 
 ---
 
+## Contribution Activity
+
+![Contribution activity graph](assets/activity-graph.svg)
+
+*Animated graph of my GitHub contributions over the last 12 months — weekly bars grow in, the cumulative line draws itself, and the stat cards summarize contributions, commits, issues, pull requests, reviews and streaks. Auto-refreshed every 6 hours by [`.github/workflows/activity-graph.yml`](.github/workflows/activity-graph.yml).*
+
+---
+
 ## Summary at a Glance
 
 | Scope | Repositories | Total PRs | Directly Merged | Landed on `main`* | Open | Closed (Unmerged) | Lines (`+ / -`) | Files |
@@ -159,13 +167,17 @@ Technical `COMMENT` reviews submitted on third-party open pull requests on `2026
 
 ```text
 open-source-contributions/
-├── README.md                        # Overview, metrics, maintainer mentions & complete PR index
-├── MENTIONS.md                      # Every Garry Tan (CEO of YC) & Nous Research mention, credit & review
-├── CONTRIBUTIONS.md                 # Full write-up of all 22 external PRs + changed file lists
-├── by-repository/                   # Dedicated markdown page for each of the 9 repositories
-├── data/contributions.json          # Structured JSON snapshot (all metadata & stats)
-├── scripts/update_contributions.py  # Refresh script powered by GitHub CLI (`gh`)
-└── LICENSE                          # MIT License
+├── README.md                                 # Overview, metrics, maintainer mentions & complete PR index
+├── MENTIONS.md                               # Every Garry Tan (CEO of YC) & Nous Research mention, credit & review
+├── CONTRIBUTIONS.md                          # Full write-up of all 22 external PRs + changed file lists
+├── by-repository/                            # Dedicated markdown page for each of the 9 repositories
+├── assets/activity-graph.svg                 # Animated contribution activity graph (auto-refreshed)
+├── data/contributions.json                   # Structured JSON snapshot (all metadata & stats)
+├── data/activity.json                        # Contribution calendar snapshot powering the graph
+├── scripts/update_contributions.py           # Refresh script powered by GitHub CLI (`gh`)
+├── scripts/generate_activity_graph.py        # Renders assets/activity-graph.svg from GitHub GraphQL
+├── .github/workflows/activity-graph.yml      # Refreshes the graph every 6 hours
+└── LICENSE                                   # MIT License
 ```
 
 ## Refreshing the Snapshot
@@ -177,6 +189,22 @@ python scripts/update_contributions.py
 ```
 
 This writes a fresh raw pull request snapshot to `data/raw_prs_latest.json` so counts and statuses can be updated as open PRs merge.
+
+### Activity graph (automatic)
+
+[`.github/workflows/activity-graph.yml`](.github/workflows/activity-graph.yml) runs every 6 hours (and on demand via **Actions → Update activity graph → Run workflow**). It runs `scripts/generate_activity_graph.py` and commits `assets/activity-graph.svg` + `data/activity.json` when they change.
+
+By default the workflow uses the built-in `GITHUB_TOKEN`, which can only see **public** contributions. To include **private** contributions in the graph, add a repository secret named `ACTIVITY_TOKEN` holding a personal access token with `repo` scope (Settings → Secrets and variables → Actions), or with GitHub CLI:
+
+```bash
+gh secret set ACTIVITY_TOKEN --repo notsoravii/open-source-contributions
+```
+
+To refresh the graph manually (uses `GH_TOKEN`/`GITHUB_TOKEN`, else `gh auth token`):
+
+```bash
+python scripts/generate_activity_graph.py
+```
 
 ## License
 

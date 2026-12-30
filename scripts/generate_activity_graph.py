@@ -173,12 +173,16 @@ def build_activity(data: dict, username: str, now: datetime) -> dict:
 
     best = max(days, key=lambda d: d["count"])
 
-    includes_private = viewer.lower() == username.lower() and int(cc.get("restrictedContributionsCount") or 0) > 0
+    # restrictedContributionsCount > 0 means the response includes private
+    # contributions (the calendar total then covers public + private work).
+    restricted = int(cc.get("restrictedContributionsCount") or 0)
+    includes_private = restricted > 0
 
     return {
         "username": user.get("login") or username,
         "name": user.get("name") or "",
         "updated": now.strftime("%Y-%m-%d"),
+        "viewer": viewer,
         "includes_private": includes_private,
         "window": {"start": days[0]["date"], "end": days[-1]["date"]},
         "stats": {
@@ -479,7 +483,8 @@ def main(argv: list[str] | None = None) -> int:
     s = activity["stats"]
     print(
         f"Wrote {args.svg} and {args.json} — {s['contributions']:,} contributions "
-        f"({'public + private' if activity['includes_private'] else 'public'}), "
+        f"({'public + private' if activity['includes_private'] else 'public'}; "
+        f"viewer={activity['viewer']}, restricted={s['restricted']}), "
         f"current streak {activity['streaks']['current']}d, longest {activity['streaks']['longest']}d, "
         f"best day {activity['best_day']['date']} (+{activity['best_day']['count']})"
     )

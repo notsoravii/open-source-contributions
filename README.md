@@ -40,11 +40,11 @@ A complete, verified record of every external public pull request authored by **
 
 ---
 
-## Mentions & Co-Author Credits (Garry Tan & Nous Research)
+## Mentions & Co-Author Credits (Garry Tan, CEO of YC & Nous Research)
 
 Full verbatim log with every PR, commit SHA, issue comment, and review link is in [**MENTIONS.md**](MENTIONS.md).
 
-### Garry Tan — [`garrytan/gstack`](https://github.com/garrytan/gstack) (`3/3` PRs landed on `main`)
+### Garry Tan (CEO of YC) — [`garrytan/gstack`](https://github.com/garrytan/gstack) (`3/3` PRs landed on `main`)
 
 | Date | By | Upstream PR / Commit | Credit / Mention |
 | :---: | :--- | :--- | :--- |
@@ -139,7 +139,7 @@ Public plugin releases authored by `@notsoravii` in [`MemStack-AI/Memstack-plugi
 ```text
 open-source-contributions/
 ├── README.md                        # Overview, metrics, maintainer mentions & complete PR index
-├── MENTIONS.md                      # Every Garry Tan & Nous Research mention, credit & review
+├── MENTIONS.md                      # Every Garry Tan (CEO of YC) & Nous Research mention, credit & review
 ├── CONTRIBUTIONS.md                 # Full write-up of all 21 external PRs + changed file lists
 ├── by-repository/                   # Dedicated markdown page for each of the 8 repositories
 ├── data/contributions.json          # Structured JSON snapshot (all metadata & stats)

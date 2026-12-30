@@ -16,7 +16,7 @@
 
 ---
 
-## Maintainer Mentions & Upstream Credits
+## Maintainer Mentions & Upstream Credits — Garry Tan (CEO of YC)
 
 | Date | By | Reference | Status | Quote / Note |
 | :---: | :--- | :--- | :---: | :--- |

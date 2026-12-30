@@ -6,7 +6,7 @@ Every public mention, co-authored commit on `main`, salvage credit, review verdi
 
 ---
 
-## Garry Tan / [`garrytan/gstack`](https://github.com/garrytan/gstack) (146,462 stars)
+## Garry Tan (CEO of YC) / [`garrytan/gstack`](https://github.com/garrytan/gstack) (146,462 stars)
 
 **All 3 of `@notsoravii`'s PRs (`#5884`, `#5885`, `#5886`) landed on `main` via PRs authored by `@garrytan`, each carrying `Co-authored-by: notsoravii`.**
 

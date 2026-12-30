@@ -1,0 +1,2148 @@
+{
+  "stats": {
+    "snapshotDate": "2026-12-30",
+    "username": "notsoravii",
+    "allExternal": {
+      "totalPRs": 21,
+      "repositories": 8,
+      "combinedStars": 1092877,
+      "merged": 7,
+      "landedUpstream": 3,
+      "open": 5,
+      "closedUnmerged": 6,
+      "githubMerged": 7,
+      "githubOpen": 5,
+      "githubClosed": 9,
+      "additions": 4222,
+      "deletions": 537,
+      "changedFiles": 138,
+      "commits": 27
+    },
+    "upstream": {
+      "totalPRs": 16,
+      "repositories": 7,
+      "combinedStars": 1092876,
+      "merged": 2,
+      "landedUpstream": 3,
+      "open": 5,
+      "closedUnmerged": 6,
+      "githubMerged": 2,
+      "githubOpen": 5,
+      "githubClosed": 9,
+      "additions": 2034,
+      "deletions": 186,
+      "changedFiles": 70,
+      "commits": 22
+    },
+    "organization": {
+      "totalPRs": 5,
+      "repositories": 1,
+      "combinedStars": 1,
+      "merged": 5,
+      "landedUpstream": 0,
+      "open": 0,
+      "closedUnmerged": 0,
+      "githubMerged": 5,
+      "githubOpen": 0,
+      "githubClosed": 0,
+      "additions": 2188,
+      "deletions": 351,
+      "changedFiles": 68,
+      "commits": 5
+    }
+  },
+  "contributions": [
+    {
+      "key": "garrytan/gstack#5886",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+        "stars": 146462,
+        "forks": 21570,
+        "language": "TypeScript",
+        "license": "MIT",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude-code",
+          "code-review",
+          "codex"
+        ]
+      },
+      "number": 5886,
+      "title": "Warn when a declared test dependency can never select a test (#5377)",
+      "url": "https://github.com/garrytan/gstack/pull/5886",
+      "githubState": "CLOSED",
+      "outcome": "closed_unmerged",
+      "outcomeLabel": "Closed (Unmerged)",
+      "category": "Enhancement",
+      "area": "Pregate / CLI",
+      "isDraft": false,
+      "authorAssociation": "CONTRIBUTOR",
+      "createdAt": "2026-12-26T05:13:53Z",
+      "updatedAt": "2026-12-26T20:11:16Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-26T05:20:29Z",
+      "headRefName": "fix/warn-dead-test-dependency",
+      "baseRefName": "main",
+      "additions": 38,
+      "deletions": 2,
+      "changedFiles": 5,
+      "commits": 1,
+      "comments": 4,
+      "reviews": 1,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "bin/gstack-pregate",
+          "changeType": "MODIFIED",
+          "additions": 4,
+          "deletions": 1
+        },
+        {
+          "path": "changelog.d/pregate-validate-dead-dependency.md",
+          "changeType": "ADDED",
+          "additions": 1,
+          "deletions": 0
+        },
+        {
+          "path": "docs/pregate.md",
+          "changeType": "MODIFIED",
+          "additions": 4,
+          "deletions": 1
+        },
+        {
+          "path": "lib/pregate/import-graph.ts",
+          "changeType": "MODIFIED",
+          "additions": 11,
+          "deletions": 0
+        },
+        {
+          "path": "test/pregate-selection.test.ts",
+          "changeType": "MODIFIED",
+          "additions": 18,
+          "deletions": 0
+        }
+      ],
+      "summary": "Adds a warning in `gstack-pregate validate` when a declared `dependencies` entry references a target that can never select a test (e.g., an unrecognized `*.test.sh` file), while keeping policy validation passing and avoiding false positives for shared helpers imported by tests. Reuses the selection import graph lazily only when an entry looks suspicious.",
+      "testing": "Added test coverage in `test/pregate-selection.test.ts`, docs update in `docs/pregate.md`, and changelog fragment.",
+      "maintainerNote": "Self-closed shortly after opening. Maintainer bot `@capy-ai` later commented that the work was useful and confirmed the validation gap still existed on `main`."
+    },
+    {
+      "key": "garrytan/gstack#5885",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+        "stars": 146462,
+        "forks": 21570,
+        "language": "TypeScript",
+        "license": "MIT",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude-code",
+          "code-review",
+          "codex"
+        ]
+      },
+      "number": 5885,
+      "title": "Say where traffic goes when browse ignores an unusable proxy variable (#3454)",
+      "url": "https://github.com/garrytan/gstack/pull/5885",
+      "githubState": "CLOSED",
+      "outcome": "landed_upstream",
+      "outcomeLabel": "Landed on `main` (#5906)",
+      "category": "Bug Fix",
+      "area": "Browse / Proxy",
+      "isDraft": false,
+      "authorAssociation": "CONTRIBUTOR",
+      "createdAt": "2026-12-26T05:13:45Z",
+      "updatedAt": "2026-12-26T16:59:27Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-26T16:59:27Z",
+      "headRefName": "fix/browse-unusable-proxy-warning",
+      "baseRefName": "main",
+      "additions": 23,
+      "deletions": 6,
+      "changedFiles": 5,
+      "commits": 1,
+      "comments": 2,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "BROWSER.md",
+          "changeType": "MODIFIED",
+          "additions": 4,
+          "deletions": 3
+        },
+        {
+          "path": "browse/src/cli.ts",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "browse/src/proxy-config.ts",
+          "changeType": "MODIFIED",
+          "additions": 4,
+          "deletions": 2
+        },
+        {
+          "path": "browse/test/proxy-env.test.ts",
+          "changeType": "MODIFIED",
+          "additions": 13,
+          "deletions": 0
+        },
+        {
+          "path": "changelog.d/browse-unusable-proxy-warning.md",
+          "changeType": "ADDED",
+          "additions": 1,
+          "deletions": 0
+        }
+      ],
+      "summary": "Fixes the misleading proxy warning on macOS and Windows when an unusable proxy environment variable (such as `ftp://...`) is ignored. Previously it claimed \"browse connects directly\", even though Chromium only receives a direct-connection switch on Linux and still follows system proxy settings on macOS/Windows. Updated warning text, docs (`BROWSER.md`), and tests while preserving the direct wording in public-only mode.",
+      "testing": "Compiled `browse` and verified live against a daemon on Windows 11 with `HTTPS_PROXY=ftp://proxy.corp:21`; added `browse/test/proxy-env.test.ts` cases.",
+      "maintainerNote": "Landed on `main` via [#5906](https://github.com/garrytan/gstack/pull/5906) with `@notsoravii` credited as co-author, verified against a real system proxy on both macOS and Windows."
+    },
+    {
+      "key": "garrytan/gstack#5884",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+        "stars": 146462,
+        "forks": 21570,
+        "language": "TypeScript",
+        "license": "MIT",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude-code",
+          "code-review",
+          "codex"
+        ]
+      },
+      "number": 5884,
+      "title": "Name every proxy variable to unset when browse refuses a running daemon (#3456)",
+      "url": "https://github.com/garrytan/gstack/pull/5884",
+      "githubState": "CLOSED",
+      "outcome": "landed_upstream",
+      "outcomeLabel": "Landed on `main` (#5983)",
+      "category": "Bug Fix",
+      "area": "Browse / Proxy",
+      "isDraft": false,
+      "authorAssociation": "CONTRIBUTOR",
+      "createdAt": "2026-12-26T05:13:36Z",
+      "updatedAt": "2026-12-29T05:41:15Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-29T05:41:15Z",
+      "headRefName": "fix/browse-proxy-mismatch-remedy",
+      "baseRefName": "main",
+      "additions": 48,
+      "deletions": 7,
+      "changedFiles": 5,
+      "commits": 1,
+      "comments": 6,
+      "reviews": 1,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "BROWSER.md",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "browse/src/cli.ts",
+          "changeType": "MODIFIED",
+          "additions": 7,
+          "deletions": 4
+        },
+        {
+          "path": "browse/src/proxy-config.ts",
+          "changeType": "MODIFIED",
+          "additions": 4,
+          "deletions": 2
+        },
+        {
+          "path": "browse/test/proxy-env.test.ts",
+          "changeType": "MODIFIED",
+          "additions": 35,
+          "deletions": 0
+        },
+        {
+          "path": "changelog.d/browse-proxy-mismatch-remedy.md",
+          "changeType": "ADDED",
+          "additions": 1,
+          "deletions": 0
+        }
+      ],
+      "summary": "Fixes proxy-mismatch refusal advice on macOS and Windows to list every set proxy variable to unset instead of only the highest-precedence variable (which previously caused users to hit a second refusal after unsetting just one). Also ensures unsupported schemes written without slashes (e.g., `socks4:bob:pw@host:1080`) trigger the unsupported-scheme warning instead of being parsed as `http://`.",
+      "testing": "Compiled `browse` and verified live on Windows 11 against a running daemon. Independent contributor `@Barack-zero-to-one` confirmed all 6 proxy setups cleared cleanly (vs. 1/6 on `main`).",
+      "maintainerNote": "Rebuilt and landed on `main` with credit in [#5983](https://github.com/garrytan/gstack/pull/5983) (commit [`8399c65`](https://github.com/garrytan/gstack/commit/8399c6519f47713465f3589ecdb317eb859188c1)). Closed by `@notsoravii` after landing."
+    },
+    {
+      "key": "NousResearch/hermes-agent#176664",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "stars": 277763,
+        "forks": 63869,
+        "language": "Python",
+        "license": "See repo",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "llm",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes"
+        ]
+      },
+      "number": 176664,
+      "title": "fix(desktop): show the \"Waiting for network\" notice instead of a slow model",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/176664",
+      "githubState": "OPEN",
+      "outcome": "open",
+      "outcomeLabel": "Open",
+      "category": "Bug Fix",
+      "area": "Desktop UI",
+      "isDraft": false,
+      "authorAssociation": "CONTRIBUTOR",
+      "createdAt": "2026-12-26T04:26:33Z",
+      "updatedAt": "2026-12-26T04:43:41Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "headRefName": "fix/desktop-network-wait-notice",
+      "baseRefName": "main",
+      "additions": 12,
+      "deletions": 1,
+      "changedFiles": 2,
+      "commits": 1,
+      "comments": 1,
+      "reviews": 0,
+      "labels": [
+        "type/bug",
+        "P2"
+      ],
+      "closingIssues": [
+        {
+          "number": 175976,
+          "title": "[Bug]: Desktop: \"Waiting for network\" is never shown, the chat says \"taking longer than usual\"",
+          "url": "https://github.com/NousResearch/hermes-agent/issues/175976"
+        }
+      ],
+      "files": [
+        {
+          "path": "apps/desktop/src/store/provider-wait.test.ts",
+          "changeType": "MODIFIED",
+          "additions": 11,
+          "deletions": 0
+        },
+        {
+          "path": "apps/desktop/src/store/provider-wait.ts",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        }
+      ],
+      "summary": "Fixes the Desktop app dropping the offline `\"Waiting for network\"` notice emitted as a `thinking.delta` event and instead displaying \"taking longer than usual\" as if the model were slow. Updates `providerWaitText` to accept the `🌐` marker and \"waiting for network\" phrasing, matching existing retry and auto-recovery handling.",
+      "testing": "Added unit tests matching `_announce_wait` byte-for-byte (with and without stop hint). Community verification (`whyyagswhy`) reported tests, lint, typecheck, and checks passing, with new cases failing on `main`.",
+      "maintainerNote": "Verified by reviewer `whyyagswhy` at head `accb2754`."
+    },
+    {
+      "key": "NousResearch/hermes-agent#176663",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "stars": 277763,
+        "forks": 63869,
+        "language": "Python",
+        "license": "See repo",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "llm",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes"
+        ]
+      },
+      "number": 176663,
+      "title": "fix(desktop): show the preview in windows narrower than 1024px",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/176663",
+      "githubState": "CLOSED",
+      "outcome": "landed_upstream",
+      "outcomeLabel": "Landed on `main` (#178029)",
+      "category": "Bug Fix",
+      "area": "Desktop UI / CSS",
+      "isDraft": false,
+      "authorAssociation": "CONTRIBUTOR",
+      "createdAt": "2026-12-26T04:26:33Z",
+      "updatedAt": "2026-12-28T10:51:31Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-28T10:51:31Z",
+      "headRefName": "fix/desktop-narrow-preview-blank",
+      "baseRefName": "main",
+      "additions": 134,
+      "deletions": 0,
+      "changedFiles": 3,
+      "commits": 2,
+      "comments": 5,
+      "reviews": 0,
+      "labels": [
+        "type/bug",
+        "P2"
+      ],
+      "closingIssues": [
+        {
+          "number": 176456,
+          "title": "[Bug]: Desktop preview is blank (0px high) in windows narrower than 1024px",
+          "url": "https://github.com/NousResearch/hermes-agent/issues/176456"
+        }
+      ],
+      "files": [
+        {
+          "path": "apps/desktop/e2e/core/narrow-preview-sheet.spec.ts",
+          "changeType": "ADDED",
+          "additions": 104,
+          "deletions": 0
+        },
+        {
+          "path": "apps/desktop/src/app/redesign/narrow-overlay-host.test.ts",
+          "changeType": "ADDED",
+          "additions": 23,
+          "deletions": 0
+        },
+        {
+          "path": "apps/desktop/src/app/redesign/portal-shell.css",
+          "changeType": "MODIFIED",
+          "additions": 7,
+          "deletions": 0
+        }
+      ],
+      "summary": "Fixes blank (0px-high) Desktop preview sheets in windows narrower than 1024px in the redesigned shell. Below the wide breakpoint the preview renders inside a `position: fixed` sheet while its live body used `position: absolute` with CSS `anchor()`, which cannot resolve an anchor inside a fixed ancestor. Gives `[data-pane-host][data-pane-overlay]` matching `position: fixed` and `z-index`, plus a unit test and a Playwright E2E spec (co-authored with `@Jtporter9`).",
+      "testing": "Unit test for matching `position`/`z-index` plus Playwright E2E spec (`narrow-preview-sheet.spec.ts`) tested on macOS by `@Jtporter9` at 961px viewport width.",
+      "maintainerNote": "Closed in favor of upstream merge [#178029](https://github.com/NousResearch/hermes-agent/pull/178029) (`6a52c0a7f4`): maintainer `@teknium1` confirmed the change landed on `main` with commits and authorship preserved."
+    },
+    {
+      "key": "NousResearch/hermes-agent#176661",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "stars": 277763,
+        "forks": 63869,
+        "language": "Python",
+        "license": "See repo",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "llm",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes"
+        ]
+      },
+      "number": 176661,
+      "title": "fix(desktop): give the past-chat search row its finished title and icon",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/176661",
+      "githubState": "OPEN",
+      "outcome": "open",
+      "outcomeLabel": "Open",
+      "category": "Bug Fix",
+      "area": "Desktop UI",
+      "isDraft": false,
+      "authorAssociation": "CONTRIBUTOR",
+      "createdAt": "2026-12-26T04:21:21Z",
+      "updatedAt": "2026-12-29T18:11:40Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "headRefName": "fix/desktop-session-search-title",
+      "baseRefName": "main",
+      "additions": 32,
+      "deletions": 3,
+      "changedFiles": 2,
+      "commits": 1,
+      "comments": 1,
+      "reviews": 1,
+      "labels": [
+        "type/bug",
+        "P3",
+        "sweeper:blast-contained",
+        "sweeper:area-desktop",
+        "sweeper:effort-small",
+        "sweeper:fix",
+        "sweeper:priority-3",
+        "sweeper:salvage-high",
+        "sweeper:bug",
+        "sweeper:code-confirmed"
+      ],
+      "closingIssues": [
+        {
+          "number": 175985,
+          "title": "[Bug]: Desktop: a finished search of past chats still reads \"Searching past sessions\" and has no icon",
+          "url": "https://github.com/NousResearch/hermes-agent/issues/175985"
+        }
+      ],
+      "files": [
+        {
+          "path": "apps/desktop/src/components/assistant-ui/tool/fallback-model.test.ts",
+          "changeType": "MODIFIED",
+          "additions": 17,
+          "deletions": 0
+        },
+        {
+          "path": "apps/desktop/src/components/assistant-ui/tool/fallback-model/index.ts",
+          "changeType": "MODIFIED",
+          "additions": 15,
+          "deletions": 3
+        }
+      ],
+      "summary": "Fixes past-chat search rows showing the wrong title and no icon (\"Session Search\" while running, and present-tense \"Searching past sessions recall...\" after completion). Adds a `session_search` -> `session_search_recall` alias in `TOOL_ALIASES` (avoiding locale-file churn) and a `titledTool()` helper so both direct and `tool_call`-bridged rows resolve the localized title, icon, and count noun.",
+      "testing": "Added tests for running and finished rows across both direct and bridged paths; verified against Node 24 and confirmed failing on original `main`.",
+      "maintainerNote": "Triaged by `@teknium1` (`hermes-sweeper` verdict: `keep_open`, `salvageability=high`) confirming the mismatch remains on `main` while noting the bridged unit test constructs the final `ToolPart` directly rather than going through `connector-tool.tsx`."
+    },
+    {
+      "key": "NousResearch/hermes-agent#176660",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "stars": 277763,
+        "forks": 63869,
+        "language": "Python",
+        "license": "See repo",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "llm",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes"
+        ]
+      },
+      "number": 176660,
+      "title": "fix(desktop): stop showing output size as a result count on code steps",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/176660",
+      "githubState": "OPEN",
+      "outcome": "open",
+      "outcomeLabel": "Open",
+      "category": "Bug Fix",
+      "area": "Desktop UI / Code Execution",
+      "isDraft": false,
+      "authorAssociation": "CONTRIBUTOR",
+      "createdAt": "2026-12-26T04:21:15Z",
+      "updatedAt": "2026-12-26T04:37:20Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "headRefName": "fix/desktop-execute-code-byte-count",
+      "baseRefName": "main",
+      "additions": 26,
+      "deletions": 1,
+      "changedFiles": 2,
+      "commits": 1,
+      "comments": 1,
+      "reviews": 0,
+      "labels": [
+        "type/bug",
+        "tool/code-exec",
+        "P3"
+      ],
+      "closingIssues": [
+        {
+          "number": 175986,
+          "title": "[Bug]: Desktop: a Python step shows the size of its output as \"70 stdout_bytes\" beside its title",
+          "url": "https://github.com/NousResearch/hermes-agent/issues/175986"
+        }
+      ],
+      "files": [
+        {
+          "path": "apps/desktop/src/components/assistant-ui/tool/fallback-model.test.ts",
+          "changeType": "MODIFIED",
+          "additions": 24,
+          "deletions": 0
+        },
+        {
+          "path": "apps/desktop/src/components/assistant-ui/tool/fallback-model/index.ts",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 1
+        }
+      ],
+      "summary": "Stops `execute_code` tool steps from displaying output byte size (e.g., `70 stdout_bytes`) as a result count beside the step title. Updates the generic `countFromRecord` helper to skip `*byte(s)_count` and `*byte(s)_total` fields so byte sizes are never treated as item counts across any tool.",
+      "testing": "Added regression tests verifying no count label appears for `execute_code` results while legitimate `*_total` fields still display alongside byte fields. Verified by `whyyagswhy` at head `0b51aadf`.",
+      "maintainerNote": "Verified by reviewer `whyyagswhy` (`tests, lint, typecheck, checks and health pass, and both new tests fail on main`)."
+    },
+    {
+      "key": "OpenHands/OpenHands#21058",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "OpenHands/OpenHands",
+        "url": "https://github.com/OpenHands/OpenHands",
+        "description": "🙌 OpenHands: AI-Driven Development",
+        "stars": 96696,
+        "forks": 13044,
+        "language": "TypeScript",
+        "license": "MIT",
+        "topics": [
+          "agent",
+          "artificial-intelligence",
+          "llm",
+          "chatgpt",
+          "claude-ai",
+          "cli",
+          "developer-tools",
+          "gpt",
+          "openai"
+        ]
+      },
+      "number": 21058,
+      "title": "fix(chat): keep the agent and model picker on screen on a phone",
+      "url": "https://github.com/OpenHands/OpenHands/pull/21058",
+      "githubState": "OPEN",
+      "outcome": "open",
+      "outcomeLabel": "Open",
+      "category": "Bug Fix",
+      "area": "Chat UI / Mobile",
+      "isDraft": false,
+      "authorAssociation": "NONE",
+      "createdAt": "2026-12-24T06:37:36Z",
+      "updatedAt": "2026-12-29T05:15:04Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "headRefName": "fix/home-picker-phone-viewport",
+      "baseRefName": "main",
+      "additions": 127,
+      "deletions": 12,
+      "changedFiles": 3,
+      "commits": 1,
+      "comments": 1,
+      "reviews": 0,
+      "labels": [
+        "type: fix"
+      ],
+      "closingIssues": [
+        {
+          "number": 20652,
+          "title": "[Bug]: Home combined profile chooser extends past the phone viewport",
+          "url": "https://github.com/OpenHands/OpenHands/issues/20652"
+        }
+      ],
+      "files": [
+        {
+          "path": ".pr/picker-before.png",
+          "changeType": "ADDED",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "path": "src/components/features/chat/components/chat-input-agent-model-picker.tsx",
+          "changeType": "MODIFIED",
+          "additions": 19,
+          "deletions": 12
+        },
+        {
+          "path": "tests/e2e/home-agent-model-picker-responsive.spec.ts",
+          "changeType": "ADDED",
+          "additions": 108,
+          "deletions": 0
+        }
+      ],
+      "summary": "Keeps the New Chat agent and model picker inside the viewport on mobile screens (addressing #20652). When less than 240px of vertical room exists above the composer pill and more space is available below, flips the popover to open downward and caps its height to the available viewport space. Includes a responsive Playwright E2E spec checking bounding boxes at 320px and 390px viewports plus a before screenshot.",
+      "testing": "Added `tests/e2e/home-agent-model-picker-responsive.spec.ts` verifying real bounding boxes on 320px and 390px mobile viewports.",
+      "maintainerNote": "Awaiting maintainer review. GitHub Actions noted `.pr/picker-before.png` artifact convention."
+    },
+    {
+      "key": "OpenHands/OpenHands#21056",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "OpenHands/OpenHands",
+        "url": "https://github.com/OpenHands/OpenHands",
+        "description": "🙌 OpenHands: AI-Driven Development",
+        "stars": 96696,
+        "forks": 13044,
+        "language": "TypeScript",
+        "license": "MIT",
+        "topics": [
+          "agent",
+          "artificial-intelligence",
+          "llm",
+          "chatgpt",
+          "claude-ai",
+          "cli",
+          "developer-tools",
+          "gpt",
+          "openai"
+        ]
+      },
+      "number": 21056,
+      "title": "feat(factories): let a Table card's row count be set on the page",
+      "url": "https://github.com/OpenHands/OpenHands/pull/21056",
+      "githubState": "OPEN",
+      "outcome": "open",
+      "outcomeLabel": "Open",
+      "category": "Feature",
+      "area": "Factories / Canvas UI",
+      "isDraft": false,
+      "authorAssociation": "NONE",
+      "createdAt": "2026-12-24T06:31:55Z",
+      "updatedAt": "2026-12-24T07:15:38Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "headRefName": "feat/factory-table-card-rows",
+      "baseRefName": "main",
+      "additions": 381,
+      "deletions": 26,
+      "changedFiles": 16,
+      "commits": 2,
+      "comments": 1,
+      "reviews": 0,
+      "labels": [
+        "type: feat"
+      ],
+      "closingIssues": [
+        {
+          "number": 20943,
+          "title": "[Feature]: Save factory card options, and let a Table card's row count be set on the page",
+          "url": "https://github.com/OpenHands/OpenHands/issues/20943"
+        }
+      ],
+      "files": [
+        {
+          "path": ".pr/rows-editing.png",
+          "changeType": "ADDED",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "path": ".pr/rows-saved.png",
+          "changeType": "ADDED",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "path": "__tests__/api/automation-handlers.test.ts",
+          "changeType": "MODIFIED",
+          "additions": 6,
+          "deletions": 0
+        },
+        {
+          "path": "__tests__/components/features/factories/factory-card-options.test.ts",
+          "changeType": "MODIFIED",
+          "additions": 48,
+          "deletions": 0
+        },
+        {
+          "path": "__tests__/components/features/factories/table-metric-card.test.tsx",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "__tests__/routes/factories.test.tsx",
+          "changeType": "MODIFIED",
+          "additions": 126,
+          "deletions": 3
+        },
+        {
+          "path": "src/api/automation-service/automation-service.api.test.ts",
+          "changeType": "MODIFIED",
+          "additions": 44,
+          "deletions": 0
+        },
+        {
+          "path": "src/api/automation-service/automation-service.api.ts",
+          "changeType": "MODIFIED",
+          "additions": 4,
+          "deletions": 2
+        },
+        {
+          "path": "src/components/features/factories/factory-card-options-popover.tsx",
+          "changeType": "MODIFIED",
+          "additions": 40,
+          "deletions": 3
+        },
+        {
+          "path": "src/components/features/factories/factory-card-options.ts",
+          "changeType": "MODIFIED",
+          "additions": 34,
+          "deletions": 3
+        },
+        {
+          "path": "src/components/features/factories/factory-cards.ts",
+          "changeType": "MODIFIED",
+          "additions": 22,
+          "deletions": 2
+        },
+        {
+          "path": "src/components/features/factories/factory-run-overview.tsx",
+          "changeType": "MODIFIED",
+          "additions": 8,
+          "deletions": 2
+        },
+        {
+          "path": "src/hooks/use-factory-layout.ts",
+          "changeType": "MODIFIED",
+          "additions": 3,
+          "deletions": 2
+        },
+        {
+          "path": "src/i18n/translation.json",
+          "changeType": "MODIFIED",
+          "additions": 18,
+          "deletions": 0
+        },
+        {
+          "path": "src/mocks/automation-handlers.ts",
+          "changeType": "MODIFIED",
+          "additions": 18,
+          "deletions": 7
+        },
+        {
+          "path": "src/types/factory-cards.ts",
+          "changeType": "MODIFIED",
+          "additions": 9,
+          "deletions": 1
+        }
+      ],
+      "summary": "Adds a **Rows** selector (`3`, `5`, `10`, or the spec's declared count) to factory Table card options, persisted per placement as `max_rows` (addressing #20943). Sends `view: {\"max_rows\": n}` for both JSON and stream reads, clears the override when returning to the declared count (while still transmitting it if a saved override existed), and guards visibility behind `factoryPageCardOptions`. Includes unit/route/API tests, i18n strings, mock handlers, and review screenshots.",
+      "testing": "Updated/added tests in `automation-handlers.test.ts`, `factory-card-options.test.ts`, `table-metric-card.test.tsx`, `factories.test.tsx`, and `automation-service.api.test.ts`.",
+      "maintainerNote": "Awaiting maintainer review. GitHub Actions noted `.pr/` review screenshots convention."
+    },
+    {
+      "key": "MemStack-AI/Memstack-plugins#5",
+      "group": "organization",
+      "repository": {
+        "nameWithOwner": "MemStack-AI/Memstack-plugins",
+        "url": "https://github.com/MemStack-AI/Memstack-plugins",
+        "description": "",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "license": "See repo",
+        "topics": []
+      },
+      "number": 5,
+      "title": "MemStack plugins 0.1.6",
+      "url": "https://github.com/MemStack-AI/Memstack-plugins/pull/5",
+      "githubState": "MERGED",
+      "outcome": "merged",
+      "outcomeLabel": "Merged",
+      "category": "Release",
+      "area": "Plugins (0.1.6)",
+      "isDraft": false,
+      "authorAssociation": "MEMBER",
+      "createdAt": "2026-12-23T09:31:59Z",
+      "updatedAt": "2026-12-23T09:40:05Z",
+      "mergedAt": "2026-12-23T09:40:04Z",
+      "closedAt": "2026-12-23T09:40:04Z",
+      "headRefName": "release-0.1.6",
+      "baseRefName": "main",
+      "additions": 212,
+      "deletions": 104,
+      "changedFiles": 17,
+      "commits": 1,
+      "comments": 0,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "README.md",
+          "changeType": "MODIFIED",
+          "additions": 10,
+          "deletions": 4
+        },
+        {
+          "path": "plugins/README.md",
+          "changeType": "MODIFIED",
+          "additions": 10,
+          "deletions": 4
+        },
+        {
+          "path": "plugins/amp/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 20,
+          "deletions": 12
+        },
+        {
+          "path": "plugins/amp/index.ts",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "path": "plugins/antigravity/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 20,
+          "deletions": 12
+        },
+        {
+          "path": "plugins/antigravity/plugin.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/claude-code/.claude-plugin/plugin.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/claude-code/scripts/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 20,
+          "deletions": 12
+        },
+        {
+          "path": "plugins/claude-code/skills/memstack/SKILL.md",
+          "changeType": "MODIFIED",
+          "additions": 61,
+          "deletions": 13
+        },
+        {
+          "path": "plugins/claude-desktop/manifest.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/claude-desktop/server/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 20,
+          "deletions": 12
+        },
+        {
+          "path": "plugins/cline/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 20,
+          "deletions": 12
+        },
+        {
+          "path": "plugins/cline/index.js",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "path": "plugins/cline/package.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/opencode/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 20,
+          "deletions": 12
+        },
+        {
+          "path": "plugins/opencode/index.js",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "path": "plugins/opencode/package.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        }
+      ],
+      "summary": "Releases MemStack plugins `0.1.6` (Claude Code, Cline, Antigravity, OpenCode) and Claude Desktop extension `0.1.1`. Adds `mem sources use <source>...` (saved in `.memstack.json`), skill guidance for reading npm/PyPI packages and public GitHub repos without indexing (e.g., `npm:zod@3.23.8`), multi-version repo handling, and updated README docs covering JetBrains Junie, Warp, Continue, LM Studio, and Roo Code.",
+      "testing": "`claude plugin validate` passed for marketplace and Claude Code plugin; plugin tests passing.",
+      "maintainerNote": "Organization release PR merged into `main`."
+    },
+    {
+      "key": "MemStack-AI/Memstack-plugins#4",
+      "group": "organization",
+      "repository": {
+        "nameWithOwner": "MemStack-AI/Memstack-plugins",
+        "url": "https://github.com/MemStack-AI/Memstack-plugins",
+        "description": "",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "license": "See repo",
+        "topics": []
+      },
+      "number": 4,
+      "title": "Agentic Search & Memory positioning, /mfeed",
+      "url": "https://github.com/MemStack-AI/Memstack-plugins/pull/4",
+      "githubState": "MERGED",
+      "outcome": "merged",
+      "outcomeLabel": "Merged",
+      "category": "Feature / Docs",
+      "area": "Plugins / Positioning",
+      "isDraft": false,
+      "authorAssociation": "MEMBER",
+      "createdAt": "2026-12-14T13:01:09Z",
+      "updatedAt": "2026-12-14T13:01:22Z",
+      "mergedAt": "2026-12-14T13:01:22Z",
+      "closedAt": "2026-12-14T13:01:22Z",
+      "headRefName": "positioning",
+      "baseRefName": "main",
+      "additions": 127,
+      "deletions": 26,
+      "changedFiles": 11,
+      "commits": 1,
+      "comments": 0,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "path": "README.md",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 0
+        },
+        {
+          "path": "plugins/antigravity/plugin.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/claude-code/.claude-plugin/plugin.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/claude-code/commands/index.md",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "path": "plugins/claude-code/commands/mfeed.md",
+          "changeType": "ADDED",
+          "additions": 15,
+          "deletions": 0
+        },
+        {
+          "path": "plugins/claude-code/scripts/mem.mjs",
+          "changeType": "MODIFIED",
+          "additions": 67,
+          "deletions": 8
+        },
+        {
+          "path": "plugins/claude-code/skills/memstack/SKILL.md",
+          "changeType": "MODIFIED",
+          "additions": 33,
+          "deletions": 8
+        },
+        {
+          "path": "plugins/claude-desktop/manifest.json",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "path": "plugins/cline/package.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/opencode/package.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        }
+      ],
+      "summary": "Updates all plugin manifests, marketplace metadata, and README intro with Agentic Search & Memory positioning. Adds the `/mfeed` command to Claude Code and updates `/mem:index`, `mem.mjs`, and `SKILL.md`.",
+      "testing": "Exported from `Recall-AI` `main` (`4c79105` / `#158`) with LF normalization.",
+      "maintainerNote": "Organization PR merged into `main`."
+    },
+    {
+      "key": "MemStack-AI/Memstack-plugins#3",
+      "group": "organization",
+      "repository": {
+        "nameWithOwner": "MemStack-AI/Memstack-plugins",
+        "url": "https://github.com/MemStack-AI/Memstack-plugins",
+        "description": "",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "license": "See repo",
+        "topics": []
+      },
+      "number": 3,
+      "title": "MemStack plugins 0.1.5",
+      "url": "https://github.com/MemStack-AI/Memstack-plugins/pull/3",
+      "githubState": "MERGED",
+      "outcome": "merged",
+      "outcomeLabel": "Merged",
+      "category": "Release",
+      "area": "Plugins (0.1.5)",
+      "isDraft": false,
+      "authorAssociation": "MEMBER",
+      "createdAt": "2026-12-13T16:37:27Z",
+      "updatedAt": "2026-12-13T16:38:31Z",
+      "mergedAt": "2026-12-13T16:38:30Z",
+      "closedAt": "2026-12-13T16:38:31Z",
+      "headRefName": "release-0.1.5",
+      "baseRefName": "main",
+      "additions": 439,
+      "deletions": 69,
+      "changedFiles": 12,
+      "commits": 1,
+      "comments": 0,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "plugins/amp/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 55,
+          "deletions": 10
+        },
+        {
+          "path": "plugins/antigravity/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 55,
+          "deletions": 10
+        },
+        {
+          "path": "plugins/antigravity/plugin.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/claude-code/.claude-plugin/plugin.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/claude-code/commands/index.md",
+          "changeType": "ADDED",
+          "additions": 18,
+          "deletions": 0
+        },
+        {
+          "path": "plugins/claude-code/scripts/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 55,
+          "deletions": 10
+        },
+        {
+          "path": "plugins/claude-code/skills/memstack/SKILL.md",
+          "changeType": "MODIFIED",
+          "additions": 87,
+          "deletions": 5
+        },
+        {
+          "path": "plugins/claude-desktop/server/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 55,
+          "deletions": 10
+        },
+        {
+          "path": "plugins/cline/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 55,
+          "deletions": 10
+        },
+        {
+          "path": "plugins/cline/package.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/opencode/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 55,
+          "deletions": 10
+        },
+        {
+          "path": "plugins/opencode/package.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        }
+      ],
+      "summary": "Releases MemStack plugins `0.1.5` across Claude Code, Antigravity, Cline, and OpenCode. Adds the `/mem:index` command (whole-PC dry-run indexing or single folder/file/URL/repo/HuggingFace/PDF indexing), expands the skill to cover Context, Atlas, and Documents, and updates the shared session hook for Context Sync.",
+      "testing": "`claude plugin validate` passed for marketplace and `plugins/claude-code`; LF check passed.",
+      "maintainerNote": "Organization release PR merged into `main`."
+    },
+    {
+      "key": "MemStack-AI/Memstack-plugins#2",
+      "group": "organization",
+      "repository": {
+        "nameWithOwner": "MemStack-AI/Memstack-plugins",
+        "url": "https://github.com/MemStack-AI/Memstack-plugins",
+        "description": "",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "license": "See repo",
+        "topics": []
+      },
+      "number": 2,
+      "title": "MemStack plugins 0.1.4",
+      "url": "https://github.com/MemStack-AI/Memstack-plugins/pull/2",
+      "githubState": "MERGED",
+      "outcome": "merged",
+      "outcomeLabel": "Merged",
+      "category": "Release",
+      "area": "Plugins (0.1.4)",
+      "isDraft": false,
+      "authorAssociation": "MEMBER",
+      "createdAt": "2026-12-12T18:04:07Z",
+      "updatedAt": "2026-12-12T18:04:24Z",
+      "mergedAt": "2026-12-12T18:04:24Z",
+      "closedAt": "2026-12-12T18:04:24Z",
+      "headRefName": "release-0.1.4",
+      "baseRefName": "main",
+      "additions": 1241,
+      "deletions": 123,
+      "changedFiles": 19,
+      "commits": 1,
+      "comments": 0,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "plugins/README.md",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/amp/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 50,
+          "deletions": 22
+        },
+        {
+          "path": "plugins/antigravity/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 50,
+          "deletions": 22
+        },
+        {
+          "path": "plugins/antigravity/plugin.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/browser/redact.js",
+          "changeType": "MODIFIED",
+          "additions": 4,
+          "deletions": 3
+        },
+        {
+          "path": "plugins/claude-code/.claude-plugin/plugin.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/claude-code/commands/mterra.md",
+          "changeType": "ADDED",
+          "additions": 15,
+          "deletions": 0
+        },
+        {
+          "path": "plugins/claude-code/scripts/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 50,
+          "deletions": 22
+        },
+        {
+          "path": "plugins/claude-code/scripts/mem.mjs",
+          "changeType": "MODIFIED",
+          "additions": 48,
+          "deletions": 3
+        },
+        {
+          "path": "plugins/claude-code/skills/memstack/SKILL.md",
+          "changeType": "ADDED",
+          "additions": 279,
+          "deletions": 0
+        },
+        {
+          "path": "plugins/claude-desktop/README.md",
+          "changeType": "ADDED",
+          "additions": 10,
+          "deletions": 0
+        },
+        {
+          "path": "plugins/claude-desktop/manifest.json",
+          "changeType": "ADDED",
+          "additions": 32,
+          "deletions": 0
+        },
+        {
+          "path": "plugins/claude-desktop/server/hook.mjs",
+          "changeType": "ADDED",
+          "additions": 555,
+          "deletions": 0
+        },
+        {
+          "path": "plugins/claude-desktop/server/mcp.mjs",
+          "changeType": "ADDED",
+          "additions": 41,
+          "deletions": 0
+        },
+        {
+          "path": "plugins/cline/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 50,
+          "deletions": 22
+        },
+        {
+          "path": "plugins/cline/package.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/opencode/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 50,
+          "deletions": 22
+        },
+        {
+          "path": "plugins/opencode/index.js",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "path": "plugins/opencode/package.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        }
+      ],
+      "summary": "Releases MemStack plugins `0.1.4` and introduces the new Claude Desktop extension (`plugins/claude-desktop`). Adds `/mterra` (MemStack Terra research command), adds the initial `SKILL.md` (279 lines), removes deprecated Pages/standing-rules references from the shared session-start hook, and keeps hook cores byte-identical across plugins.",
+      "testing": "`claude plugin validate .` passed across marketplace and plugins.",
+      "maintainerNote": "Organization release PR merged into `main`."
+    },
+    {
+      "key": "MemStack-AI/Memstack-plugins#1",
+      "group": "organization",
+      "repository": {
+        "nameWithOwner": "MemStack-AI/Memstack-plugins",
+        "url": "https://github.com/MemStack-AI/Memstack-plugins",
+        "description": "",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "license": "See repo",
+        "topics": []
+      },
+      "number": 1,
+      "title": "MemStack plugins 0.1.3: recalled replies make no notes",
+      "url": "https://github.com/MemStack-AI/Memstack-plugins/pull/1",
+      "githubState": "MERGED",
+      "outcome": "merged",
+      "outcomeLabel": "Merged",
+      "category": "Release",
+      "area": "Plugins (0.1.3)",
+      "isDraft": false,
+      "authorAssociation": "MEMBER",
+      "createdAt": "2026-12-01T07:39:59Z",
+      "updatedAt": "2026-12-01T07:40:15Z",
+      "mergedAt": "2026-12-01T07:40:15Z",
+      "closedAt": "2026-12-01T07:40:15Z",
+      "headRefName": "release-0.1.3",
+      "baseRefName": "main",
+      "additions": 169,
+      "deletions": 29,
+      "changedFiles": 9,
+      "commits": 1,
+      "comments": 0,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "plugins/amp/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 33,
+          "deletions": 5
+        },
+        {
+          "path": "plugins/antigravity/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 33,
+          "deletions": 5
+        },
+        {
+          "path": "plugins/antigravity/plugin.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/claude-code/.claude-plugin/plugin.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/claude-code/scripts/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 33,
+          "deletions": 5
+        },
+        {
+          "path": "plugins/cline/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 33,
+          "deletions": 5
+        },
+        {
+          "path": "plugins/cline/package.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "plugins/opencode/hook.mjs",
+          "changeType": "MODIFIED",
+          "additions": 33,
+          "deletions": 5
+        },
+        {
+          "path": "plugins/opencode/package.json",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        }
+      ],
+      "summary": "Releases MemStack plugins `0.1.3` across Claude Code, Antigravity, Cline, and OpenCode. Updates the shared hook core so replies informed by another realm's recalled notes are saved under `### Assistant (recalled)` without generating cross-realm notes.",
+      "testing": "Source repo suites passing at export time (CLI 48, plugins 18, web 438).",
+      "maintainerNote": "Organization release PR merged into `main`."
+    },
+    {
+      "key": "stanfordnlp/stanza#1751",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "stanfordnlp/stanza",
+        "url": "https://github.com/stanfordnlp/stanza",
+        "description": "Stanford NLP Python library for tokenization, sentence segmentation, NER, and parsing of many human languages",
+        "stars": 7960,
+        "forks": 969,
+        "language": "Python",
+        "license": "See repo",
+        "topics": [
+          "python",
+          "nlp",
+          "natural-language-processing",
+          "machine-learning",
+          "deep-learning",
+          "artificial-intelligence",
+          "pytorch",
+          "universal-dependencies",
+          "named-entity-recognition",
+          "corenlp"
+        ]
+      },
+      "number": 1751,
+      "title": "Fix 5 issues: FoundationCache pickling, SSL verify, CoreNLP annotator errors, CorefUD discontinuous mentions, and BERT max_length",
+      "url": "https://github.com/stanfordnlp/stanza/pull/1751",
+      "githubState": "CLOSED",
+      "outcome": "closed_unmerged",
+      "outcomeLabel": "Closed (Unmerged)",
+      "category": "Bug Fix (Bundled)",
+      "area": "Core / Models / Server",
+      "isDraft": false,
+      "authorAssociation": "NONE",
+      "createdAt": "2026-11-28T06:06:23Z",
+      "updatedAt": "2026-11-28T06:14:37Z",
+      "mergedAt": null,
+      "closedAt": "2026-11-28T06:14:36Z",
+      "headRefName": "fix-5-issues",
+      "baseRefName": "dev",
+      "additions": 493,
+      "deletions": 76,
+      "changedFiles": 12,
+      "commits": 5,
+      "comments": 1,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "stanza/models/common/bert_embedding.py",
+          "changeType": "MODIFIED",
+          "additions": 31,
+          "deletions": 6
+        },
+        {
+          "path": "stanza/models/common/foundation_cache.py",
+          "changeType": "MODIFIED",
+          "additions": 9,
+          "deletions": 0
+        },
+        {
+          "path": "stanza/pipeline/core.py",
+          "changeType": "MODIFIED",
+          "additions": 5,
+          "deletions": 2
+        },
+        {
+          "path": "stanza/resources/common.py",
+          "changeType": "MODIFIED",
+          "additions": 51,
+          "deletions": 17
+        },
+        {
+          "path": "stanza/resources/installation.py",
+          "changeType": "MODIFIED",
+          "additions": 21,
+          "deletions": 17
+        },
+        {
+          "path": "stanza/server/client.py",
+          "changeType": "MODIFIED",
+          "additions": 82,
+          "deletions": 2
+        },
+        {
+          "path": "stanza/tests/common/test_bert_embedding.py",
+          "changeType": "MODIFIED",
+          "additions": 43,
+          "deletions": 0
+        },
+        {
+          "path": "stanza/tests/common/test_foundation_cache.py",
+          "changeType": "MODIFIED",
+          "additions": 30,
+          "deletions": 0
+        },
+        {
+          "path": "stanza/tests/datasets/coref/test_convert_udcoref.py",
+          "changeType": "MODIFIED",
+          "additions": 49,
+          "deletions": 0
+        },
+        {
+          "path": "stanza/tests/resources/test_common.py",
+          "changeType": "MODIFIED",
+          "additions": 38,
+          "deletions": 0
+        },
+        {
+          "path": "stanza/tests/server/test_client_props.py",
+          "changeType": "MODIFIED",
+          "additions": 49,
+          "deletions": 1
+        },
+        {
+          "path": "stanza/utils/datasets/coref/convert_udcoref.py",
+          "changeType": "MODIFIED",
+          "additions": 85,
+          "deletions": 31
+        }
+      ],
+      "summary": "Attempted to resolve 5 Stanza issues in one PR against `dev`: (1) `FoundationCache` pickling (`__getstate__`/`__setstate__` omitting `threading.Lock`, #1242/#1007), (2) `ssl_verify` / `STANZA_SSL_VERIFY` support for downloads (#557), (3) `CoreNLPClient` prerequisite-annotator error hints (#105), (4) CorefUD `[part/total]` discontinuous span parsing (#1468), and (5) clamping transformer `model_max_length` to `max_position_embeddings` (#1294).",
+      "testing": "Ran mocked/offline unit tests across the 5 modified modules (network/model tests deselected).",
+      "maintainerNote": "Closed by maintainer (`AngledLuffa`), who criticized bundling unrelated fixes and specifically challenged the CorefUD discontinuous-mention conversion approach."
+    },
+    {
+      "key": "freeCodeCamp/freeCodeCamp#71813",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "freeCodeCamp/freeCodeCamp",
+        "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+        "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+        "stars": 460717,
+        "forks": 46902,
+        "language": "TypeScript",
+        "license": "BSD-3-Clause",
+        "topics": [
+          "learn-to-code",
+          "nonprofits",
+          "programming",
+          "nodejs",
+          "react",
+          "d3",
+          "careers",
+          "education",
+          "teachers",
+          "javascript"
+        ]
+      },
+      "number": 71813,
+      "title": "fix(client): preserve state and alert on failed challenge submission",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/71813",
+      "githubState": "CLOSED",
+      "outcome": "closed_unmerged",
+      "outcomeLabel": "Closed (Unmerged)",
+      "category": "Bug Fix",
+      "area": "Learn Client / Redux",
+      "isDraft": false,
+      "authorAssociation": "NONE",
+      "createdAt": "2026-11-27T13:39:15Z",
+      "updatedAt": "2026-11-27T13:49:31Z",
+      "mergedAt": null,
+      "closedAt": "2026-11-27T13:49:21Z",
+      "headRefName": "fix/challenge-submission-failures",
+      "baseRefName": "main",
+      "additions": 312,
+      "deletions": 31,
+      "changedFiles": 4,
+      "commits": 1,
+      "comments": 1,
+      "reviews": 0,
+      "labels": [
+        "platform: learn",
+        "deprioritized"
+      ],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "client/src/templates/Challenges/redux/completion-epic-failure.test.js",
+          "changeType": "ADDED",
+          "additions": 212,
+          "deletions": 0
+        },
+        {
+          "path": "client/src/templates/Challenges/redux/completion-epic.js",
+          "changeType": "MODIFIED",
+          "additions": 62,
+          "deletions": 29
+        },
+        {
+          "path": "client/src/templates/Challenges/utils/post-update.test.ts",
+          "changeType": "ADDED",
+          "additions": 36,
+          "deletions": 0
+        },
+        {
+          "path": "client/src/templates/Challenges/utils/post-update.ts",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        }
+      ],
+      "summary": "Preserves client state and alerts the user when a challenge submission fails, modifying `completion-epic.js` and `post-update.ts` with new Jest/unit tests (`completion-epic-failure.test.js` and `post-update.test.ts`).",
+      "testing": "Added 248 lines of unit test coverage across 2 new test files.",
+      "maintainerNote": "Closed after automated checklist validation flagged unchecked items and placeholder `Closes #XXXXX`; labeled `platform: learn` and `deprioritized`."
+    },
+    {
+      "key": "freeCodeCamp/freeCodeCamp#71812",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "freeCodeCamp/freeCodeCamp",
+        "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+        "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+        "stars": 460717,
+        "forks": 46902,
+        "language": "TypeScript",
+        "license": "BSD-3-Clause",
+        "topics": [
+          "learn-to-code",
+          "nonprofits",
+          "programming",
+          "nodejs",
+          "react",
+          "d3",
+          "careers",
+          "education",
+          "teachers",
+          "javascript"
+        ]
+      },
+      "number": 71812,
+      "title": "fix(a11y): announce quiz score after submission",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/71812",
+      "githubState": "CLOSED",
+      "outcome": "closed_unmerged",
+      "outcomeLabel": "Closed (Unmerged)",
+      "category": "Accessibility",
+      "area": "Learn Client / Quiz",
+      "isDraft": false,
+      "authorAssociation": "NONE",
+      "createdAt": "2026-11-27T13:38:17Z",
+      "updatedAt": "2026-11-27T13:49:28Z",
+      "mergedAt": null,
+      "closedAt": "2026-11-27T13:49:18Z",
+      "headRefName": "fix/quiz-score-screen-reader-announcement",
+      "baseRefName": "main",
+      "additions": 322,
+      "deletions": 6,
+      "changedFiles": 3,
+      "commits": 1,
+      "comments": 1,
+      "reviews": 0,
+      "labels": [
+        "platform: learn",
+        "deprioritized"
+      ],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "client/src/templates/Challenges/components/completion-modal.tsx",
+          "changeType": "MODIFIED",
+          "additions": 3,
+          "deletions": 0
+        },
+        {
+          "path": "client/src/templates/Challenges/quiz/show.test.tsx",
+          "changeType": "ADDED",
+          "additions": 217,
+          "deletions": 0
+        },
+        {
+          "path": "client/src/templates/Challenges/quiz/show.tsx",
+          "changeType": "MODIFIED",
+          "additions": 102,
+          "deletions": 6
+        }
+      ],
+      "summary": "Improves screen-reader accessibility by announcing quiz scores after submission. Updates `completion-modal.tsx` and `quiz/show.tsx`, and adds `quiz/show.test.tsx` (217 lines).",
+      "testing": "Added 217 lines of unit test coverage in `client/src/templates/Challenges/quiz/show.test.tsx`.",
+      "maintainerNote": "Closed after automated checklist validation flagged unchecked items and placeholder `Closes #XXXXX`; labeled `platform: learn` and `deprioritized`."
+    },
+    {
+      "key": "google/zx#1508",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "google/zx",
+        "url": "https://github.com/google/zx",
+        "description": "A tool for writing better scripts",
+        "stars": 45897,
+        "forks": 1342,
+        "language": "JavaScript",
+        "license": "Apache-2.0",
+        "topics": [
+          "javascript",
+          "nodejs",
+          "shell",
+          "bash",
+          "cli",
+          "child-process",
+          "exec",
+          "pipe",
+          "spawn"
+        ]
+      },
+      "number": 1508,
+      "title": "fix: prevent shell options from environment variables",
+      "url": "https://github.com/google/zx/pull/1508",
+      "githubState": "CLOSED",
+      "outcome": "closed_unmerged",
+      "outcomeLabel": "Closed (Unmerged)",
+      "category": "Security Fix",
+      "area": "Core / CLI Docs",
+      "isDraft": false,
+      "authorAssociation": "NONE",
+      "createdAt": "2026-08-23T19:17:39Z",
+      "updatedAt": "2026-08-28T12:09:00Z",
+      "mergedAt": null,
+      "closedAt": "2026-08-28T12:09:00Z",
+      "headRefName": "fix-1435",
+      "baseRefName": "main",
+      "additions": 3,
+      "deletions": 11,
+      "changedFiles": 3,
+      "commits": 1,
+      "comments": 1,
+      "reviews": 1,
+      "labels": [],
+      "closingIssues": [
+        {
+          "number": 1435,
+          "title": "[Bug]: ZX_PREFIX / ZX_POSTFIX allow implicit global command injection via environment variables",
+          "url": "https://github.com/google/zx/issues/1435"
+        }
+      ],
+      "files": [
+        {
+          "path": "docs/cli.md",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 3
+        },
+        {
+          "path": "docs/shell.md",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 5
+        },
+        {
+          "path": "src/core.ts",
+          "changeType": "MODIFIED",
+          "additions": 0,
+          "deletions": 3
+        }
+      ],
+      "summary": "Addresses #1435 by removing `shell`, `prefix`, and `postfix` from `ENV_OPTS` in `src/core.ts` so `ZX_SHELL`, `ZX_PREFIX`, and `ZX_POSTFIX` environment variables cannot silently inject shell execution options, while preserving CLI and JS API configuration. Updated `docs/cli.md` and `docs/shell.md` accordingly.",
+      "testing": "Manually verified that `ZX_PREFIX`, `ZX_POSTFIX`, and `ZX_SHELL` are no longer loaded from the environment while other env vars keep working.",
+      "maintainerNote": "Approved by reviewer `@MuhammadNiazAli` (called straightforward and well-scoped), though closed unmerged; Google CLA check was pending/failed."
+    },
+    {
+      "key": "stanfordnlp/stanza#1668",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "stanfordnlp/stanza",
+        "url": "https://github.com/stanfordnlp/stanza",
+        "description": "Stanford NLP Python library for tokenization, sentence segmentation, NER, and parsing of many human languages",
+        "stars": 7960,
+        "forks": 969,
+        "language": "Python",
+        "license": "See repo",
+        "topics": [
+          "python",
+          "nlp",
+          "natural-language-processing",
+          "machine-learning",
+          "deep-learning",
+          "artificial-intelligence",
+          "pytorch",
+          "universal-dependencies",
+          "named-entity-recognition",
+          "corenlp"
+        ]
+      },
+      "number": 1668,
+      "title": "Fix loading MIMIC no-CharLM lemma model",
+      "url": "https://github.com/stanfordnlp/stanza/pull/1668",
+      "githubState": "MERGED",
+      "outcome": "merged",
+      "outcomeLabel": "Merged",
+      "category": "Bug Fix",
+      "area": "Lemma Trainer",
+      "isDraft": false,
+      "authorAssociation": "NONE",
+      "createdAt": "2026-08-23T08:33:39Z",
+      "updatedAt": "2026-08-23T17:47:41Z",
+      "mergedAt": "2026-08-23T17:34:02Z",
+      "closedAt": "2026-08-23T17:34:02Z",
+      "headRefName": "fix-mimic-nocharlm-keyerror",
+      "baseRefName": "main",
+      "additions": 41,
+      "deletions": 2,
+      "changedFiles": 2,
+      "commits": 1,
+      "comments": 3,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "stanza/models/lemma/trainer.py",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "path": "stanza/tests/lemma/test_lemma_trainer.py",
+          "changeType": "MODIFIED",
+          "additions": 39,
+          "deletions": 0
+        }
+      ],
+      "summary": "Fixes a `KeyError` when loading the English MIMIC no-CharLM lemma model (`mimic_nocharlm`). Treats `charlm_forward_file` and `charlm_backward_file` as optional checkpoint config keys using safe `.get()` lookups and adds a regression unit test covering checkpoints missing CharLM keys.",
+      "testing": "`python -m py_compile` and `git diff --check` passed; added `stanza/tests/lemma/test_lemma_trainer.py` (noted local Windows PyTorch DLL environment issue).",
+      "maintainerNote": "Merged the same day (2026-08-23) by `AngledLuffa`, who called it a helpful safety check even alongside model updates."
+    },
+    {
+      "key": "stanfordnlp/stanza#1667",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "stanfordnlp/stanza",
+        "url": "https://github.com/stanfordnlp/stanza",
+        "description": "Stanford NLP Python library for tokenization, sentence segmentation, NER, and parsing of many human languages",
+        "stars": 7960,
+        "forks": 969,
+        "language": "Python",
+        "license": "See repo",
+        "topics": [
+          "python",
+          "nlp",
+          "natural-language-processing",
+          "machine-learning",
+          "deep-learning",
+          "artificial-intelligence",
+          "pytorch",
+          "universal-dependencies",
+          "named-entity-recognition",
+          "corenlp"
+        ]
+      },
+      "number": 1667,
+      "title": "Fix loading MIMIC no-CharLM lemma model",
+      "url": "https://github.com/stanfordnlp/stanza/pull/1667",
+      "githubState": "CLOSED",
+      "outcome": "closed_unmerged",
+      "outcomeLabel": "Closed (Superseded by #1668)",
+      "category": "Bug Fix",
+      "area": "Lemma Trainer",
+      "isDraft": false,
+      "authorAssociation": "NONE",
+      "createdAt": "2026-08-23T08:28:07Z",
+      "updatedAt": "2026-08-23T08:29:37Z",
+      "mergedAt": null,
+      "closedAt": "2026-08-23T08:29:37Z",
+      "headRefName": "fix-mimic-nocharlm-keyerror",
+      "baseRefName": "main",
+      "additions": 41,
+      "deletions": 2,
+      "changedFiles": 2,
+      "commits": 1,
+      "comments": 0,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "stanza/models/lemma/trainer.py",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "path": "stanza/tests/lemma/test_lemma_trainer.py",
+          "changeType": "MODIFIED",
+          "additions": 39,
+          "deletions": 0
+        }
+      ],
+      "summary": "Initial submission for the MIMIC no-CharLM lemma model `KeyError` fix (same 2-file patch and regression test as #1668) opened with the default PR template body before being replaced 5 minutes later by the completed PR #1668.",
+      "testing": "Same patch and test file as merged PR #1668.",
+      "maintainerNote": "Superseded by [#1668](https://github.com/stanfordnlp/stanza/pull/1668), which was merged on 2026-08-23."
+    },
+    {
+      "key": "firstcontributions/first-contributions#123686",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "firstcontributions/first-contributions",
+        "url": "https://github.com/firstcontributions/first-contributions",
+        "description": "🚀✨ Help beginners to contribute to open source projects",
+        "stars": 57381,
+        "forks": 114902,
+        "language": "Documentation / Markdown",
+        "license": "MIT",
+        "topics": [
+          "open-source",
+          "tutorial",
+          "contribution",
+          "beginner",
+          "beginner-friendly",
+          "contributions-welcome",
+          "good-first-issue",
+          "contribute",
+          "good-first-contribution",
+          "good-first-pr"
+        ]
+      },
+      "number": 123686,
+      "title": "andrewcodess to Contributors list",
+      "url": "https://github.com/firstcontributions/first-contributions/pull/123686",
+      "githubState": "MERGED",
+      "outcome": "merged",
+      "outcomeLabel": "Merged",
+      "category": "Documentation",
+      "area": "Contributors List",
+      "isDraft": false,
+      "authorAssociation": "CONTRIBUTOR",
+      "createdAt": "2026-08-23T07:46:10Z",
+      "updatedAt": "2026-08-23T07:46:47Z",
+      "mergedAt": "2026-08-23T07:46:22Z",
+      "closedAt": "2026-08-23T07:46:22Z",
+      "headRefName": "andrewcodess",
+      "baseRefName": "main",
+      "additions": 1,
+      "deletions": 0,
+      "changedFiles": 1,
+      "commits": 1,
+      "comments": 1,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [],
+      "files": [
+        {
+          "path": "Contributors.md",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 0
+        }
+      ],
+      "summary": "First open-source workflow PR: added contributor handle `andrewcodess` to `Contributors.md`.",
+      "testing": "Single-line verified addition to `Contributors.md`.",
+      "maintainerNote": "Merged automatically via the `first-contributions` onboarding workflow."
+    }
+  ],
+  "forkStaging": {
+    "repository": "notsoravii/freeCodeCamp",
+    "url": "https://github.com/notsoravii/freeCodeCamp",
+    "totalPRs": 12,
+    "merged": 10,
+    "open": 2,
+    "closed": 0,
+    "prs": [
+      {
+        "number": 12,
+        "title": "fix(client): deduplicate identical challenge page titles",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/12",
+        "state": "MERGED",
+        "createdAt": "2026-11-27T13:39:30Z",
+        "additions": 91,
+        "deletions": 35,
+        "changedFiles": 13
+      },
+      {
+        "number": 11,
+        "title": "fix(client): invoke error action creators in settings sagas",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/11",
+        "state": "MERGED",
+        "createdAt": "2026-11-27T13:39:26Z",
+        "additions": 182,
+        "deletions": 33,
+        "changedFiles": 2
+      },
+      {
+        "number": 10,
+        "title": "fix(a11y): enable screen reader mode in interactive editor",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/10",
+        "state": "MERGED",
+        "createdAt": "2026-11-27T13:39:23Z",
+        "additions": 212,
+        "deletions": 45,
+        "changedFiles": 4
+      },
+      {
+        "number": 9,
+        "title": "fix(client): add copy-selection action in editor",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/9",
+        "state": "OPEN",
+        "createdAt": "2026-11-27T13:39:19Z",
+        "additions": 231,
+        "deletions": 18,
+        "changedFiles": 4
+      },
+      {
+        "number": 8,
+        "title": "fix(a11y): announce quiz score after submission",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/8",
+        "state": "MERGED",
+        "createdAt": "2026-11-27T13:39:15Z",
+        "additions": 322,
+        "deletions": 6,
+        "changedFiles": 3
+      },
+      {
+        "number": 7,
+        "title": "fix(client): preserve state on failed challenge submission",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/7",
+        "state": "MERGED",
+        "createdAt": "2026-11-27T13:39:11Z",
+        "additions": 312,
+        "deletions": 31,
+        "changedFiles": 4
+      },
+      {
+        "number": 6,
+        "title": "fix(tools): translate py, css, ts, and tsx comments",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/6",
+        "state": "MERGED",
+        "createdAt": "2026-11-27T13:39:07Z",
+        "additions": 270,
+        "deletions": 11,
+        "changedFiles": 4
+      },
+      {
+        "number": 5,
+        "title": "fix(curriculum): clarify Big O bounds in JS data structures",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/5",
+        "state": "MERGED",
+        "createdAt": "2026-11-27T13:39:03Z",
+        "additions": 41,
+        "deletions": 19,
+        "changedFiles": 1
+      },
+      {
+        "number": 4,
+        "title": "fix(curriculum): expand JS dynamic programming review",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/4",
+        "state": "MERGED",
+        "createdAt": "2026-11-27T13:38:56Z",
+        "additions": 76,
+        "deletions": 3,
+        "changedFiles": 1
+      },
+      {
+        "number": 3,
+        "title": "fix(curriculum): fix PetMood enum tests in Digital Pet Game",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/3",
+        "state": "MERGED",
+        "createdAt": "2026-11-27T13:38:52Z",
+        "additions": 41,
+        "deletions": 17,
+        "changedFiles": 1
+      },
+      {
+        "number": 2,
+        "title": "fix(curriculum): use loose null check in normalizer",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/2",
+        "state": "OPEN",
+        "createdAt": "2026-11-27T13:38:48Z",
+        "additions": 9,
+        "deletions": 9,
+        "changedFiles": 5
+      },
+      {
+        "number": 1,
+        "title": "fix(curriculum): allow type hints in Player Interface tests",
+        "url": "https://github.com/notsoravii/freeCodeCamp/pull/1",
+        "state": "MERGED",
+        "createdAt": "2026-11-27T13:38:43Z",
+        "additions": 32,
+        "deletions": 4,
+        "changedFiles": 1
+      }
+    ]
+  }
+}

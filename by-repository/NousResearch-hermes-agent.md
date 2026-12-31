@@ -7,7 +7,7 @@
 | Field | Value |
 | :--- | :--- |
 | **Category** | Third-Party Upstream Open-Source |
-| **Stars** | 277,763 |
+| **Stars** | 278,348 |
 | **Forks** | 63,869 |
 | **Primary Language** | Python |
 | **License** | See repo |
@@ -139,7 +139,7 @@
 
 **Testing / Verification:** Added regression tests verifying no count label appears for `execute_code` results while legitimate `*_total` fields still display alongside byte fields. Verified by `whyyagswhy` at head `0b51aadf`.
 
-**Status & Maintainer Notes:** Verified by reviewer `whyyagswhy` (`tests, lint, typecheck, checks and health pass, and both new tests fail on main`).
+**Status & Maintainer Notes:** Verified by reviewer `whyyagswhy` (`tests, lint, typecheck, checks and health pass, and both new tests fail on main`). As of 2026-12-31 the branch conflicts with `main` and needs a rebase.
 
 <details>
 <summary>Files changed (2)</summary>

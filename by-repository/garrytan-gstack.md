@@ -7,7 +7,7 @@
 | Field | Value |
 | :--- | :--- |
 | **Category** | Third-Party Upstream Open-Source |
-| **Stars** | 146,462 |
+| **Stars** | 146,609 |
 | **Forks** | 21,570 |
 | **Primary Language** | TypeScript |
 | **License** | MIT |
@@ -125,6 +125,6 @@
 | Date | PR | Type | Summary |
 | :---: | :--- | :---: | :--- |
 | 2026-12-30 | [garrytan/gstack#6016](https://github.com/garrytan/gstack/pull/6016) | `COMMENT` | Flagged `scope.isConnected` form-field shadowing (vs prototype calls below it) and `ElementHandle` leaks on error paths in `clean-text.ts:552` and `server.ts:1144`. |
-| 2026-12-30 | [garrytan/gstack#6003](https://github.com/garrytan/gstack/pull/6003) | `COMMENT` | Noted empty-string and trailing-slash edge cases in `isCoveredByExclusion` and minor `archivesHiddenNote` wording when matching `Xcode/Archives` directly. |
+| 2026-12-30 | [garrytan/gstack#6003](https://github.com/garrytan/gstack/pull/6003) | `COMMENT` | Noted empty-string and trailing-slash edge cases in `isCoveredByExclusion` and minor `archivesHiddenNote` wording when matching `Xcode/Archives` directly. PR closed 2026-12-30; its change landed on `main` via [#6025](https://github.com/garrytan/gstack/pull/6025), credited to its author. |
 
 ---

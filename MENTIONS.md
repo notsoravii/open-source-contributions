@@ -6,7 +6,7 @@ Every public mention, co-authored commit on `main`, salvage credit, review verdi
 
 ---
 
-## Garry Tan (CEO of YC) / [`garrytan/gstack`](https://github.com/garrytan/gstack) (146,462 stars)
+## Garry Tan (CEO of YC) / [`garrytan/gstack`](https://github.com/garrytan/gstack) (146,609 stars)
 
 **All 3 of `@notsoravii`'s PRs (`#5884`, `#5885`, `#5886`) landed on `main` via PRs authored by `@garrytan`, each carrying `Co-authored-by: notsoravii`.**
 
@@ -27,7 +27,7 @@ Every public mention, co-authored commit on `main`, salvage credit, review verdi
 
 ---
 
-## Nous Research / [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent) (277,763 stars)
+## Nous Research / [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent) (278,348 stars)
 
 **2 PRs (`#176663` and `#176664`) salvaged and merged onto `main` by `@teknium1` in `#178029` and `#180029` with authorship kept and PR credit, 1 open PR triaged `keep_open` (`salvageability=high`) by `@teknium1`, and 4/4 PRs independently `VERIFIED` by `@whyyagswhy`.**
 

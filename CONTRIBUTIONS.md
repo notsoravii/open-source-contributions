@@ -14,7 +14,7 @@ Complete, detailed log of all **23 external public pull requests** authored by [
 
 ## Third-Party Upstream Pull Requests
 
-> **18 PRs** across **8 repositories** (combined **1,092,925 stars**): **2 merged directly**, **5 landed on `main` with author/co-author credit**, **6 open**, **5 closed unmerged**.
+> **18 PRs** across **8 repositories** (combined **1,093,730 stars**): **2 merged directly**, **5 landed on `main` with author/co-author credit**, **6 open**, **5 closed unmerged**.
 
 ### [nextjs/adapter-vercel#213](https://github.com/nextjs/adapter-vercel/pull/213) — fix(routing): preserve anchor and skip external/unmatched afterFiles rewrites
 
@@ -268,7 +268,7 @@ Complete, detailed log of all **23 external public pull requests** authored by [
 
 **Testing / Verification:** Added regression tests verifying no count label appears for `execute_code` results while legitimate `*_total` fields still display alongside byte fields. Verified by `whyyagswhy` at head `0b51aadf`.
 
-**Status & Maintainer Notes:** Verified by reviewer `whyyagswhy` (`tests, lint, typecheck, checks and health pass, and both new tests fail on main`).
+**Status & Maintainer Notes:** Verified by reviewer `whyyagswhy` (`tests, lint, typecheck, checks and health pass, and both new tests fail on main`). As of 2026-12-31 the branch conflicts with `main` and needs a rebase.
 
 <details>
 <summary>Files changed (2)</summary>
@@ -298,7 +298,7 @@ Complete, detailed log of all **23 external public pull requests** authored by [
 
 **Testing / Verification:** Added `tests/e2e/home-agent-model-picker-responsive.spec.ts` verifying real bounding boxes on 320px and 390px mobile viewports.
 
-**Status & Maintainer Notes:** Awaiting maintainer review. GitHub Actions noted `.pr/picker-before.png` artifact convention.
+**Status & Maintainer Notes:** Awaiting maintainer review; no conflicts with `main` as of 2026-12-31. The "Validate PR description" check fails until a human-written testing note is added and a linked issue carries the `bug` label.
 
 <details>
 <summary>Files changed (3)</summary>
@@ -329,7 +329,7 @@ Complete, detailed log of all **23 external public pull requests** authored by [
 
 **Testing / Verification:** Updated/added tests in `automation-handlers.test.ts`, `factory-card-options.test.ts`, `table-metric-card.test.tsx`, `factories.test.tsx`, and `automation-service.api.test.ts`.
 
-**Status & Maintainer Notes:** Awaiting maintainer review. GitHub Actions noted `.pr/` review screenshots convention.
+**Status & Maintainer Notes:** Awaiting maintainer review. As of 2026-12-31 the branch conflicts with `main` and needs a rebase. The "Validate PR description" check fails until a human-written testing note is added.
 
 <details>
 <summary>Files changed (16)</summary>

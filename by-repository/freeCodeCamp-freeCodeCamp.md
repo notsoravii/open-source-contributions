@@ -7,7 +7,7 @@
 | Field | Value |
 | :--- | :--- |
 | **Category** | Third-Party Upstream Open-Source |
-| **Stars** | 460,717 |
+| **Stars** | 460,737 |
 | **Forks** | 46,902 |
 | **Primary Language** | TypeScript |
 | **License** | BSD-3-Clause |

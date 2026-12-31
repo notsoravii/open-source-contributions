@@ -26,7 +26,7 @@ A complete, verified record of every external public pull request authored by **
 
 \* *"Landed on `main`" = closed pull requests whose fix was merged into upstream `main` via another maintainer PR with `@notsoravii` credited as author or co-author (`garrytan/gstack#5885` → `#5906`, `garrytan/gstack#5886` → `#5965`, `garrytan/gstack#5884` → `#5967` / `#5983`, `NousResearch/hermes-agent#176663` → `#178029`, `NousResearch/hermes-agent#176664` → `#180029`).*
 
-- **Combined stars across 8 third-party upstream repositories:** **1,092,925**
+- **Combined stars across 8 third-party upstream repositories:** **1,093,730**
 - **Core focus areas:** AI agent desktop UX, mobile responsiveness, CLI/proxy diagnostics, NLP/ML library bug fixes, shell security, accessibility, and developer tooling plugins
 - **Languages touched:** TypeScript, Python, JavaScript, CSS, Markdown
 - **Active window:** `2026-08-23` → `2026-12-31` (snapshot refreshed `2026-12-31`)
@@ -37,12 +37,12 @@ A complete, verified record of every external public pull request authored by **
 
 | Repository | Stars | Primary Lang | PRs | Breakdown | Detailed Page |
 | :--- | :---: | :---: | :---: | :--- | :---: |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,717 | TypeScript | **2** | 2 closed | [View](by-repository/freeCodeCamp-freeCodeCamp.md) |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 277,763 | Python | **4** | 2 landed, 2 open | [View](by-repository/NousResearch-hermes-agent.md) |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 146,462 | TypeScript | **3** | 3 landed | [View](by-repository/garrytan-gstack.md) |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,696 | TypeScript | **2** | 2 open | [View](by-repository/OpenHands-OpenHands.md) |
-| [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | 57,381 | Documentation / Markdown | **1** | 1 merged | [View](by-repository/firstcontributions-first-contributions.md) |
-| [google/zx](https://github.com/google/zx) | 45,897 | JavaScript | **1** | 1 closed | [View](by-repository/google-zx.md) |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,737 | TypeScript | **2** | 2 closed | [View](by-repository/freeCodeCamp-freeCodeCamp.md) |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,348 | Python | **4** | 2 landed, 2 open | [View](by-repository/NousResearch-hermes-agent.md) |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 146,609 | TypeScript | **3** | 3 landed | [View](by-repository/garrytan-gstack.md) |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,743 | TypeScript | **2** | 2 open | [View](by-repository/OpenHands-OpenHands.md) |
+| [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | 57,391 | Documentation / Markdown | **1** | 1 merged | [View](by-repository/firstcontributions-first-contributions.md) |
+| [google/zx](https://github.com/google/zx) | 45,893 | JavaScript | **1** | 1 closed | [View](by-repository/google-zx.md) |
 | [stanfordnlp/stanza](https://github.com/stanfordnlp/stanza) | 7,960 | Python | **3** | 1 merged, 2 closed | [View](by-repository/stanfordnlp-stanza.md) |
 | [nextjs/adapter-vercel](https://github.com/nextjs/adapter-vercel) | 49 | TypeScript | **2** | 2 open | [View](by-repository/nextjs-adapter-vercel.md) |
 | [MemStack-AI/Memstack-plugins](https://github.com/MemStack-AI/Memstack-plugins) *(org)* | 1 | JavaScript | **5** | 5 merged | [View](by-repository/MemStack-AI-Memstack-plugins.md) |
@@ -105,9 +105,9 @@ Full per-PR write-ups (summary, testing notes, maintainer comments, and every mo
 | [NousResearch/hermes-agent#176664](https://github.com/NousResearch/hermes-agent/pull/176664) | fix(desktop): show the "Waiting for network" notice instead of a slow model | Bug Fix | 🟢 Landed on `main`* | 2026-12-26 | `+12/-1` (2f) | Landed on `main` via #180029 (`2547c2d6b5`) |
 | [NousResearch/hermes-agent#176663](https://github.com/NousResearch/hermes-agent/pull/176663) | fix(desktop): show the preview in windows narrower than 1024px | Bug Fix | 🟢 Landed on `main`* | 2026-12-26 | `+134/-0` (3f) | Landed on `main` via #178029 (`6a52c0a7f4`) |
 | [NousResearch/hermes-agent#176661](https://github.com/NousResearch/hermes-agent/pull/176661) | fix(desktop): give the past-chat search row its finished title and icon | Bug Fix | 🟡 Open | 2026-12-26 | `+32/-3` (2f) | Triaged `keep_open` (`salvageability=high`) |
-| [NousResearch/hermes-agent#176660](https://github.com/NousResearch/hermes-agent/pull/176660) | fix(desktop): stop showing output size as a result count on code steps | Bug Fix | 🟡 Open | 2026-12-26 | `+26/-1` (2f) | Verified by reviewer; awaiting merge |
-| [OpenHands/OpenHands#21058](https://github.com/OpenHands/OpenHands/pull/21058) | fix(chat): keep the agent and model picker on screen on a phone | Bug Fix | 🟡 Open | 2026-12-24 | `+127/-12` (3f) | Open for review (Fixes #20652) |
-| [OpenHands/OpenHands#21056](https://github.com/OpenHands/OpenHands/pull/21056) | feat(factories): let a Table card's row count be set on the page | Feature | 🟡 Open | 2026-12-24 | `+381/-26` (16f) | Open for review (Fixes #20943) |
+| [NousResearch/hermes-agent#176660](https://github.com/NousResearch/hermes-agent/pull/176660) | fix(desktop): stop showing output size as a result count on code steps | Bug Fix | 🟡 Open | 2026-12-26 | `+26/-1` (2f) | Verified by reviewer; needs a rebase on `main` |
+| [OpenHands/OpenHands#21058](https://github.com/OpenHands/OpenHands/pull/21058) | fix(chat): keep the agent and model picker on screen on a phone | Bug Fix | 🟡 Open | 2026-12-24 | `+127/-12` (3f) | Open & mergeable; PR description check needs a human testing note (Fixes #20652) |
+| [OpenHands/OpenHands#21056](https://github.com/OpenHands/OpenHands/pull/21056) | feat(factories): let a Table card's row count be set on the page | Feature | 🟡 Open | 2026-12-24 | `+381/-26` (16f) | Open; needs a rebase and a human testing note (Fixes #20943) |
 | [stanfordnlp/stanza#1751](https://github.com/stanfordnlp/stanza/pull/1751) | Fix 5 issues: FoundationCache pickling, SSL verify, CoreNLP annotator errors, CorefUD discontinuous mentions, and BERT max_length | Bug Fix (Bundled) | ⚪ Closed | 2026-11-28 | `+493/-76` (12f) | Closed (5 issues bundled; see notes) |
 | [freeCodeCamp/freeCodeCamp#71813](https://github.com/freeCodeCamp/freeCodeCamp/pull/71813) | fix(client): preserve state and alert on failed challenge submission | Bug Fix | ⚪ Closed | 2026-11-27 | `+312/-31` (4f) | Closed (`deprioritized`; checklist bot) |
 | [freeCodeCamp/freeCodeCamp#71812](https://github.com/freeCodeCamp/freeCodeCamp/pull/71812) | fix(a11y): announce quiz score after submission | Accessibility | ⚪ Closed | 2026-11-27 | `+322/-6` (3f) | Closed (`deprioritized`; checklist bot) |
@@ -143,7 +143,7 @@ Technical `COMMENT` reviews submitted on third-party open pull requests on `2026
 | 2026-12-30 | [nextjs/adapter-vercel#207](https://github.com/nextjs/adapter-vercel/pull/207) | Behavior equivalence check, changeset/test overlap with `#208`, resolved-entry assertion suggestion |
 | 2026-12-30 | [nextjs/adapter-vercel#206](https://github.com/nextjs/adapter-vercel/pull/206) | `findIndex(...) + 1` edge case, unused `500.html` write, preview deploy check note |
 | 2026-12-30 | [garrytan/gstack#6016](https://github.com/garrytan/gstack/pull/6016) | `scope.isConnected` form-field shadowing and `ElementHandle` leaks on error paths |
-| 2026-12-30 | [garrytan/gstack#6003](https://github.com/garrytan/gstack/pull/6003) | `isCoveredByExclusion` empty-string / trailing-slash edge cases and `archivesHiddenNote` wording |
+| 2026-12-30 | [garrytan/gstack#6003](https://github.com/garrytan/gstack/pull/6003) | `isCoveredByExclusion` empty-string / trailing-slash edge cases and `archivesHiddenNote` wording. PR closed 2026-12-30; its change landed on `main` via [#6025](https://github.com/garrytan/gstack/pull/6025), credited to its author. |
 
 ## Tracked Upstream Audit Findings
 
@@ -173,7 +173,7 @@ Technical `COMMENT` reviews submitted on third-party open pull requests on `2026
 open-source-contributions/
 ├── README.md                                 # Overview, metrics, maintainer mentions & complete PR index
 ├── MENTIONS.md                               # Every Garry Tan (CEO of YC) & Nous Research mention, credit & review
-├── CONTRIBUTIONS.md                          # Full write-up of all 22 external PRs + changed file lists
+├── CONTRIBUTIONS.md                          # Full write-up of all 23 external PRs + changed file lists
 ├── by-repository/                            # Dedicated markdown page for each of the 9 repositories
 ├── assets/activity-graph.svg                 # Animated contribution activity graph (auto-refreshed)
 ├── data/contributions.json                   # Structured JSON snapshot (all metadata & stats)

@@ -2,7 +2,7 @@
 
 [← Back to README](README.md) · [All PR Details](CONTRIBUTIONS.md) · [Machine-Readable Data](data/contributions.json)
 
-Every public mention, co-authored commit on `main`, salvage credit, review verdict, and issue thank-you referencing [@notsoravii](https://github.com/notsoravii) across **`garrytan/gstack`** and **`NousResearch/hermes-agent`** (verified as of **2026-12-30**).
+Every public mention, co-authored commit on `main`, salvage credit, review verdict, and issue thank-you referencing [@notsoravii](https://github.com/notsoravii) across **`garrytan/gstack`** and **`NousResearch/hermes-agent`** (verified as of **2026-12-31**).
 
 ---
 
@@ -29,10 +29,12 @@ Every public mention, co-authored commit on `main`, salvage credit, review verdi
 
 ## Nous Research / [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent) (277,763 stars)
 
-**1 PR (`#176663`) salvaged and merged onto `main` by `@teknium1` in `#178029` with authorship credit, 1 open PR triaged `keep_open` (`salvageability=high`) by `@teknium1`, and 4/4 PRs independently `VERIFIED` by `@whyyagswhy`.**
+**2 PRs (`#176663` and `#176664`) salvaged and merged onto `main` by `@teknium1` in `#178029` and `#180029` with authorship kept and PR credit, 1 open PR triaged `keep_open` (`salvageability=high`) by `@teknium1`, and 4/4 PRs independently `VERIFIED` by `@whyyagswhy`.**
 
 | Date | By | PR / Review / Comment | Status | Verbatim Credit / Mention |
 | :---: | :--- | :--- | :---: | :--- |
+| 2026-12-31 | `@teknium1` | [fix(desktop): the chat says when it is waiting for the network, and a dismissed credits banner stays away (#180029)](https://github.com/NousResearch/hermes-agent/pull/180029)<br>Merge commit: [`2547c2d6b5`](https://github.com/NousResearch/hermes-agent/commit/2547c2d6b5d85fed81887733913ef3497a5e2c60) | MERGED | **Credit** — Salvage of #176664 by @notsoravii. (Includes commit [`542c77e75e`](https://github.com/NousResearch/hermes-agent/commit/542c77e75eed6bd0d46430ab78bec61f98da91e9) authored by `notsoravii`.) |
+| 2026-12-31 | `@teknium1` | [Closing thank-you on PR #176664](https://github.com/NousResearch/hermes-agent/pull/176664#issuecomment-8242908217) | CLOSED (landed via #180029) | Thank you @notsoravii. Your fix is on main with #180029 (2547c2d6b5), with your authorship kept and credit in the PR. We rebuilt it on current main and tested it with related reports. Closing this one, since the work has landed; if you still see the problem on current main, please say so here. |
 | 2026-12-28 | `@teknium1` | [fix(desktop): HTML previews fill the panel in medium windows and on phones, and open from Overview in the Webapp (#178029)](https://github.com/NousResearch/hermes-agent/pull/178029)<br>Merge commit: [`6a52c0a7`](https://github.com/NousResearch/hermes-agent/commit/6a52c0a7f41994317f8b7bbbbe47b372b2dc30df) | MERGED | **Credit** — Salvage of #176663 by @notsoravii |
 | 2026-12-28 | `@teknium1` | [Closing thank-you on PR #176663](https://github.com/NousResearch/hermes-agent/pull/176663#issuecomment-8147819154) | CLOSED (landed via #178029) | Thank you @notsoravii. Your change is now on main as part of #178029 (merged as 6a52c0a7f4), with your commits and authorship kept: the HTML preview shows in windows and phones narrower than 1024px. |
 | 2026-12-29 | `@teknium1` | [Maintainer review on PR #176661 (past-chat search row title & icon)](https://github.com/NousResearch/hermes-agent/pull/176661#pullrequestreview-6549283022) | OPEN (keep_open) | Verdict: `keep_open`, `salvageability=high` — "Thanks for covering both the direct and bridged search rows. The mismatch remains on current main..." |

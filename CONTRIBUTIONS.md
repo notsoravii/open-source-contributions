@@ -2,7 +2,7 @@
 
 [← Back to README](README.md) · [Mentions & Credits](MENTIONS.md) · [Machine-Readable Data](data/contributions.json)
 
-Complete, detailed log of all **22 external public pull requests** authored by [@notsoravii](https://github.com/notsoravii) as of **2026-12-30**.
+Complete, detailed log of all **22 external public pull requests** authored by [@notsoravii](https://github.com/notsoravii) as of **2026-12-31**.
 
 ## Quick Index
 
@@ -14,7 +14,7 @@ Complete, detailed log of all **22 external public pull requests** authored by [
 
 ## Third-Party Upstream Pull Requests
 
-> **17 PRs** across **8 repositories** (combined **1,092,925 stars**): **2 merged directly**, **4 landed on `main` with author/co-author credit**, **6 open**, **5 closed unmerged**.
+> **17 PRs** across **8 repositories** (combined **1,092,925 stars**): **2 merged directly**, **5 landed on `main` with author/co-author credit**, **5 open**, **5 closed unmerged**.
 
 ### [nextjs/adapter-vercel#211](https://github.com/nextjs/adapter-vercel/pull/211) — fix: omit images config when unoptimized or using a custom loader
 
@@ -134,9 +134,9 @@ Complete, detailed log of all **22 external public pull requests** authored by [
 
 ### [NousResearch/hermes-agent#176664](https://github.com/NousResearch/hermes-agent/pull/176664) — fix(desktop): show the "Waiting for network" notice instead of a slow model
 
-![Open](https://img.shields.io/badge/Open-1a7f37?style=flat-square&logo=github) · **Bug Fix** · **Desktop UI**
+![Landed on main](https://img.shields.io/badge/Landed_on_main-2ea44f?style=flat-square&logo=git) · **Bug Fix** · **Desktop UI**
 
-**Opened:** 2026-12-26 · **Updated:** 2026-12-26
+**Opened:** 2026-12-26 · **Closed:** 2026-12-31 · **Updated:** 2026-12-31
 
 **Diff:** `+12 / -1` across **2** files · **Commits:** 1 · **Branch:** `fix/desktop-network-wait-notice` → `main`
   
@@ -148,7 +148,7 @@ Complete, detailed log of all **22 external public pull requests** authored by [
 
 **Testing / Verification:** Added unit tests matching `_announce_wait` byte-for-byte (with and without stop hint). Community verification (`whyyagswhy`) reported tests, lint, typecheck, and checks passing, with new cases failing on `main`.
 
-**Status & Maintainer Notes:** Verified by reviewer `whyyagswhy` at head `accb2754`.
+**Status & Maintainer Notes:** Closed in favor of upstream merge [#180029](https://github.com/NousResearch/hermes-agent/pull/180029) (`2547c2d6b5`): maintainer `@teknium1` confirmed the fix landed on `main` with authorship preserved (commit [`542c77e75e`](https://github.com/NousResearch/hermes-agent/commit/542c77e75eed6bd0d46430ab78bec61f98da91e9)) and credit in the PR body (`Salvage of #176664 by @notsoravii.`). Previously verified by reviewer `whyyagswhy` at head `accb2754`.
 
 <details>
 <summary>Files changed (2)</summary>

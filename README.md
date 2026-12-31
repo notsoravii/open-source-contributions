@@ -2,7 +2,7 @@
 
 A complete, verified record of every external public pull request authored by **armin** ([@notsoravii](https://github.com/notsoravii)).
 
-![External PRs](https://img.shields.io/badge/External_PRs-22-0969da?style=flat-square&logo=github) ![Upstream Repos](https://img.shields.io/badge/Upstream_Repos-8-24292f?style=flat-square) ![Merged](https://img.shields.io/badge/Directly_Merged-7-6f42c1?style=flat-square) ![Landed on main](https://img.shields.io/badge/Landed_on_main-4-2ea44f?style=flat-square) ![Open](https://img.shields.io/badge/Open-6-bf8700?style=flat-square) ![Snapshot](https://img.shields.io/badge/Snapshot-2026--12--30-57606a?style=flat-square)
+![External PRs](https://img.shields.io/badge/External_PRs-22-0969da?style=flat-square&logo=github) ![Upstream Repos](https://img.shields.io/badge/Upstream_Repos-8-24292f?style=flat-square) ![Merged](https://img.shields.io/badge/Directly_Merged-7-6f42c1?style=flat-square) ![Landed on main](https://img.shields.io/badge/Landed_on_main-5-2ea44f?style=flat-square) ![Open](https://img.shields.io/badge/Open-5-bf8700?style=flat-square) ![Snapshot](https://img.shields.io/badge/Snapshot-2026--12--31-57606a?style=flat-square)
 
 > **Transparency note:** Counts strictly separate **third-party upstream open-source PRs** (`17` PRs across `8` repos) from **organization open-source releases** (`5` PRs in `MemStack-AI/Memstack-plugins`) and **personal fork staging PRs** (`12` PRs in `notsoravii/freeCodeCamp`). Every closed PR includes its exact outcome from maintainer comments.
 
@@ -20,16 +20,16 @@ A complete, verified record of every external public pull request authored by **
 
 | Scope | Repositories | Total PRs | Directly Merged | Landed on `main`* | Open | Closed (Unmerged) | Lines (`+ / -`) | Files |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Third-Party Upstream** | 8 | **17** | 2 | 4 | 6 | 5 | `+2,165 / -187` | 73 |
+| **Third-Party Upstream** | 8 | **17** | 2 | 5 | 5 | 5 | `+2,165 / -187` | 73 |
 | **Org Open-Source (`MemStack-AI`)** | 1 | **5** | 5 | 0 | 0 | 0 | `+2,188 / -351` | 68 |
-| **All External Public PRs** | **9** | **22** | **7** | **4** | **6** | **5** | **`+4,353 / -538`** | **141** |
+| **All External Public PRs** | **9** | **22** | **7** | **5** | **5** | **5** | **`+4,353 / -538`** | **141** |
 
-\* *"Landed on `main`" = closed pull requests whose fix was merged into upstream `main` via another maintainer PR with `@notsoravii` credited as author or co-author (`garrytan/gstack#5885` → `#5906`, `garrytan/gstack#5886` → `#5965`, `garrytan/gstack#5884` → `#5967` / `#5983`, `NousResearch/hermes-agent#176663` → `#178029`).*
+\* *"Landed on `main`" = closed pull requests whose fix was merged into upstream `main` via another maintainer PR with `@notsoravii` credited as author or co-author (`garrytan/gstack#5885` → `#5906`, `garrytan/gstack#5886` → `#5965`, `garrytan/gstack#5884` → `#5967` / `#5983`, `NousResearch/hermes-agent#176663` → `#178029`, `NousResearch/hermes-agent#176664` → `#180029`).*
 
 - **Combined stars across 8 third-party upstream repositories:** **1,092,925**
 - **Core focus areas:** AI agent desktop UX, mobile responsiveness, CLI/proxy diagnostics, NLP/ML library bug fixes, shell security, accessibility, and developer tooling plugins
 - **Languages touched:** TypeScript, Python, JavaScript, CSS, Markdown
-- **Active window:** `2026-08-23` → `2026-12-30` (snapshot refreshed `2026-12-30`)
+- **Active window:** `2026-08-23` → `2026-12-30` (snapshot refreshed `2026-12-31`)
 
 ---
 
@@ -38,7 +38,7 @@ A complete, verified record of every external public pull request authored by **
 | Repository | Stars | Primary Lang | PRs | Breakdown | Detailed Page |
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,717 | TypeScript | **2** | 2 closed | [View](by-repository/freeCodeCamp-freeCodeCamp.md) |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 277,763 | Python | **4** | 1 landed, 3 open | [View](by-repository/NousResearch-hermes-agent.md) |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 277,763 | Python | **4** | 2 landed, 2 open | [View](by-repository/NousResearch-hermes-agent.md) |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 146,462 | TypeScript | **3** | 3 landed | [View](by-repository/garrytan-gstack.md) |
 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,696 | TypeScript | **2** | 2 open | [View](by-repository/OpenHands-OpenHands.md) |
 | [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | 57,381 | Documentation / Markdown | **1** | 1 merged | [View](by-repository/firstcontributions-first-contributions.md) |
@@ -67,6 +67,8 @@ Full verbatim log with every PR, commit SHA, issue comment, and review link is i
 
 | Date | By | PR / Review / Comment | Credit / Mention |
 | :---: | :--- | :--- | :--- |
+| 2026-12-31 | `@teknium1` | [#180029](https://github.com/NousResearch/hermes-agent/pull/180029) ([`2547c2d6b5`](https://github.com/NousResearch/hermes-agent/commit/2547c2d6b5d85fed81887733913ef3497a5e2c60)) | **Merged** — PR body credit: **`- Salvage of #176664 by @notsoravii.`** (own commit [`542c77e75e`](https://github.com/NousResearch/hermes-agent/commit/542c77e75eed6bd0d46430ab78bec61f98da91e9) included) |
+| 2026-12-31 | `@teknium1` | [#176664 comment](https://github.com/NousResearch/hermes-agent/pull/176664#issuecomment-8242908217) | *"Thank you `@notsoravii`. Your fix is on main with `#180029` (`2547c2d6b5`), with your authorship kept and credit in the PR. We rebuilt it on current main and tested it with related reports."* |
 | 2026-12-28 | `@teknium1` | [#178029](https://github.com/NousResearch/hermes-agent/pull/178029) ([`6a52c0a7f4`](https://github.com/NousResearch/hermes-agent/commit/6a52c0a7f41994317f8b7bbbbe47b372b2dc30df)) | **Merged** — PR body credit: **`- Salvage of #176663 by @notsoravii`** |
 | 2026-12-28 | `@teknium1` | [#176663 comment](https://github.com/NousResearch/hermes-agent/pull/176663#issuecomment-8147819154) | *"Thank you `@notsoravii`. Your change is now on main as part of `#178029` (merged as `6a52c0a7f4`), with your commits and authorship kept"* |
 | 2026-12-29 | `@teknium1` | [#176661 review](https://github.com/NousResearch/hermes-agent/pull/176661#pullrequestreview-6549283022) | `hermes-sweeper` verdict: **`keep_open`**, **`salvageability=high`** — *"Thanks for covering both the direct and bridged search rows"* |
@@ -79,6 +81,7 @@ Full verbatim log with every PR, commit SHA, issue comment, and review link is i
 
 | Repository & PR | Outcome | Impact |
 | :--- | :---: | :--- |
+| [NousResearch/hermes-agent#176664](https://github.com/NousResearch/hermes-agent/pull/176664) | 🟢 Landed on `main` | Fixed Desktop dropping offline `"Waiting for network"` notices and showing "taking longer than usual" instead. Salvaged and merged into `main` in [#180029](https://github.com/NousResearch/hermes-agent/pull/180029) (`2547c2d6b5`) with authorship kept. |
 | [NousResearch/hermes-agent#176663](https://github.com/NousResearch/hermes-agent/pull/176663) | 🟢 Landed on `main` | Fixed blank (0px-high) Desktop preview sheet below 1024px via matching `position: fixed` + `z-index`, with Playwright E2E spec. Merged into `main` in [#178029](https://github.com/NousResearch/hermes-agent/pull/178029) (`6a52c0a7f4`) with authorship kept. |
 | [garrytan/gstack#5884](https://github.com/garrytan/gstack/pull/5884) | 🟢 Landed on `main` | Updated proxy-mismatch refusal advice to list every set proxy variable to unset and handled slashless unsupported schemes. Rebuilt in [#5967](https://github.com/garrytan/gstack/pull/5967) & merged by `@garrytan` in [#5983](https://github.com/garrytan/gstack/pull/5983) (`8399c651`). |
 | [garrytan/gstack#5886](https://github.com/garrytan/gstack/pull/5886) | 🟢 Landed on `main` | Warned when a declared `pregate` test dependency can never select a test while sparing imported helpers. Rebuilt & merged by `@garrytan` in [#5965](https://github.com/garrytan/gstack/pull/5965) (`217199ec`) as co-author. |
@@ -98,7 +101,7 @@ Full per-PR write-ups (summary, testing notes, maintainer comments, and every mo
 | [garrytan/gstack#5886](https://github.com/garrytan/gstack/pull/5886) | Warn when a declared test dependency can never select a test (#5377) | Enhancement | 🟢 Landed on `main`* | 2026-12-26 | `+38/-2` (5f) | Landed on `main` via #5965 (`217199ec`, co-author) |
 | [garrytan/gstack#5885](https://github.com/garrytan/gstack/pull/5885) | Say where traffic goes when browse ignores an unusable proxy variable (#3454) | Bug Fix | 🟢 Landed on `main`* | 2026-12-26 | `+23/-6` (5f) | Landed on `main` via #5906 (`7625229f`, co-author) |
 | [garrytan/gstack#5884](https://github.com/garrytan/gstack/pull/5884) | Name every proxy variable to unset when browse refuses a running daemon (#3456) | Bug Fix | 🟢 Landed on `main`* | 2026-12-26 | `+48/-7` (5f) | Landed on `main` via #5967 / #5983 (`8399c651`, co-author) |
-| [NousResearch/hermes-agent#176664](https://github.com/NousResearch/hermes-agent/pull/176664) | fix(desktop): show the "Waiting for network" notice instead of a slow model | Bug Fix | 🟡 Open | 2026-12-26 | `+12/-1` (2f) | Verified by reviewer; awaiting merge |
+| [NousResearch/hermes-agent#176664](https://github.com/NousResearch/hermes-agent/pull/176664) | fix(desktop): show the "Waiting for network" notice instead of a slow model | Bug Fix | 🟢 Landed on `main`* | 2026-12-26 | `+12/-1` (2f) | Landed on `main` via #180029 (`2547c2d6b5`) |
 | [NousResearch/hermes-agent#176663](https://github.com/NousResearch/hermes-agent/pull/176663) | fix(desktop): show the preview in windows narrower than 1024px | Bug Fix | 🟢 Landed on `main`* | 2026-12-26 | `+134/-0` (3f) | Landed on `main` via #178029 (`6a52c0a7f4`) |
 | [NousResearch/hermes-agent#176661](https://github.com/NousResearch/hermes-agent/pull/176661) | fix(desktop): give the past-chat search row its finished title and icon | Bug Fix | 🟡 Open | 2026-12-26 | `+32/-3` (2f) | Triaged `keep_open` (`salvageability=high`) |
 | [NousResearch/hermes-agent#176660](https://github.com/NousResearch/hermes-agent/pull/176660) | fix(desktop): stop showing output size as a result count on code steps | Bug Fix | 🟡 Open | 2026-12-26 | `+26/-1` (2f) | Verified by reviewer; awaiting merge |

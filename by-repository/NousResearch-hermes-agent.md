@@ -11,7 +11,7 @@
 | **Forks** | 63,869 |
 | **Primary Language** | Python |
 | **License** | See repo |
-| **Pull Requests** | **4** (0 merged, 1 landed on `main`, 3 open, 0 closed unmerged) |
+| **Pull Requests** | **4** (0 merged, 2 landed on `main`, 2 open, 0 closed unmerged) |
 | **Total Diff** | `+204 / -5` across 9 file changes |
 
 ---
@@ -20,6 +20,8 @@
 
 | Date | By | Reference | Status | Quote / Note |
 | :---: | :--- | :--- | :---: | :--- |
+| 2026-12-31 | `@teknium1` | [fix(desktop): the chat says when it is waiting for the network, and a dismissed credits banner stays away (#180029)](https://github.com/NousResearch/hermes-agent/pull/180029) ([`2547c2d6b5`](https://github.com/NousResearch/hermes-agent/commit/2547c2d6b5d85fed81887733913ef3497a5e2c60)) | MERGED | **Credit** — Salvage of #176664 by @notsoravii. (Commit [`542c77e75e`](https://github.com/NousResearch/hermes-agent/commit/542c77e75eed6bd0d46430ab78bec61f98da91e9) authored by `notsoravii`.) |
+| 2026-12-31 | `@teknium1` | [Closing thank-you on PR #176664](https://github.com/NousResearch/hermes-agent/pull/176664#issuecomment-8242908217) | CLOSED (landed via #180029) | Thank you @notsoravii. Your fix is on main with #180029 (2547c2d6b5), with your authorship kept and credit in the PR. We rebuilt it on current main and tested it with related reports. Closing this one, since the work has landed; if you still see the problem on current main, please say so here. |
 | 2026-12-28 | `@teknium1` | [fix(desktop): HTML previews fill the panel in medium windows and on phones, and open from Overview in the Webapp (#178029)](https://github.com/NousResearch/hermes-agent/pull/178029) ([`6a52c0a7`](https://github.com/NousResearch/hermes-agent/commit/6a52c0a7f41994317f8b7bbbbe47b372b2dc30df)) | MERGED | **Credit** — Salvage of #176663 by @notsoravii |
 | 2026-12-28 | `@teknium1` | [Closing thank-you on PR #176663](https://github.com/NousResearch/hermes-agent/pull/176663#issuecomment-8147819154) | CLOSED (landed via #178029) | Thank you @notsoravii. Your change is now on main as part of #178029 (merged as 6a52c0a7f4), with your commits and authorship kept: the HTML preview shows in windows and phones narrower than 1024px. |
 | 2026-12-29 | `@teknium1` | [Maintainer review on PR #176661 (past-chat search row title & icon)](https://github.com/NousResearch/hermes-agent/pull/176661#pullrequestreview-6549283022) | OPEN (keep_open) | Verdict: `keep_open`, `salvageability=high` — "Thanks for covering both the direct and bridged search rows. The mismatch remains on current main..." |
@@ -32,9 +34,9 @@
 
 ### [NousResearch/hermes-agent#176664](https://github.com/NousResearch/hermes-agent/pull/176664) — fix(desktop): show the "Waiting for network" notice instead of a slow model
 
-![Open](https://img.shields.io/badge/Open-1a7f37?style=flat-square&logo=github) · **Bug Fix** · **Desktop UI**
+![Landed on main](https://img.shields.io/badge/Landed_on_main-2ea44f?style=flat-square&logo=git) · **Bug Fix** · **Desktop UI**
 
-**Opened:** 2026-12-26 · **Updated:** 2026-12-26
+**Opened:** 2026-12-26 · **Closed:** 2026-12-31 · **Updated:** 2026-12-31
 
 **Diff:** `+12 / -1` across **2** files · **Commits:** 1 · **Branch:** `fix/desktop-network-wait-notice` → `main`
   
@@ -46,7 +48,7 @@
 
 **Testing / Verification:** Added unit tests matching `_announce_wait` byte-for-byte (with and without stop hint). Community verification (`whyyagswhy`) reported tests, lint, typecheck, and checks passing, with new cases failing on `main`.
 
-**Status & Maintainer Notes:** Verified by reviewer `whyyagswhy` at head `accb2754`.
+**Status & Maintainer Notes:** Closed in favor of upstream merge [#180029](https://github.com/NousResearch/hermes-agent/pull/180029) (`2547c2d6b5`): maintainer `@teknium1` confirmed the fix landed on `main` with authorship preserved (commit [`542c77e75e`](https://github.com/NousResearch/hermes-agent/commit/542c77e75eed6bd0d46430ab78bec61f98da91e9)) and credit in the PR body (`Salvage of #176664 by @notsoravii.`). Previously verified by reviewer `whyyagswhy` at head `accb2754`.
 
 <details>
 <summary>Files changed (2)</summary>

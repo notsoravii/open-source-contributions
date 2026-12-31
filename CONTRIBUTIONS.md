@@ -2,11 +2,11 @@
 
 [← Back to README](README.md) · [Mentions & Credits](MENTIONS.md) · [Machine-Readable Data](data/contributions.json)
 
-Complete, detailed log of all **22 external public pull requests** authored by [@notsoravii](https://github.com/notsoravii) as of **2026-12-31**.
+Complete, detailed log of all **23 external public pull requests** authored by [@notsoravii](https://github.com/notsoravii) as of **2026-12-31**.
 
 ## Quick Index
 
-- [Third-Party Upstream Pull Requests (17)](#third-party-upstream-pull-requests)
+- [Third-Party Upstream Pull Requests (18)](#third-party-upstream-pull-requests)
 - [Organization Open-Source Releases — MemStack-AI (5)](#organization-open-source-releases--memstack-ai)
 - [Own Public Fork Staging — notsoravii/freeCodeCamp (12)](#own-public-fork-staging--notsoraviifreecodecamp)
 
@@ -14,7 +14,36 @@ Complete, detailed log of all **22 external public pull requests** authored by [
 
 ## Third-Party Upstream Pull Requests
 
-> **17 PRs** across **8 repositories** (combined **1,092,925 stars**): **2 merged directly**, **5 landed on `main` with author/co-author credit**, **5 open**, **5 closed unmerged**.
+> **18 PRs** across **8 repositories** (combined **1,092,925 stars**): **2 merged directly**, **5 landed on `main` with author/co-author credit**, **6 open**, **5 closed unmerged**.
+
+### [nextjs/adapter-vercel#213](https://github.com/nextjs/adapter-vercel/pull/213) — fix(routing): preserve anchor and skip external/unmatched afterFiles rewrites
+
+![Open](https://img.shields.io/badge/Open-1a7f37?style=flat-square&logo=github) · **Bug Fix** · **Routing / AfterFiles Rewrites**
+
+**Opened:** 2026-12-31 · **Updated:** 2026-12-31
+
+**Diff:** `+152 / -11` across **3** files · **Commits:** 1 · **Branch:** `fix/after-files-rewrite-rsc-suffix` → `main`
+
+**Linked Issue:** [#212](https://github.com/nextjs/adapter-vercel/issues/212) (fix(routing): preserve anchor and skip external/unmatched rewrites in modifyWithRewriteHeaders)
+
+**Summary:** Fixes four bugs in `modifyWithRewriteHeaders` when `isAfterFilesRewrite` is enabled: preserves the trailing `$` end anchor on `rewrite.src` (preventing `/about` from matching `/about/extra` and `/about-us`), skips external `http://` / `https://` rewrites, inserts `$rscsuff` before the earliest `?` or `#` delimiter, and only appends `$rscsuff` to `rewrite.dest` when `rewrite.src` actually gained the `(?<rscsuff>...)` capture group.
+
+**Testing / Verification:** Added unit tests in `packages/adapter/src/routing.test.ts` (red baseline on `upstream/main`: 5 failed / 1 passed; after fix: 6/6 passed). `go-routing.test.ts` (3/3), `node-handler.test.ts` (18/18), `tracing.test.ts` (22/22), `tsc --noEmit`, `oxlint` (0 errors, 0 warnings in touched files), `oxfmt --check`, husky/lint-staged, and package build all passed.
+
+**Status & Maintainer Notes:** Open and mergeable with 3/3 checks passing (`Socket Security: Project Report`, `Socket Security: Pull Request Alerts`, `Vercel Internal Security Review`).
+
+<details>
+<summary>Files changed (3)</summary>
+
+| Status | File | Changes |
+| :--- | :--- | :---: |
+| `ADDED` | `.changeset/fix-after-files-rewrite-rsc-suffix.md` | `+5 / -0` |
+| `ADDED` | `packages/adapter/src/routing.test.ts` | `+124 / -0` |
+| `MODIFIED` | `packages/adapter/src/routing.ts` | `+23 / -11` |
+
+</details>
+
+---
 
 ### [nextjs/adapter-vercel#211](https://github.com/nextjs/adapter-vercel/pull/211) — fix: omit images config when unoptimized or using a custom loader
 

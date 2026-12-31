@@ -3,36 +3,36 @@
     "snapshotDate": "2026-12-31",
     "username": "notsoravii",
     "allExternal": {
-      "totalPRs": 22,
+      "totalPRs": 23,
       "repositories": 9,
       "combinedStars": 1092926,
       "merged": 7,
       "landedUpstream": 5,
-      "open": 5,
+      "open": 6,
       "closedUnmerged": 5,
       "githubMerged": 7,
-      "githubOpen": 5,
+      "githubOpen": 6,
       "githubClosed": 10,
-      "additions": 4353,
-      "deletions": 538,
-      "changedFiles": 141,
-      "commits": 28
+      "additions": 4505,
+      "deletions": 549,
+      "changedFiles": 144,
+      "commits": 29
     },
     "upstream": {
-      "totalPRs": 17,
+      "totalPRs": 18,
       "repositories": 8,
       "combinedStars": 1092925,
       "merged": 2,
       "landedUpstream": 5,
-      "open": 5,
+      "open": 6,
       "closedUnmerged": 5,
       "githubMerged": 2,
-      "githubOpen": 5,
+      "githubOpen": 6,
       "githubClosed": 10,
-      "additions": 2165,
-      "deletions": 187,
-      "changedFiles": 73,
-      "commits": 23
+      "additions": 2317,
+      "deletions": 198,
+      "changedFiles": 76,
+      "commits": 24
     },
     "organization": {
       "totalPRs": 5,
@@ -236,6 +236,73 @@
     }
   ],
   "contributions": [
+    {
+      "key": "nextjs/adapter-vercel#213",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "nextjs/adapter-vercel",
+        "url": "https://github.com/nextjs/adapter-vercel",
+        "description": "The Next.js adapter for Vercel ",
+        "stars": 49,
+        "forks": 28,
+        "language": "TypeScript",
+        "license": "See repo",
+        "topics": []
+      },
+      "number": 213,
+      "title": "fix(routing): preserve anchor and skip external/unmatched afterFiles rewrites",
+      "url": "https://github.com/nextjs/adapter-vercel/pull/213",
+      "githubState": "OPEN",
+      "outcome": "open",
+      "outcomeLabel": "Open",
+      "category": "Bug Fix",
+      "area": "Routing / AfterFiles Rewrites",
+      "isDraft": false,
+      "authorAssociation": "NONE",
+      "createdAt": "2026-12-31T03:46:38Z",
+      "updatedAt": "2026-12-31T03:46:41Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "headRefName": "fix/after-files-rewrite-rsc-suffix",
+      "baseRefName": "main",
+      "additions": 152,
+      "deletions": 11,
+      "changedFiles": 3,
+      "commits": 1,
+      "comments": 0,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [
+        {
+          "number": 212,
+          "title": "fix(routing): preserve anchor and skip external/unmatched rewrites in modifyWithRewriteHeaders",
+          "url": "https://github.com/nextjs/adapter-vercel/issues/212"
+        }
+      ],
+      "files": [
+        {
+          "path": ".changeset/fix-after-files-rewrite-rsc-suffix.md",
+          "changeType": "ADDED",
+          "additions": 5,
+          "deletions": 0
+        },
+        {
+          "path": "packages/adapter/src/routing.test.ts",
+          "changeType": "ADDED",
+          "additions": 124,
+          "deletions": 0
+        },
+        {
+          "path": "packages/adapter/src/routing.ts",
+          "changeType": "MODIFIED",
+          "additions": 23,
+          "deletions": 11
+        }
+      ],
+      "summary": "Fixes four bugs in `modifyWithRewriteHeaders` when `isAfterFilesRewrite` is enabled: preserves the trailing `$` end anchor on `rewrite.src` (preventing `/about` from matching `/about/extra` and `/about-us`), skips external `http://` / `https://` rewrites, inserts `$rscsuff` before the earliest `?` or `#` delimiter, and only appends `$rscsuff` to `rewrite.dest` when `rewrite.src` actually gained the `(?<rscsuff>...)` capture group.",
+      "testing": "Added unit tests in `packages/adapter/src/routing.test.ts` (red baseline on `upstream/main`: 5 failed / 1 passed; after fix: 6/6 passed). `go-routing.test.ts` (3/3), `node-handler.test.ts` (18/18), `tracing.test.ts` (22/22), `tsc --noEmit`, `oxlint` (0 errors, 0 warnings in touched files), `oxfmt --check`, husky/lint-staged, and package build all passed.",
+      "maintainerNote": "Open and mergeable with 3/3 checks passing (`Socket Security: Project Report`, `Socket Security: Pull Request Alerts`, `Vercel Internal Security Review`)."
+    },
     {
       "key": "nextjs/adapter-vercel#211",
       "group": "upstream",

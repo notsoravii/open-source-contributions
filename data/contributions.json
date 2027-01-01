@@ -1,38 +1,38 @@
 {
   "stats": {
-    "snapshotDate": "2026-12-31",
+    "snapshotDate": "2027-01-01",
     "username": "notsoravii",
     "allExternal": {
-      "totalPRs": 23,
+      "totalPRs": 24,
       "repositories": 9,
-      "combinedStars": 1093731,
+      "combinedStars": 1094350,
       "merged": 7,
-      "landedUpstream": 5,
+      "landedUpstream": 6,
       "open": 6,
       "closedUnmerged": 5,
       "githubMerged": 7,
-      "githubOpen": 6,
+      "githubOpen": 7,
       "githubClosed": 10,
-      "additions": 4505,
-      "deletions": 549,
-      "changedFiles": 144,
-      "commits": 29
+      "additions": 4540,
+      "deletions": 553,
+      "changedFiles": 147,
+      "commits": 30
     },
     "upstream": {
-      "totalPRs": 18,
+      "totalPRs": 19,
       "repositories": 8,
-      "combinedStars": 1093730,
+      "combinedStars": 1094349,
       "merged": 2,
-      "landedUpstream": 5,
+      "landedUpstream": 6,
       "open": 6,
       "closedUnmerged": 5,
       "githubMerged": 2,
-      "githubOpen": 6,
+      "githubOpen": 7,
       "githubClosed": 10,
-      "additions": 2317,
-      "deletions": 198,
-      "changedFiles": 76,
-      "commits": 24
+      "additions": 2352,
+      "deletions": 202,
+      "changedFiles": 79,
+      "commits": 25
     },
     "organization": {
       "totalPRs": 5,
@@ -145,6 +145,19 @@
     },
     {
       "repository": "NousResearch/hermes-agent",
+      "kind": "pr_and_commit_credit",
+      "author": "teknium1",
+      "date": "2027-01-01",
+      "title": "fix(desktop): small chat texts say what is so, and 40 more reviewed fixes (#180818)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/180818",
+      "commitSha": "342e4ffbc322b2baa943e70d103438f8b609b58a",
+      "commitUrl": "https://github.com/NousResearch/hermes-agent/commit/342e4ffbc322b2baa943e70d103438f8b609b58a",
+      "relatedPR": "NousResearch/hermes-agent#176661",
+      "status": "MERGED",
+      "quote": "The search row builds on #176661 by @notsoravii (co-author). (Commit `342e4ffbc3`: `Built on #176661`, `Co-authored-by: notsoravii`.)"
+    },
+    {
+      "repository": "NousResearch/hermes-agent",
       "kind": "pr_credit",
       "author": "teknium1",
       "date": "2026-12-31",
@@ -205,7 +218,7 @@
       "commitSha": null,
       "commitUrl": null,
       "relatedPR": "NousResearch/hermes-agent#176661",
-      "status": "OPEN (keep_open)",
+      "status": "OPEN (landed via #180818)",
       "quote": "Verdict: `keep_open`, `salvageability=high` — \"Thanks for covering both the direct and bridged search rows. The mismatch remains on current main...\""
     },
     {
@@ -237,6 +250,84 @@
   ],
   "contributions": [
     {
+      "key": "NousResearch/hermes-agent#181520",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "stars": 278679,
+        "forks": 64085,
+        "language": "Python",
+        "license": "See repo",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "llm",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes"
+        ]
+      },
+      "number": 181520,
+      "title": "fix(context): attach shell scripts, LaTeX and CSV files as text",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/181520",
+      "githubState": "OPEN",
+      "outcome": "open",
+      "outcomeLabel": "Open",
+      "category": "Bug Fix",
+      "area": "Agent / Context References",
+      "isDraft": false,
+      "authorAssociation": "CONTRIBUTOR",
+      "createdAt": "2027-01-01T13:31:14Z",
+      "updatedAt": "2027-01-01T13:31:14Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "headRefName": "fix/context-ref-text-mime",
+      "baseRefName": "main",
+      "additions": 35,
+      "deletions": 4,
+      "changedFiles": 3,
+      "commits": 1,
+      "comments": 0,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [
+        {
+          "number": 181509,
+          "title": "[Bug]: @file: treats shell scripts, LaTeX and PHP files (and CSV on Windows) as binary",
+          "url": "https://github.com/NousResearch/hermes-agent/issues/181509"
+        }
+      ],
+      "files": [
+        {
+          "path": "agent/context_references.py",
+          "changeType": "MODIFIED",
+          "additions": 11,
+          "deletions": 2
+        },
+        {
+          "path": "apps/docs/content/en/user-guide/features/context-references.md",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "path": "tests/agent/test_context_references.py",
+          "changeType": "MODIFIED",
+          "additions": 22,
+          "deletions": 0
+        }
+      ],
+      "summary": "Fixes `@file:` telling the model that shell scripts, LaTeX, PHP and SVG files (and CSV on Windows with Office installed) are binary. A non-`text/` MIME type now makes a file binary only together with a known binary or document extension; otherwise the contents decide. Files that turn out not to be UTF-8 get the \"available on disk\" note instead of a bare codec error.",
+      "testing": "Added one parametrized test; the `.sh` and `.csv` cases fail on `main` and pass with the fix. Run on Windows 11 only; some context-reference tests that already fail on `main` there still fail (listed in the PR).",
+      "maintainerNote": "Open with no conflicts. No reviews, comments or CI results yet."
+    },
+    {
       "key": "nextjs/adapter-vercel#213",
       "group": "upstream",
       "repository": {
@@ -244,7 +335,7 @@
         "url": "https://github.com/nextjs/adapter-vercel",
         "description": "The Next.js adapter for Vercel ",
         "stars": 49,
-        "forks": 28,
+        "forks": 29,
         "language": "TypeScript",
         "license": "See repo",
         "topics": []
@@ -311,7 +402,7 @@
         "url": "https://github.com/nextjs/adapter-vercel",
         "description": "The Next.js adapter for Vercel ",
         "stars": 49,
-        "forks": 28,
+        "forks": 29,
         "language": "TypeScript",
         "license": "See repo",
         "topics": []
@@ -377,8 +468,8 @@
         "nameWithOwner": "garrytan/gstack",
         "url": "https://github.com/garrytan/gstack",
         "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-        "stars": 146609,
-        "forks": 21570,
+        "stars": 146754,
+        "forks": 21598,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -456,8 +547,8 @@
         "nameWithOwner": "garrytan/gstack",
         "url": "https://github.com/garrytan/gstack",
         "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-        "stars": 146609,
-        "forks": 21570,
+        "stars": 146754,
+        "forks": 21598,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -535,8 +626,8 @@
         "nameWithOwner": "garrytan/gstack",
         "url": "https://github.com/garrytan/gstack",
         "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-        "stars": 146609,
-        "forks": 21570,
+        "stars": 146754,
+        "forks": 21598,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -614,8 +705,8 @@
         "nameWithOwner": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 278348,
-        "forks": 63869,
+        "stars": 278679,
+        "forks": 64085,
         "language": "Python",
         "license": "See repo",
         "topics": [
@@ -689,8 +780,8 @@
         "nameWithOwner": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 278348,
-        "forks": 63869,
+        "stars": 278679,
+        "forks": 64085,
         "language": "Python",
         "license": "See repo",
         "topics": [
@@ -770,8 +861,8 @@
         "nameWithOwner": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 278348,
-        "forks": 63869,
+        "stars": 278679,
+        "forks": 64085,
         "language": "Python",
         "license": "See repo",
         "topics": [
@@ -791,8 +882,8 @@
       "title": "fix(desktop): give the past-chat search row its finished title and icon",
       "url": "https://github.com/NousResearch/hermes-agent/pull/176661",
       "githubState": "OPEN",
-      "outcome": "open",
-      "outcomeLabel": "Open",
+      "outcome": "landed_upstream",
+      "outcomeLabel": "Landed on `main` (#180818)",
       "category": "Bug Fix",
       "area": "Desktop UI",
       "isDraft": false,
@@ -844,7 +935,7 @@
       ],
       "summary": "Fixes past-chat search rows showing the wrong title and no icon (\"Session Search\" while running, and present-tense \"Searching past sessions recall...\" after completion). Adds a `session_search` -> `session_search_recall` alias in `TOOL_ALIASES` (avoiding locale-file churn) and a `titledTool()` helper so both direct and `tool_call`-bridged rows resolve the localized title, icon, and count noun.",
       "testing": "Added tests for running and finished rows across both direct and bridged paths; verified against Node 24 and confirmed failing on original `main`.",
-      "maintainerNote": "Triaged by `@teknium1` (`hermes-sweeper` verdict: `keep_open`, `salvageability=high`) confirming the mismatch remains on `main` while noting the bridged unit test constructs the final `ToolPart` directly rather than going through `connector-tool.tsx`."
+      "maintainerNote": "Landed on `main` through [#180818](https://github.com/NousResearch/hermes-agent/pull/180818), merged by `@teknium1` on 2027-01-01. Commit [`342e4ffbc3`](https://github.com/NousResearch/hermes-agent/commit/342e4ffbc322b2baa943e70d103438f8b609b58a) says `Built on #176661` and carries `Co-authored-by: notsoravii`; the PR body credits *\"The search row builds on #176661 by @notsoravii (co-author).\"* The original PR is still open on GitHub and now conflicts with `main`. Earlier triage: `keep_open`, `salvageability=high`."
     },
     {
       "key": "NousResearch/hermes-agent#176660",
@@ -853,8 +944,8 @@
         "nameWithOwner": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 278348,
-        "forks": 63869,
+        "stars": 278679,
+        "forks": 64085,
         "language": "Python",
         "license": "See repo",
         "topics": [
@@ -920,7 +1011,7 @@
       ],
       "summary": "Stops `execute_code` tool steps from displaying output byte size (e.g., `70 stdout_bytes`) as a result count beside the step title. Updates the generic `countFromRecord` helper to skip `*byte(s)_count` and `*byte(s)_total` fields so byte sizes are never treated as item counts across any tool.",
       "testing": "Added regression tests verifying no count label appears for `execute_code` results while legitimate `*_total` fields still display alongside byte fields. Verified by `whyyagswhy` at head `0b51aadf`.",
-      "maintainerNote": "Verified by reviewer `whyyagswhy` (`tests, lint, typecheck, checks and health pass, and both new tests fail on main`). As of 2026-12-31 the branch conflicts with `main` and needs a rebase."
+      "maintainerNote": "Verified by reviewer `whyyagswhy` (`tests, lint, typecheck, checks and health pass, and both new tests fail on main`). Overtaken on 2026-12-30: [#180078](https://github.com/NousResearch/hermes-agent/pull/180078) by `@ghgoodreau` fixed the same issue on `main` and does not mention this PR, which is still open but no longer needed."
     },
     {
       "key": "OpenHands/OpenHands#21058",
@@ -929,8 +1020,8 @@
         "nameWithOwner": "OpenHands/OpenHands",
         "url": "https://github.com/OpenHands/OpenHands",
         "description": "🙌 OpenHands: AI-Driven Development",
-        "stars": 96743,
-        "forks": 13044,
+        "stars": 96819,
+        "forks": 13064,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -1008,8 +1099,8 @@
         "nameWithOwner": "OpenHands/OpenHands",
         "url": "https://github.com/OpenHands/OpenHands",
         "description": "🙌 OpenHands: AI-Driven Development",
-        "stars": 96743,
-        "forks": 13044,
+        "stars": 96819,
+        "forks": 13064,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -1788,7 +1879,7 @@
         "nameWithOwner": "stanfordnlp/stanza",
         "url": "https://github.com/stanfordnlp/stanza",
         "description": "Stanford NLP Python library for tokenization, sentence segmentation, NER, and parsing of many human languages",
-        "stars": 7960,
+        "stars": 7961,
         "forks": 969,
         "language": "Python",
         "license": "See repo",
@@ -1914,8 +2005,8 @@
         "nameWithOwner": "freeCodeCamp/freeCodeCamp",
         "url": "https://github.com/freeCodeCamp/freeCodeCamp",
         "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-        "stars": 460737,
-        "forks": 46902,
+        "stars": 460786,
+        "forks": 46918,
         "language": "TypeScript",
         "license": "BSD-3-Clause",
         "topics": [
@@ -1995,8 +2086,8 @@
         "nameWithOwner": "freeCodeCamp/freeCodeCamp",
         "url": "https://github.com/freeCodeCamp/freeCodeCamp",
         "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-        "stars": 460737,
-        "forks": 46902,
+        "stars": 460786,
+        "forks": 46918,
         "language": "TypeScript",
         "license": "BSD-3-Clause",
         "topics": [
@@ -2070,8 +2161,8 @@
         "nameWithOwner": "google/zx",
         "url": "https://github.com/google/zx",
         "description": "A tool for writing better scripts",
-        "stars": 45893,
-        "forks": 1342,
+        "stars": 45891,
+        "forks": 1343,
         "language": "JavaScript",
         "license": "Apache-2.0",
         "topics": [
@@ -2147,7 +2238,7 @@
         "nameWithOwner": "stanfordnlp/stanza",
         "url": "https://github.com/stanfordnlp/stanza",
         "description": "Stanford NLP Python library for tokenization, sentence segmentation, NER, and parsing of many human languages",
-        "stars": 7960,
+        "stars": 7961,
         "forks": 969,
         "language": "Python",
         "license": "See repo",
@@ -2213,7 +2304,7 @@
         "nameWithOwner": "stanfordnlp/stanza",
         "url": "https://github.com/stanfordnlp/stanza",
         "description": "Stanford NLP Python library for tokenization, sentence segmentation, NER, and parsing of many human languages",
-        "stars": 7960,
+        "stars": 7961,
         "forks": 969,
         "language": "Python",
         "license": "See repo",
@@ -2279,8 +2370,8 @@
         "nameWithOwner": "firstcontributions/first-contributions",
         "url": "https://github.com/firstcontributions/first-contributions",
         "description": "🚀✨ Help beginners to contribute to open source projects",
-        "stars": 57391,
-        "forks": 114902,
+        "stars": 57410,
+        "forks": 115033,
         "language": "Documentation / Markdown",
         "license": "MIT",
         "topics": [

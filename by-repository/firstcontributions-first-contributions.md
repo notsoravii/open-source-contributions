@@ -7,8 +7,8 @@
 | Field | Value |
 | :--- | :--- |
 | **Category** | Third-Party Upstream Open-Source |
-| **Stars** | 57,391 |
-| **Forks** | 114,902 |
+| **Stars** | 57,410 |
+| **Forks** | 115,033 |
 | **Primary Language** | Documentation / Markdown |
 | **License** | MIT |
 | **Pull Requests** | **1** (1 merged, 0 landed on `main`, 0 open, 0 closed unmerged) |

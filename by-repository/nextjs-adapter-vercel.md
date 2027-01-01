@@ -8,13 +8,13 @@
 | :--- | :--- |
 | **Category** | Third-Party Upstream Open-Source |
 | **Stars** | 49 |
-| **Forks** | 28 |
+| **Forks** | 29 |
 | **Primary Language** | TypeScript |
 | **License** | See repo |
 | **Pull Requests** | **2** (0 merged, 0 landed on `main`, 2 open, 0 closed unmerged) |
 | **External Code Reviews** | **4** (`#206`, `#207`, `#208`, `#210`) |
 | **Upstream Issues Filed** | **1** ([#212](https://github.com/nextjs/adapter-vercel/issues/212)) |
-| **Tracked Audit Findings** | **23** ([#1–#23](https://github.com/notsoravii/open-source-contributions/issues)) |
+| **Tracked Audit Findings** | **23** |
 | **Total Diff** | `+283 / -12` across 6 file changes |
 
 ---
@@ -92,32 +92,32 @@
 
 ## Tracked Audit Findings (23)
 
-All 23 verified bugs from the 2026-12-30 audit of `nextjs/adapter-vercel` (deduplicated against open issues `#79`, `#133`, `#141`, `#150`, `#163`, `#209` and open PRs) are tracked as issues in this repository:
+All 23 verified bugs from the 2026-12-30 audit of `nextjs/adapter-vercel` (deduplicated against open issues `#79`, `#133`, `#141`, `#150`, `#163`, `#209` and open PRs) are listed here:
 
 | Issue | Area | Title |
 | :---: | :--- | :--- |
-| [#1](https://github.com/notsoravii/open-source-contributions/issues/1) | `sourcemapped.ts` | `flattenSourceMap` drops all mappings (uses `new SourceMapGenerator` instead of `fromSourceMap`) |
-| [#2](https://github.com/notsoravii/open-source-contributions/issues/2) | `sourcemapped.ts` | `removeInlinedSourceMap` deletes executable JS after block `sourceMappingURL` comments |
-| [#3](https://github.com/notsoravii/open-source-contributions/issues/3) | `node-handler.ts` | `isAppDir` misclassifies Pages Router routes ending in `/page` or `/route` as App Router |
-| [#4](https://github.com/notsoravii/open-source-contributions/issues/4) | `node-handler.ts` | chained `replaceAll` expands `$` replacement patterns in generated launcher JS |
-| [#5](https://github.com/notsoravii/open-source-contributions/issues/5) | `node-handler.ts` | `fixMojibake` corrupts valid Unicode (`>0xFF`) and Latin-1 in `x-matched-path` |
-| [#6](https://github.com/notsoravii/open-source-contributions/issues/6) | `edge-function-template.ts` | multiple `set-cookie` headers overwrite each other and malformed geo headers throw `URIError` |
-| [#7](https://github.com/notsoravii/open-source-contributions/issues/7) | `get-edge-function-source.ts` | `getWasmImportStatements` interpolates unvalidated WASM key as JS identifier |
-| [#8](https://github.com/notsoravii/open-source-contributions/issues/8) | `tracing.ts` | `preparedEntry()` allows Windows backslash path traversal out of `.vercel/otel/` |
-| [#9](https://github.com/notsoravii/open-source-contributions/issues/9) | `outputs.ts` | `writeIfNotExists` lock fails to serialize 3+ callers and evicts active locks |
-| [#10](https://github.com/notsoravii/open-source-contributions/issues/10) | `outputs.ts` | `handleStaticOutputs` writes `_next/static/not-found.txt` without creating parent dir |
-| [#11](https://github.com/notsoravii/open-source-contributions/issues/11) | `outputs.ts` | `writeDeterministicRoutesManifest` mutates `require()`'s cached `routes-manifest.json` |
-| [#12](https://github.com/notsoravii/open-source-contributions/issues/12) | `outputs.ts` | `usesSrcDirectory` ignores root `app/` and `pages/` when `src/` also exists |
-| [#13](https://github.com/notsoravii/open-source-contributions/issues/13) | `go-outputs.ts` | non-atomic replacement deletes prior function before `fs.rename` succeeds |
-| [#14](https://github.com/notsoravii/open-source-contributions/issues/14) | `go-outputs.ts` | identical-path collision exemption lets `proxy.go` overwrite `app/_middleware/route.go` |
-| [#15](https://github.com/notsoravii/open-source-contributions/issues/15) | `routing.ts` | `modifyWithRewriteHeaders` mutates external `afterFiles` rewrites, drops `$`, and appends after `#hash` |
-| [#16](https://github.com/notsoravii/open-source-contributions/issues/16) | `routing.ts` | `normalizeNextDataRoutes` leaves `/index(?:/)?` unanchored and `.json` unescaped |
-| [#17](https://github.com/notsoravii/open-source-contributions/issues/17) | `routing.ts` | `denormalizeNextDataRoutes` rewrites `${basePath}/` to `${basePath}/_next/data/<id>/.json` |
-| [#18](https://github.com/notsoravii/open-source-contributions/issues/18) | `index.ts` | redundant `staticFiles` loop breaks `/404`-over-`/_not-found` precedence and `.endsWith` false-matches nested routes |
-| [#19](https://github.com/notsoravii/open-source-contributions/issues/19) | `index.ts` | pre-redirect `i18n` default-locale rewrites run even when `localeDetection` is false |
-| [#20](https://github.com/notsoravii/open-source-contributions/issues/20) | `index.ts` | `i18n` `defaultLocale` miss-strip and locale redirects omit `basePath` (and `domain.locales` overwrites `defaultLocale`) |
-| [#21](https://github.com/notsoravii/open-source-contributions/issues/21) | `index.ts` | root App Router RSC rewrite rule omits `$` end anchor (`^/?`) |
-| [#22](https://github.com/notsoravii/open-source-contributions/issues/22) | `index.ts` | `x-matched-path` rule overwrites `/index/` with `/index` instead of `/` |
-| [#23](https://github.com/notsoravii/open-source-contributions/issues/23) | `outputs.ts` | `fsSema.release()` outside `try/finally` can deadlock builds after 16 errors |
+| #1 | `sourcemapped.ts` | `flattenSourceMap` drops all mappings (uses `new SourceMapGenerator` instead of `fromSourceMap`) |
+| #2 | `sourcemapped.ts` | `removeInlinedSourceMap` deletes executable JS after block `sourceMappingURL` comments |
+| #3 | `node-handler.ts` | `isAppDir` misclassifies Pages Router routes ending in `/page` or `/route` as App Router |
+| #4 | `node-handler.ts` | chained `replaceAll` expands `$` replacement patterns in generated launcher JS |
+| #5 | `node-handler.ts` | `fixMojibake` corrupts valid Unicode (`>0xFF`) and Latin-1 in `x-matched-path` |
+| #6 | `edge-function-template.ts` | multiple `set-cookie` headers overwrite each other and malformed geo headers throw `URIError` |
+| #7 | `get-edge-function-source.ts` | `getWasmImportStatements` interpolates unvalidated WASM key as JS identifier |
+| #8 | `tracing.ts` | `preparedEntry()` allows Windows backslash path traversal out of `.vercel/otel/` |
+| #9 | `outputs.ts` | `writeIfNotExists` lock fails to serialize 3+ callers and evicts active locks |
+| #10 | `outputs.ts` | `handleStaticOutputs` writes `_next/static/not-found.txt` without creating parent dir |
+| #11 | `outputs.ts` | `writeDeterministicRoutesManifest` mutates `require()`'s cached `routes-manifest.json` |
+| #12 | `outputs.ts` | `usesSrcDirectory` ignores root `app/` and `pages/` when `src/` also exists |
+| #13 | `go-outputs.ts` | non-atomic replacement deletes prior function before `fs.rename` succeeds |
+| #14 | `go-outputs.ts` | identical-path collision exemption lets `proxy.go` overwrite `app/_middleware/route.go` |
+| #15 | `routing.ts` | `modifyWithRewriteHeaders` mutates external `afterFiles` rewrites, drops `$`, and appends after `#hash` |
+| #16 | `routing.ts` | `normalizeNextDataRoutes` leaves `/index(?:/)?` unanchored and `.json` unescaped |
+| #17 | `routing.ts` | `denormalizeNextDataRoutes` rewrites `${basePath}/` to `${basePath}/_next/data/<id>/.json` |
+| #18 | `index.ts` | redundant `staticFiles` loop breaks `/404`-over-`/_not-found` precedence and `.endsWith` false-matches nested routes |
+| #19 | `index.ts` | pre-redirect `i18n` default-locale rewrites run even when `localeDetection` is false |
+| #20 | `index.ts` | `i18n` `defaultLocale` miss-strip and locale redirects omit `basePath` (and `domain.locales` overwrites `defaultLocale`) |
+| #21 | `index.ts` | root App Router RSC rewrite rule omits `$` end anchor (`^/?`) |
+| #22 | `index.ts` | `x-matched-path` rule overwrites `/index/` with `/index` instead of `/` |
+| #23 | `outputs.ts` | `fsSema.release()` outside `try/finally` can deadlock builds after 16 errors |
 
 ---

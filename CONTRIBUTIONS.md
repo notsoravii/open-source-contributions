@@ -2,11 +2,11 @@
 
 [← Back to README](README.md) · [Mentions & Credits](MENTIONS.md) · [Machine-Readable Data](data/contributions.json)
 
-Complete, detailed log of all **23 external public pull requests** authored by [@notsoravii](https://github.com/notsoravii) as of **2026-12-31**.
+Complete, detailed log of all **24 external public pull requests** authored by [@notsoravii](https://github.com/notsoravii) as of **2027-01-01**.
 
 ## Quick Index
 
-- [Third-Party Upstream Pull Requests (18)](#third-party-upstream-pull-requests)
+- [Third-Party Upstream Pull Requests (19)](#third-party-upstream-pull-requests)
 - [Organization Open-Source Releases — MemStack-AI (5)](#organization-open-source-releases--memstack-ai)
 - [Own Public Fork Staging — notsoravii/freeCodeCamp (12)](#own-public-fork-staging--notsoraviifreecodecamp)
 
@@ -14,7 +14,36 @@ Complete, detailed log of all **23 external public pull requests** authored by [
 
 ## Third-Party Upstream Pull Requests
 
-> **18 PRs** across **8 repositories** (combined **1,093,730 stars**): **2 merged directly**, **5 landed on `main` with author/co-author credit**, **6 open**, **5 closed unmerged**.
+> **19 PRs** across **8 repositories** (combined **1,094,349 stars**): **2 merged directly**, **6 landed on `main` with author/co-author credit**, **6 open**, **5 closed unmerged**.
+
+### [NousResearch/hermes-agent#181520](https://github.com/NousResearch/hermes-agent/pull/181520) — fix(context): attach shell scripts, LaTeX and CSV files as text
+
+![Open](https://img.shields.io/badge/Open-1a7f37?style=flat-square&logo=github) · **Bug Fix** · **Agent / Context References**
+
+**Opened:** 2027-01-01 · **Updated:** 2027-01-01
+
+**Diff:** `+35 / -4` across **3** files · **Commits:** 1 · **Branch:** `fix/context-ref-text-mime` → `main`
+
+**Linked Issue:** [#181509](https://github.com/NousResearch/hermes-agent/issues/181509) ([Bug]: @file: treats shell scripts, LaTeX and PHP files (and CSV on Windows) as binary)
+
+**Summary:** Fixes `@file:` telling the model that shell scripts, LaTeX, PHP and SVG files (and CSV on Windows with Office installed) are binary. A non-`text/` MIME type now makes a file binary only together with a known binary or document extension; otherwise the contents decide. Files that turn out not to be UTF-8 get the "available on disk" note instead of a bare codec error.
+
+**Testing / Verification:** Added one parametrized test; the `.sh` and `.csv` cases fail on `main` and pass with the fix. Run on Windows 11 only; some context-reference tests that already fail on `main` there still fail (listed in the PR).
+
+**Status & Maintainer Notes:** Open with no conflicts. No reviews, comments or CI results yet.
+
+<details>
+<summary>Files changed (3)</summary>
+
+| Status | File | Changes |
+| :--- | :--- | :---: |
+| `MODIFIED` | `agent/context_references.py` | `+11 / -2` |
+| `MODIFIED` | `apps/docs/content/en/user-guide/features/context-references.md` | `+2 / -2` |
+| `MODIFIED` | `tests/agent/test_context_references.py` | `+22 / -0` |
+
+</details>
+
+---
 
 ### [nextjs/adapter-vercel#213](https://github.com/nextjs/adapter-vercel/pull/213) — fix(routing): preserve anchor and skip external/unmatched afterFiles rewrites
 
@@ -224,7 +253,7 @@ Complete, detailed log of all **23 external public pull requests** authored by [
 
 ### [NousResearch/hermes-agent#176661](https://github.com/NousResearch/hermes-agent/pull/176661) — fix(desktop): give the past-chat search row its finished title and icon
 
-![Open](https://img.shields.io/badge/Open-1a7f37?style=flat-square&logo=github) · **Bug Fix** · **Desktop UI**
+![Landed on main](https://img.shields.io/badge/Landed_on_main-2ea44f?style=flat-square&logo=git) · **Bug Fix** · **Desktop UI**
 
 **Opened:** 2026-12-26 · **Updated:** 2026-12-29
 
@@ -238,7 +267,7 @@ Complete, detailed log of all **23 external public pull requests** authored by [
 
 **Testing / Verification:** Added tests for running and finished rows across both direct and bridged paths; verified against Node 24 and confirmed failing on original `main`.
 
-**Status & Maintainer Notes:** Triaged by `@teknium1` (`hermes-sweeper` verdict: `keep_open`, `salvageability=high`) confirming the mismatch remains on `main` while noting the bridged unit test constructs the final `ToolPart` directly rather than going through `connector-tool.tsx`.
+**Status & Maintainer Notes:** Landed on `main` through [#180818](https://github.com/NousResearch/hermes-agent/pull/180818), merged by `@teknium1` on 2027-01-01. Commit [`342e4ffbc3`](https://github.com/NousResearch/hermes-agent/commit/342e4ffbc322b2baa943e70d103438f8b609b58a) says `Built on #176661` and carries `Co-authored-by: notsoravii`; the PR body credits *"The search row builds on #176661 by @notsoravii (co-author)."* The original PR is still open on GitHub and now conflicts with `main`. Earlier triage: `keep_open`, `salvageability=high`.
 
 <details>
 <summary>Files changed (2)</summary>
@@ -268,7 +297,7 @@ Complete, detailed log of all **23 external public pull requests** authored by [
 
 **Testing / Verification:** Added regression tests verifying no count label appears for `execute_code` results while legitimate `*_total` fields still display alongside byte fields. Verified by `whyyagswhy` at head `0b51aadf`.
 
-**Status & Maintainer Notes:** Verified by reviewer `whyyagswhy` (`tests, lint, typecheck, checks and health pass, and both new tests fail on main`). As of 2026-12-31 the branch conflicts with `main` and needs a rebase.
+**Status & Maintainer Notes:** Verified by reviewer `whyyagswhy` (`tests, lint, typecheck, checks and health pass, and both new tests fail on main`). Overtaken on 2026-12-30: [#180078](https://github.com/NousResearch/hermes-agent/pull/180078) by `@ghgoodreau` fixed the same issue on `main` and does not mention this PR, which is still open but no longer needed.
 
 <details>
 <summary>Files changed (2)</summary>
@@ -298,7 +327,7 @@ Complete, detailed log of all **23 external public pull requests** authored by [
 
 **Testing / Verification:** Added `tests/e2e/home-agent-model-picker-responsive.spec.ts` verifying real bounding boxes on 320px and 390px mobile viewports.
 
-**Status & Maintainer Notes:** Awaiting maintainer review; no conflicts with `main` as of 2026-12-31. The "Validate PR description" check fails until a human-written testing note is added and a linked issue carries the `bug` label.
+**Status & Maintainer Notes:** Awaiting maintainer review; no conflicts with `main` as of 2027-01-01. The "Validate PR description" check fails until a human-written testing note is added and a linked issue carries the `bug` label.
 
 <details>
 <summary>Files changed (3)</summary>
@@ -329,7 +358,7 @@ Complete, detailed log of all **23 external public pull requests** authored by [
 
 **Testing / Verification:** Updated/added tests in `automation-handlers.test.ts`, `factory-card-options.test.ts`, `table-metric-card.test.tsx`, `factories.test.tsx`, and `automation-service.api.test.ts`.
 
-**Status & Maintainer Notes:** Awaiting maintainer review. As of 2026-12-31 the branch conflicts with `main` and needs a rebase. The "Validate PR description" check fails until a human-written testing note is added.
+**Status & Maintainer Notes:** Awaiting maintainer review. As of 2027-01-01 the branch conflicts with `main` and needs a rebase. The "Validate PR description" check fails until a human-written testing note is added.
 
 <details>
 <summary>Files changed (16)</summary>

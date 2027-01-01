@@ -7,8 +7,8 @@
 | Field | Value |
 | :--- | :--- |
 | **Category** | Third-Party Upstream Open-Source |
-| **Stars** | 96,743 |
-| **Forks** | 13,044 |
+| **Stars** | 96,819 |
+| **Forks** | 13,064 |
 | **Primary Language** | TypeScript |
 | **License** | MIT |
 | **Pull Requests** | **2** (0 merged, 0 landed on `main`, 2 open, 0 closed unmerged) |
@@ -34,7 +34,7 @@
 
 **Testing / Verification:** Added `tests/e2e/home-agent-model-picker-responsive.spec.ts` verifying real bounding boxes on 320px and 390px mobile viewports.
 
-**Status & Maintainer Notes:** Awaiting maintainer review; no conflicts with `main` as of 2026-12-31. The "Validate PR description" check fails until a human-written testing note is added and a linked issue carries the `bug` label.
+**Status & Maintainer Notes:** Awaiting maintainer review; no conflicts with `main` as of 2027-01-01. The "Validate PR description" check fails until a human-written testing note is added and a linked issue carries the `bug` label.
 
 <details>
 <summary>Files changed (3)</summary>
@@ -65,7 +65,7 @@
 
 **Testing / Verification:** Updated/added tests in `automation-handlers.test.ts`, `factory-card-options.test.ts`, `table-metric-card.test.tsx`, `factories.test.tsx`, and `automation-service.api.test.ts`.
 
-**Status & Maintainer Notes:** Awaiting maintainer review. As of 2026-12-31 the branch conflicts with `main` and needs a rebase. The "Validate PR description" check fails until a human-written testing note is added.
+**Status & Maintainer Notes:** Awaiting maintainer review. As of 2027-01-01 the branch conflicts with `main` and needs a rebase. The "Validate PR description" check fails until a human-written testing note is added.
 
 <details>
 <summary>Files changed (16)</summary>

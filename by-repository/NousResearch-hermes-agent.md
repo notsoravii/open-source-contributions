@@ -7,12 +7,12 @@
 | Field | Value |
 | :--- | :--- |
 | **Category** | Third-Party Upstream Open-Source |
-| **Stars** | 278,348 |
-| **Forks** | 63,869 |
+| **Stars** | 278,679 |
+| **Forks** | 64,085 |
 | **Primary Language** | Python |
 | **License** | See repo |
-| **Pull Requests** | **4** (0 merged, 2 landed on `main`, 2 open, 0 closed unmerged) |
-| **Total Diff** | `+204 / -5` across 9 file changes |
+| **Pull Requests** | **5** (0 merged, 3 landed on `main`, 2 open, 0 closed unmerged) |
+| **Total Diff** | `+239 / -9` across 12 file changes |
 
 ---
 
@@ -20,17 +20,47 @@
 
 | Date | By | Reference | Status | Quote / Note |
 | :---: | :--- | :--- | :---: | :--- |
+| 2027-01-01 | `@teknium1` | [fix(desktop): small chat texts say what is so, and 40 more reviewed fixes (#180818)](https://github.com/NousResearch/hermes-agent/pull/180818) ([`342e4ffbc3`](https://github.com/NousResearch/hermes-agent/commit/342e4ffbc322b2baa943e70d103438f8b609b58a)) | MERGED | The search row builds on #176661 by @notsoravii (co-author). (Commit message: `Built on #176661`, `Co-authored-by: notsoravii`.) |
 | 2026-12-31 | `@teknium1` | [fix(desktop): the chat says when it is waiting for the network, and a dismissed credits banner stays away (#180029)](https://github.com/NousResearch/hermes-agent/pull/180029) ([`2547c2d6b5`](https://github.com/NousResearch/hermes-agent/commit/2547c2d6b5d85fed81887733913ef3497a5e2c60)) | MERGED | **Credit** — Salvage of #176664 by @notsoravii. (Commit [`542c77e75e`](https://github.com/NousResearch/hermes-agent/commit/542c77e75eed6bd0d46430ab78bec61f98da91e9) authored by `notsoravii`.) |
 | 2026-12-31 | `@teknium1` | [Closing thank-you on PR #176664](https://github.com/NousResearch/hermes-agent/pull/176664#issuecomment-8242908217) | CLOSED (landed via #180029) | Thank you @notsoravii. Your fix is on main with #180029 (2547c2d6b5), with your authorship kept and credit in the PR. We rebuilt it on current main and tested it with related reports. Closing this one, since the work has landed; if you still see the problem on current main, please say so here. |
 | 2026-12-28 | `@teknium1` | [fix(desktop): HTML previews fill the panel in medium windows and on phones, and open from Overview in the Webapp (#178029)](https://github.com/NousResearch/hermes-agent/pull/178029) ([`6a52c0a7`](https://github.com/NousResearch/hermes-agent/commit/6a52c0a7f41994317f8b7bbbbe47b372b2dc30df)) | MERGED | **Credit** — Salvage of #176663 by @notsoravii |
 | 2026-12-28 | `@teknium1` | [Closing thank-you on PR #176663](https://github.com/NousResearch/hermes-agent/pull/176663#issuecomment-8147819154) | CLOSED (landed via #178029) | Thank you @notsoravii. Your change is now on main as part of #178029 (merged as 6a52c0a7f4), with your commits and authorship kept: the HTML preview shows in windows and phones narrower than 1024px. |
-| 2026-12-29 | `@teknium1` | [Maintainer review on PR #176661 (past-chat search row title & icon)](https://github.com/NousResearch/hermes-agent/pull/176661#pullrequestreview-6549283022) | OPEN (keep_open) | Verdict: `keep_open`, `salvageability=high` — "Thanks for covering both the direct and bridged search rows. The mismatch remains on current main..." |
+| 2026-12-29 | `@teknium1` | [Maintainer review on PR #176661 (past-chat search row title & icon)](https://github.com/NousResearch/hermes-agent/pull/176661#pullrequestreview-6549283022) | OPEN (landed via #180818) | Verdict: `keep_open`, `salvageability=high` — "Thanks for covering both the direct and bridged search rows. The mismatch remains on current main..." |
 | 2026-12-26 | `@Jtporter9` | [Contributor thank-you & E2E collaboration on PR #176663](https://github.com/NousResearch/hermes-agent/pull/176663#issuecomment-8087595279) | CLOSED (landed via #178029) | Thank you, @notsoravii, I greatly appreciate it! Great work on this fix: it's a small, clean rule that solves the problem right where it happens. Thanks for adding the test so quickly, and for the co-author credit. |
-| 2026-12-26 | `@whyyagswhy` | [Independent VERIFIED reviews on all 4 PRs (#176660, #176661, #176663, #176664)](https://github.com/NousResearch/hermes-agent/pull/176660#issuecomment-8084682152) | VERIFIED (4/4) | `VERIFIED` on all four PRs (`#176660` at `0b51aadf`, `#176661` at `fb1c41ce`, `#176663` at `09e61d2a`, `#176664` at `accb2754`) — tests, lint, typecheck, checks, and health passing, with new cases failing on `main`. |
+| 2026-12-26 | `@whyyagswhy` | [Independent VERIFIED reviews on 4 PRs (#176660, #176661, #176663, #176664)](https://github.com/NousResearch/hermes-agent/pull/176660#issuecomment-8084682152) | VERIFIED (4/4) | `VERIFIED` on all four PRs (`#176660` at `0b51aadf`, `#176661` at `fb1c41ce`, `#176663` at `09e61d2a`, `#176664` at `accb2754`) — tests, lint, typecheck, checks, and health passing, with new cases failing on `main`. |
 
 ---
 
 ## Pull Requests
+
+### [NousResearch/hermes-agent#181520](https://github.com/NousResearch/hermes-agent/pull/181520) — fix(context): attach shell scripts, LaTeX and CSV files as text
+
+![Open](https://img.shields.io/badge/Open-1a7f37?style=flat-square&logo=github) · **Bug Fix** · **Agent / Context References**
+
+**Opened:** 2027-01-01 · **Updated:** 2027-01-01
+
+**Diff:** `+35 / -4` across **3** files · **Commits:** 1 · **Branch:** `fix/context-ref-text-mime` → `main`
+
+**Linked Issue:** [#181509](https://github.com/NousResearch/hermes-agent/issues/181509) ([Bug]: @file: treats shell scripts, LaTeX and PHP files (and CSV on Windows) as binary)
+
+**Summary:** Fixes `@file:` telling the model that shell scripts, LaTeX, PHP and SVG files (and CSV on Windows with Office installed) are binary. A non-`text/` MIME type now makes a file binary only together with a known binary or document extension; otherwise the contents decide. Files that turn out not to be UTF-8 get the "available on disk" note instead of a bare codec error.
+
+**Testing / Verification:** Added one parametrized test; the `.sh` and `.csv` cases fail on `main` and pass with the fix. Run on Windows 11 only; some context-reference tests that already fail on `main` there still fail (listed in the PR).
+
+**Status & Maintainer Notes:** Open with no conflicts. No reviews, comments or CI results yet.
+
+<details>
+<summary>Files changed (3)</summary>
+
+| Status | File | Changes |
+| :--- | :--- | :---: |
+| `MODIFIED` | `agent/context_references.py` | `+11 / -2` |
+| `MODIFIED` | `apps/docs/content/en/user-guide/features/context-references.md` | `+2 / -2` |
+| `MODIFIED` | `tests/agent/test_context_references.py` | `+22 / -0` |
+
+</details>
+
+---
 
 ### [NousResearch/hermes-agent#176664](https://github.com/NousResearch/hermes-agent/pull/176664) — fix(desktop): show the "Waiting for network" notice instead of a slow model
 
@@ -95,7 +125,7 @@
 
 ### [NousResearch/hermes-agent#176661](https://github.com/NousResearch/hermes-agent/pull/176661) — fix(desktop): give the past-chat search row its finished title and icon
 
-![Open](https://img.shields.io/badge/Open-1a7f37?style=flat-square&logo=github) · **Bug Fix** · **Desktop UI**
+![Landed on main](https://img.shields.io/badge/Landed_on_main-2ea44f?style=flat-square&logo=git) · **Bug Fix** · **Desktop UI**
 
 **Opened:** 2026-12-26 · **Updated:** 2026-12-29
 
@@ -109,7 +139,7 @@
 
 **Testing / Verification:** Added tests for running and finished rows across both direct and bridged paths; verified against Node 24 and confirmed failing on original `main`.
 
-**Status & Maintainer Notes:** Triaged by `@teknium1` (`hermes-sweeper` verdict: `keep_open`, `salvageability=high`) confirming the mismatch remains on `main` while noting the bridged unit test constructs the final `ToolPart` directly rather than going through `connector-tool.tsx`.
+**Status & Maintainer Notes:** Landed on `main` through [#180818](https://github.com/NousResearch/hermes-agent/pull/180818), merged by `@teknium1` on 2027-01-01. Commit [`342e4ffbc3`](https://github.com/NousResearch/hermes-agent/commit/342e4ffbc322b2baa943e70d103438f8b609b58a) says `Built on #176661` and carries `Co-authored-by: notsoravii`; the PR body credits *"The search row builds on #176661 by @notsoravii (co-author)."* The original PR is still open on GitHub and now conflicts with `main`. Earlier triage: `keep_open`, `salvageability=high`.
 
 <details>
 <summary>Files changed (2)</summary>
@@ -139,7 +169,7 @@
 
 **Testing / Verification:** Added regression tests verifying no count label appears for `execute_code` results while legitimate `*_total` fields still display alongside byte fields. Verified by `whyyagswhy` at head `0b51aadf`.
 
-**Status & Maintainer Notes:** Verified by reviewer `whyyagswhy` (`tests, lint, typecheck, checks and health pass, and both new tests fail on main`). As of 2026-12-31 the branch conflicts with `main` and needs a rebase.
+**Status & Maintainer Notes:** Verified by reviewer `whyyagswhy` (`tests, lint, typecheck, checks and health pass, and both new tests fail on main`). Overtaken on 2026-12-30: [#180078](https://github.com/NousResearch/hermes-agent/pull/180078) by `@ghgoodreau` fixed the same issue on `main` and does not mention this PR, which is still open but no longer needed.
 
 <details>
 <summary>Files changed (2)</summary>

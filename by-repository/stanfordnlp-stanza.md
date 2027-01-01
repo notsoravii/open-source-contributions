@@ -7,7 +7,7 @@
 | Field | Value |
 | :--- | :--- |
 | **Category** | Third-Party Upstream Open-Source |
-| **Stars** | 7,960 |
+| **Stars** | 7,961 |
 | **Forks** | 969 |
 | **Primary Language** | Python |
 | **License** | See repo |

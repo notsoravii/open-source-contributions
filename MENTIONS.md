@@ -2,11 +2,11 @@
 
 [← Back to README](README.md) · [All PR Details](CONTRIBUTIONS.md) · [Machine-Readable Data](data/contributions.json)
 
-Every public mention, co-authored commit on `main`, salvage credit, review verdict, and issue thank-you referencing [@notsoravii](https://github.com/notsoravii) across **`garrytan/gstack`** and **`NousResearch/hermes-agent`** (verified as of **2026-12-31**).
+Every public mention, co-authored commit on `main`, salvage credit, review verdict, and issue thank-you referencing [@notsoravii](https://github.com/notsoravii) across **`garrytan/gstack`** and **`NousResearch/hermes-agent`** (verified as of **2027-01-01**).
 
 ---
 
-## Garry Tan (CEO of YC) / [`garrytan/gstack`](https://github.com/garrytan/gstack) (146,609 stars)
+## Garry Tan (CEO of YC) / [`garrytan/gstack`](https://github.com/garrytan/gstack) (146,754 stars)
 
 **All 3 of `@notsoravii`'s PRs (`#5884`, `#5885`, `#5886`) landed on `main` via PRs authored by `@garrytan`, each carrying `Co-authored-by: notsoravii`.**
 
@@ -27,16 +27,17 @@ Every public mention, co-authored commit on `main`, salvage credit, review verdi
 
 ---
 
-## Nous Research / [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent) (278,348 stars)
+## Nous Research / [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent) (278,679 stars)
 
-**2 PRs (`#176663` and `#176664`) salvaged and merged onto `main` by `@teknium1` in `#178029` and `#180029` with authorship kept and PR credit, 1 open PR triaged `keep_open` (`salvageability=high`) by `@teknium1`, and 4/4 PRs independently `VERIFIED` by `@whyyagswhy`.**
+**3 of 5 PRs are on `main` through `@teknium1`: `#176663` and `#176664` salvaged in `#178029` and `#180029` with authorship kept, and `#176661` built on in `#180818` with co-author credit. 4 PRs were independently `VERIFIED` by `@whyyagswhy`.**
 
 | Date | By | PR / Review / Comment | Status | Verbatim Credit / Mention |
 | :---: | :--- | :--- | :---: | :--- |
+| 2027-01-01 | `@teknium1` | [fix(desktop): small chat texts say what is so, and 40 more reviewed fixes (#180818)](https://github.com/NousResearch/hermes-agent/pull/180818)<br>Commit: [`342e4ffbc3`](https://github.com/NousResearch/hermes-agent/commit/342e4ffbc322b2baa943e70d103438f8b609b58a) | MERGED | The search row builds on #176661 by @notsoravii (co-author). (Commit message: `Built on #176661`, `Co-authored-by: notsoravii`.) |
 | 2026-12-31 | `@teknium1` | [fix(desktop): the chat says when it is waiting for the network, and a dismissed credits banner stays away (#180029)](https://github.com/NousResearch/hermes-agent/pull/180029)<br>Merge commit: [`2547c2d6b5`](https://github.com/NousResearch/hermes-agent/commit/2547c2d6b5d85fed81887733913ef3497a5e2c60) | MERGED | **Credit** — Salvage of #176664 by @notsoravii. (Includes commit [`542c77e75e`](https://github.com/NousResearch/hermes-agent/commit/542c77e75eed6bd0d46430ab78bec61f98da91e9) authored by `notsoravii`.) |
 | 2026-12-31 | `@teknium1` | [Closing thank-you on PR #176664](https://github.com/NousResearch/hermes-agent/pull/176664#issuecomment-8242908217) | CLOSED (landed via #180029) | Thank you @notsoravii. Your fix is on main with #180029 (2547c2d6b5), with your authorship kept and credit in the PR. We rebuilt it on current main and tested it with related reports. Closing this one, since the work has landed; if you still see the problem on current main, please say so here. |
 | 2026-12-28 | `@teknium1` | [fix(desktop): HTML previews fill the panel in medium windows and on phones, and open from Overview in the Webapp (#178029)](https://github.com/NousResearch/hermes-agent/pull/178029)<br>Merge commit: [`6a52c0a7`](https://github.com/NousResearch/hermes-agent/commit/6a52c0a7f41994317f8b7bbbbe47b372b2dc30df) | MERGED | **Credit** — Salvage of #176663 by @notsoravii |
 | 2026-12-28 | `@teknium1` | [Closing thank-you on PR #176663](https://github.com/NousResearch/hermes-agent/pull/176663#issuecomment-8147819154) | CLOSED (landed via #178029) | Thank you @notsoravii. Your change is now on main as part of #178029 (merged as 6a52c0a7f4), with your commits and authorship kept: the HTML preview shows in windows and phones narrower than 1024px. |
-| 2026-12-29 | `@teknium1` | [Maintainer review on PR #176661 (past-chat search row title & icon)](https://github.com/NousResearch/hermes-agent/pull/176661#pullrequestreview-6549283022) | OPEN (keep_open) | Verdict: `keep_open`, `salvageability=high` — "Thanks for covering both the direct and bridged search rows. The mismatch remains on current main..." |
+| 2026-12-29 | `@teknium1` | [Maintainer review on PR #176661 (past-chat search row title & icon)](https://github.com/NousResearch/hermes-agent/pull/176661#pullrequestreview-6549283022) | OPEN (landed via #180818) | Verdict: `keep_open`, `salvageability=high` — "Thanks for covering both the direct and bridged search rows. The mismatch remains on current main..." |
 | 2026-12-26 | `@Jtporter9` | [Contributor thank-you & E2E collaboration on PR #176663](https://github.com/NousResearch/hermes-agent/pull/176663#issuecomment-8087595279) | CLOSED (landed via #178029) | Thank you, @notsoravii, I greatly appreciate it! Great work on this fix: it's a small, clean rule that solves the problem right where it happens. Thanks for adding the test so quickly, and for the co-author credit. |
-| 2026-12-26 | `@whyyagswhy` | [Independent VERIFIED reviews on all 4 PRs (#176660, #176661, #176663, #176664)](https://github.com/NousResearch/hermes-agent/pull/176660#issuecomment-8084682152) | VERIFIED (4/4) | `VERIFIED` on all four PRs (`#176660` at `0b51aadf`, `#176661` at `fb1c41ce`, `#176663` at `09e61d2a`, `#176664` at `accb2754`) — tests, lint, typecheck, checks, and health passing, with new cases failing on `main`. |
+| 2026-12-26 | `@whyyagswhy` | [Independent VERIFIED reviews on 4 PRs (#176660, #176661, #176663, #176664)](https://github.com/NousResearch/hermes-agent/pull/176660#issuecomment-8084682152) | VERIFIED (4/4) | `VERIFIED` on all four PRs (`#176660` at `0b51aadf`, `#176661` at `fb1c41ce`, `#176663` at `09e61d2a`, `#176664` at `accb2754`) — tests, lint, typecheck, checks, and health passing, with new cases failing on `main`. |

@@ -2,7 +2,7 @@
 
 A complete, verified record of every external public pull request authored by **armin** ([@notsoravii](https://github.com/notsoravii)).
 
-![External PRs](https://img.shields.io/badge/External_PRs-24-0969da?style=flat-square&logo=github) ![Upstream Repos](https://img.shields.io/badge/Upstream_Repos-8-24292f?style=flat-square) ![Merged](https://img.shields.io/badge/Directly_Merged-7-6f42c1?style=flat-square) ![Landed on main](https://img.shields.io/badge/Landed_on_main-6-2ea44f?style=flat-square) ![Open](https://img.shields.io/badge/Open-6-bf8700?style=flat-square) ![Snapshot](https://img.shields.io/badge/Snapshot-2027--01--01-57606a?style=flat-square)
+![External PRs](https://img.shields.io/badge/External_PRs-24-0969da?style=flat-square&logo=github) ![Upstream Repos](https://img.shields.io/badge/Upstream_Repos-8-24292f?style=flat-square) ![Merged](https://img.shields.io/badge/Directly_Merged-7-6f42c1?style=flat-square) ![Landed on main](https://img.shields.io/badge/Landed_on_main-6-2ea44f?style=flat-square) ![Open](https://img.shields.io/badge/Open-5-bf8700?style=flat-square) ![Snapshot](https://img.shields.io/badge/Snapshot-2027--01--01-57606a?style=flat-square)
 
 > **Transparency note:** Counts strictly separate **third-party upstream open-source PRs** (`19` PRs across `8` repos) from **organization open-source releases** (`5` PRs in `MemStack-AI/Memstack-plugins`) and **personal fork staging PRs** (`12` PRs in `notsoravii/freeCodeCamp`). Every closed PR includes its exact outcome from maintainer comments.
 
@@ -20,11 +20,11 @@ A complete, verified record of every external public pull request authored by **
 
 | Scope | Repositories | Total PRs | Directly Merged | Landed on `main`* | Open | Closed (Unmerged) | Lines (`+ / -`) | Files |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Third-Party Upstream** | 8 | **19** | 2 | 6 | 6 | 5 | `+2,352 / -202` | 79 |
+| **Third-Party Upstream** | 8 | **19** | 2 | 6 | 5 | 6 | `+2,352 / -202` | 79 |
 | **Org Open-Source (`MemStack-AI`)** | 1 | **5** | 5 | 0 | 0 | 0 | `+2,188 / -351` | 68 |
-| **All External Public PRs** | **9** | **24** | **7** | **6** | **6** | **5** | **`+4,540 / -553`** | **147** |
+| **All External Public PRs** | **9** | **24** | **7** | **6** | **5** | **6** | **`+4,540 / -553`** | **147** |
 
-\* *"Landed on `main`" = pull requests whose fix was merged into upstream `main` via another maintainer PR with `@notsoravii` credited as author or co-author (`garrytan/gstack#5885` → `#5906`, `garrytan/gstack#5886` → `#5965`, `garrytan/gstack#5884` → `#5967` / `#5983`, `NousResearch/hermes-agent#176663` → `#178029`, `NousResearch/hermes-agent#176664` → `#180029`, `NousResearch/hermes-agent#176661` → `#180818`). `#176661` is counted here and not under Open, although GitHub still shows it open.*
+\* *"Landed on `main`" = closed pull requests whose fix was merged into upstream `main` via another maintainer PR with `@notsoravii` credited as author or co-author (`garrytan/gstack#5885` → `#5906`, `garrytan/gstack#5886` → `#5965`, `garrytan/gstack#5884` → `#5967` / `#5983`, `NousResearch/hermes-agent#176663` → `#178029`, `NousResearch/hermes-agent#176664` → `#180029`, `NousResearch/hermes-agent#176661` → `#180818`).*
 
 - **Combined stars across 8 third-party upstream repositories:** **1,094,349**
 - **Core focus areas:** AI agent desktop UX, mobile responsiveness, CLI/proxy diagnostics, NLP/ML library bug fixes, shell security, accessibility, and developer tooling plugins
@@ -38,7 +38,7 @@ A complete, verified record of every external public pull request authored by **
 | Repository | Stars | Primary Lang | PRs | Breakdown | Detailed Page |
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,786 | TypeScript | **2** | 2 closed | [View](by-repository/freeCodeCamp-freeCodeCamp.md) |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,679 | Python | **5** | 3 landed, 2 open | [View](by-repository/NousResearch-hermes-agent.md) |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,679 | Python | **5** | 3 landed, 1 open, 1 closed | [View](by-repository/NousResearch-hermes-agent.md) |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 146,754 | TypeScript | **3** | 3 landed | [View](by-repository/garrytan-gstack.md) |
 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,819 | TypeScript | **2** | 2 open | [View](by-repository/OpenHands-OpenHands.md) |
 | [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | 57,410 | Documentation / Markdown | **1** | 1 merged | [View](by-repository/firstcontributions-first-contributions.md) |
@@ -108,7 +108,7 @@ Full per-PR write-ups (summary, testing notes, maintainer comments, and every mo
 | [NousResearch/hermes-agent#176664](https://github.com/NousResearch/hermes-agent/pull/176664) | fix(desktop): show the "Waiting for network" notice instead of a slow model | Bug Fix | 🟢 Landed on `main`* | 2026-12-26 | `+12/-1` (2f) | Landed on `main` via #180029 (`2547c2d6b5`) |
 | [NousResearch/hermes-agent#176663](https://github.com/NousResearch/hermes-agent/pull/176663) | fix(desktop): show the preview in windows narrower than 1024px | Bug Fix | 🟢 Landed on `main`* | 2026-12-26 | `+134/-0` (3f) | Landed on `main` via #178029 (`6a52c0a7f4`) |
 | [NousResearch/hermes-agent#176661](https://github.com/NousResearch/hermes-agent/pull/176661) | fix(desktop): give the past-chat search row its finished title and icon | Bug Fix | 🟢 Landed on `main`* | 2026-12-26 | `+32/-3` (2f) | Landed on `main` via #180818 (`342e4ffbc3`, co-author) |
-| [NousResearch/hermes-agent#176660](https://github.com/NousResearch/hermes-agent/pull/176660) | fix(desktop): stop showing output size as a result count on code steps | Bug Fix | 🟡 Open | 2026-12-26 | `+26/-1` (2f) | Overtaken: [#180078](https://github.com/NousResearch/hermes-agent/pull/180078) by another contributor fixed the same issue |
+| [NousResearch/hermes-agent#176660](https://github.com/NousResearch/hermes-agent/pull/176660) | fix(desktop): stop showing output size as a result count on code steps | Bug Fix | ⚪ Closed | 2026-12-26 | `+26/-1` (2f) | Overtaken: [#180078](https://github.com/NousResearch/hermes-agent/pull/180078) by another contributor fixed the same issue |
 | [OpenHands/OpenHands#21058](https://github.com/OpenHands/OpenHands/pull/21058) | fix(chat): keep the agent and model picker on screen on a phone | Bug Fix | 🟡 Open | 2026-12-24 | `+127/-12` (3f) | Open & mergeable; PR description check needs a human testing note (Fixes #20652) |
 | [OpenHands/OpenHands#21056](https://github.com/OpenHands/OpenHands/pull/21056) | feat(factories): let a Table card's row count be set on the page | Feature | 🟡 Open | 2026-12-24 | `+381/-26` (16f) | Open; needs a rebase and a human testing note (Fixes #20943) |
 | [stanfordnlp/stanza#1751](https://github.com/stanfordnlp/stanza/pull/1751) | Fix 5 issues: FoundationCache pickling, SSL verify, CoreNLP annotator errors, CorefUD discontinuous mentions, and BERT max_length | Bug Fix (Bundled) | ⚪ Closed | 2026-11-28 | `+493/-76` (12f) | Closed (5 issues bundled; see notes) |

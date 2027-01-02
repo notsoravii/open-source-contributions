@@ -3,36 +3,36 @@
     "snapshotDate": "2027-01-02",
     "username": "notsoravii",
     "allExternal": {
-      "totalPRs": 24,
+      "totalPRs": 25,
       "repositories": 9,
       "combinedStars": 1094694,
       "merged": 7,
       "landedUpstream": 6,
-      "open": 5,
+      "open": 6,
       "closedUnmerged": 6,
       "githubMerged": 7,
-      "githubOpen": 5,
+      "githubOpen": 6,
       "githubClosed": 12,
-      "additions": 4540,
-      "deletions": 553,
-      "changedFiles": 147,
-      "commits": 30
+      "additions": 4552,
+      "deletions": 557,
+      "changedFiles": 152,
+      "commits": 31
     },
     "upstream": {
-      "totalPRs": 19,
+      "totalPRs": 20,
       "repositories": 8,
       "combinedStars": 1094693,
       "merged": 2,
       "landedUpstream": 6,
-      "open": 5,
+      "open": 6,
       "closedUnmerged": 6,
       "githubMerged": 2,
-      "githubOpen": 5,
+      "githubOpen": 6,
       "githubClosed": 12,
-      "additions": 2352,
-      "deletions": 202,
-      "changedFiles": 79,
-      "commits": 25
+      "additions": 2364,
+      "deletions": 206,
+      "changedFiles": 84,
+      "commits": 26
     },
     "organization": {
       "totalPRs": 5,
@@ -275,6 +275,91 @@
     }
   ],
   "contributions": [
+    {
+      "key": "garrytan/gstack#6053",
+      "group": "upstream",
+      "repository": {
+        "nameWithOwner": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+        "stars": 146894,
+        "forks": 21605,
+        "language": "TypeScript",
+        "license": "MIT",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude-code",
+          "code-review",
+          "codex"
+        ]
+      },
+      "number": 6053,
+      "title": "Ask before docker compose down -v in /careful (#6052)",
+      "url": "https://github.com/garrytan/gstack/pull/6053",
+      "githubState": "OPEN",
+      "outcome": "open",
+      "outcomeLabel": "Open",
+      "category": "Bug Fix",
+      "area": "Careful / Destructive-command guard",
+      "isDraft": false,
+      "authorAssociation": "CONTRIBUTOR",
+      "createdAt": "2027-01-02T04:10:33Z",
+      "updatedAt": "2027-01-02T04:13:25Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "headRefName": "fix/careful-compose-down-volumes",
+      "baseRefName": "main",
+      "additions": 12,
+      "deletions": 4,
+      "changedFiles": 5,
+      "commits": 1,
+      "comments": 1,
+      "reviews": 0,
+      "labels": [],
+      "closingIssues": [
+        {
+          "number": 6052,
+          "title": "/careful doesn't ask before `docker compose down -v`, which deletes the project's volumes",
+          "url": "https://github.com/garrytan/gstack/issues/6052"
+        }
+      ],
+      "files": [
+        {
+          "path": "careful/bin/check-careful.sh",
+          "changeType": "MODIFIED",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "path": "changelog.d/fix-careful-compose-down-volumes.md",
+          "changeType": "ADDED",
+          "additions": 1,
+          "deletions": 0
+        },
+        {
+          "path": "lib/careful-prefilter.ts",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "path": "test/careful-replay.test.ts",
+          "changeType": "MODIFIED",
+          "additions": 7,
+          "deletions": 0
+        },
+        {
+          "path": "test/helpers/hook-fuzz.ts",
+          "changeType": "MODIFIED",
+          "additions": 1,
+          "deletions": 1
+        }
+      ],
+      "summary": "Makes the `/careful` guard ask before `docker compose down -v` (also `--volumes`, `docker-compose` and `podman compose`), which deletes the project's named volumes, usually its local database. The guard already asked before `docker volume rm`. Plain `docker compose down` still runs without a question.",
+      "testing": "Added 7 rows to `test/careful-replay.test.ts`: the 4 that must ask fail on `main` and pass with the fix, and 3 controls stay allowed. Every CI check that ran passed (Linux, macOS, Windows). 13 existing guard tests fail locally on Windows 11, with or without the change.",
+      "maintainerNote": "Open with no conflicts. No maintainer review yet. gstack rebuilds accepted outside PRs itself and closes the original with credit."
+    },
     {
       "key": "NousResearch/hermes-agent#181520",
       "group": "upstream",

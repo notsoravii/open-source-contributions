@@ -2,9 +2,9 @@
 
 A complete, verified record of every external public pull request authored by **armin** ([@notsoravii](https://github.com/notsoravii)).
 
-![External PRs](https://img.shields.io/badge/External_PRs-24-0969da?style=flat-square&logo=github) ![Upstream Repos](https://img.shields.io/badge/Upstream_Repos-8-24292f?style=flat-square) ![Merged](https://img.shields.io/badge/Directly_Merged-7-6f42c1?style=flat-square) ![Landed on main](https://img.shields.io/badge/Landed_on_main-6-2ea44f?style=flat-square) ![Open](https://img.shields.io/badge/Open-5-bf8700?style=flat-square) ![Snapshot](https://img.shields.io/badge/Snapshot-2027--01--02-57606a?style=flat-square)
+![External PRs](https://img.shields.io/badge/External_PRs-25-0969da?style=flat-square&logo=github) ![Upstream Repos](https://img.shields.io/badge/Upstream_Repos-8-24292f?style=flat-square) ![Merged](https://img.shields.io/badge/Directly_Merged-7-6f42c1?style=flat-square) ![Landed on main](https://img.shields.io/badge/Landed_on_main-6-2ea44f?style=flat-square) ![Open](https://img.shields.io/badge/Open-6-bf8700?style=flat-square) ![Snapshot](https://img.shields.io/badge/Snapshot-2027--01--02-57606a?style=flat-square)
 
-> **Transparency note:** Counts strictly separate **third-party upstream open-source PRs** (`19` PRs across `8` repos) from **organization open-source releases** (`5` PRs in `MemStack-AI/Memstack-plugins`) and **personal fork staging PRs** (`12` PRs in `notsoravii/freeCodeCamp`). Every closed PR includes its exact outcome from maintainer comments.
+> **Transparency note:** Counts strictly separate **third-party upstream open-source PRs** (`20` PRs across `8` repos) from **organization open-source releases** (`5` PRs in `MemStack-AI/Memstack-plugins`) and **personal fork staging PRs** (`12` PRs in `notsoravii/freeCodeCamp`). Every closed PR includes its exact outcome from maintainer comments.
 
 ---
 
@@ -20,16 +20,16 @@ A complete, verified record of every external public pull request authored by **
 
 | Scope | Repositories | Total PRs | Directly Merged | Landed on `main`* | Open | Closed (Unmerged) | Lines (`+ / -`) | Files |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Third-Party Upstream** | 8 | **19** | 2 | 6 | 5 | 6 | `+2,352 / -202` | 79 |
+| **Third-Party Upstream** | 8 | **20** | 2 | 6 | 6 | 6 | `+2,364 / -206` | 84 |
 | **Org Open-Source (`MemStack-AI`)** | 1 | **5** | 5 | 0 | 0 | 0 | `+2,188 / -351` | 68 |
-| **All External Public PRs** | **9** | **24** | **7** | **6** | **5** | **6** | **`+4,540 / -553`** | **147** |
+| **All External Public PRs** | **9** | **25** | **7** | **6** | **6** | **6** | **`+4,552 / -557`** | **152** |
 
 \* *"Landed on `main`" = closed pull requests whose fix was merged into upstream `main` via another maintainer PR with `@notsoravii` credited as author or co-author (`garrytan/gstack#5885` → `#5906`, `garrytan/gstack#5886` → `#5965`, `garrytan/gstack#5884` → `#5967` / `#5983`, `NousResearch/hermes-agent#176663` → `#178029`, `NousResearch/hermes-agent#176664` → `#180029`, `NousResearch/hermes-agent#176661` → `#180818`).*
 
 - **Combined stars across 8 third-party upstream repositories:** **1,094,693**
 - **Core focus areas:** AI agent desktop UX, mobile responsiveness, CLI/proxy diagnostics, NLP/ML library bug fixes, shell security, accessibility, and developer tooling plugins
 - **Languages touched:** TypeScript, Python, JavaScript, CSS, Markdown
-- **Active window:** `2026-08-23` → `2027-01-01` (snapshot refreshed `2027-01-02`)
+- **Active window:** `2026-08-23` → `2027-01-02` (snapshot refreshed `2027-01-02`)
 
 ---
 
@@ -39,7 +39,7 @@ A complete, verified record of every external public pull request authored by **
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,804 | TypeScript | **2** | 2 closed | [View](by-repository/freeCodeCamp-freeCodeCamp.md) |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,836 | Python | **5** | 3 landed, 1 open, 1 closed | [View](by-repository/NousResearch-hermes-agent.md) |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 146,894 | TypeScript | **3** | 3 landed | [View](by-repository/garrytan-gstack.md) |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 146,894 | TypeScript | **4** | 3 landed, 1 open | [View](by-repository/garrytan-gstack.md) |
 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,842 | TypeScript | **2** | 2 open | [View](by-repository/OpenHands-OpenHands.md) |
 | [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | 57,418 | Documentation / Markdown | **1** | 1 merged | [View](by-repository/firstcontributions-first-contributions.md) |
 | [google/zx](https://github.com/google/zx) | 45,889 | JavaScript | **1** | 1 closed | [View](by-repository/google-zx.md) |
@@ -53,7 +53,7 @@ A complete, verified record of every external public pull request authored by **
 
 Full verbatim log with every PR, commit SHA, issue comment, and review link is in [**MENTIONS.md**](MENTIONS.md).
 
-### Garry Tan (CEO of YC) — [`garrytan/gstack`](https://github.com/garrytan/gstack) (`3/3` PRs landed on `main`)
+### Garry Tan (CEO of YC) — [`garrytan/gstack`](https://github.com/garrytan/gstack) (`3/4` PRs landed on `main`, 1 open)
 
 | Date | By | Upstream PR / Commit | Credit / Mention |
 | :---: | :--- | :--- | :--- |
@@ -95,12 +95,13 @@ Full verbatim log with every PR, commit SHA, issue comment, and review link is i
 
 ---
 
-## All Third-Party Upstream Pull Requests (19)
+## All Third-Party Upstream Pull Requests (20)
 
 Full per-PR write-ups (summary, testing notes, maintainer comments, and every modified file) are in [**CONTRIBUTIONS.md**](CONTRIBUTIONS.md).
 
 | PR | Title | Type | Status | Date | Diff | Outcome Note |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| [garrytan/gstack#6053](https://github.com/garrytan/gstack/pull/6053) | Ask before docker compose down -v in /careful (#6052) | Bug Fix | 🟡 Open | 2027-01-02 | `+12/-4` (5f) | Open, no conflicts; CI green; awaiting first review (Fixes [#6052](https://github.com/garrytan/gstack/issues/6052)) |
 | [NousResearch/hermes-agent#181520](https://github.com/NousResearch/hermes-agent/pull/181520) | fix(context): attach shell scripts, LaTeX and CSV files as text | Bug Fix | 🟡 Open | 2027-01-01 | `+35/-4` (3f) | Open; carried forward unchanged by `@teknium1` in [#181807](https://github.com/NousResearch/hermes-agent/pull/181807), not merged yet (Fixes [#181509](https://github.com/NousResearch/hermes-agent/issues/181509)) |
 | [nextjs/adapter-vercel#213](https://github.com/nextjs/adapter-vercel/pull/213) | fix(routing): preserve anchor and skip external/unmatched afterFiles rewrites | Bug Fix | 🟡 Open | 2026-12-31 | `+152/-11` (3f) | Open & mergeable; 3/3 checks green (Fixes [#212](https://github.com/nextjs/adapter-vercel/issues/212)) |
 | [nextjs/adapter-vercel#211](https://github.com/nextjs/adapter-vercel/pull/211) | fix: omit images config when unoptimized or using a custom loader | Bug Fix | 🟡 Open | 2026-12-30 | `+131/-1` (3f) | Open & mergeable; 3/3 checks green (Fixes #133) |
@@ -160,7 +161,7 @@ Technical `COMMENT` reviews submitted on third-party open pull requests on `2026
 
 | Month | Upstream PRs | Org PRs | Key Activity |
 | :--- | :---: | :---: | :--- |
-| **Jan 2027** | 1 | 0 | `NousResearch/hermes-agent#181520` (`@file:` text detection), carried forward in `#181807` (open); `#176661` landed on `main` via `#180818` |
+| **Jan 2027** | 2 | 0 | `garrytan/gstack#6053` (`/careful` asks before `docker compose down -v`); `NousResearch/hermes-agent#181520` (`@file:` text detection), carried forward in `#181807` (open); `#176661` landed on `main` via `#180818` |
 | **Dec 2026** | 11 | 5 | Fixes & features in `NousResearch/hermes-agent` (4), `garrytan/gstack` (3), `OpenHands/OpenHands` (2), and `nextjs/adapter-vercel` (2); `MemStack-AI/Memstack-plugins` releases `0.1.3`–`0.1.6` |
 | **Nov 2026** | 3 | 0 | `stanfordnlp/stanza#1751` (bundled 5-issue attempt) and `freeCodeCamp/freeCodeCamp#71812`–`#71813` (a11y + client state fixes) |
 | **Aug 2026** | 4 | 0 | First merged upstream bug fix (`stanfordnlp/stanza#1668`, superseding `#1667`), security fix (`google/zx#1508`), and `first-contributions#123686` |
@@ -179,7 +180,7 @@ Technical `COMMENT` reviews submitted on third-party open pull requests on `2026
 open-source-contributions/
 ├── README.md                                 # Overview, metrics, maintainer mentions & complete PR index
 ├── MENTIONS.md                               # Every Garry Tan (CEO of YC) & Nous Research mention, credit & review
-├── CONTRIBUTIONS.md                          # Full write-up of all 24 external PRs + changed file lists
+├── CONTRIBUTIONS.md                          # Full write-up of all 25 external PRs + changed file lists
 ├── by-repository/                            # Dedicated markdown page for each of the 9 repositories
 ├── assets/activity-graph.svg                 # Animated contribution activity graph (auto-refreshed)
 ├── data/contributions.json                   # Structured JSON snapshot (all metadata & stats)

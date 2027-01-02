@@ -2,11 +2,11 @@
 
 [← Back to README](README.md) · [Mentions & Credits](MENTIONS.md) · [Machine-Readable Data](data/contributions.json)
 
-Complete, detailed log of all **24 external public pull requests** authored by [@notsoravii](https://github.com/notsoravii) as of **2027-01-02**.
+Complete, detailed log of all **25 external public pull requests** authored by [@notsoravii](https://github.com/notsoravii) as of **2027-01-02**.
 
 ## Quick Index
 
-- [Third-Party Upstream Pull Requests (19)](#third-party-upstream-pull-requests)
+- [Third-Party Upstream Pull Requests (20)](#third-party-upstream-pull-requests)
 - [Organization Open-Source Releases — MemStack-AI (5)](#organization-open-source-releases--memstack-ai)
 - [Own Public Fork Staging — notsoravii/freeCodeCamp (12)](#own-public-fork-staging--notsoraviifreecodecamp)
 
@@ -14,7 +14,38 @@ Complete, detailed log of all **24 external public pull requests** authored by [
 
 ## Third-Party Upstream Pull Requests
 
-> **19 PRs** across **8 repositories** (combined **1,094,693 stars**): **2 merged directly**, **6 landed on `main` with author/co-author credit**, **5 open**, **6 closed unmerged**.
+> **20 PRs** across **8 repositories** (combined **1,094,693 stars**): **2 merged directly**, **6 landed on `main` with author/co-author credit**, **6 open**, **6 closed unmerged**.
+
+### [garrytan/gstack#6053](https://github.com/garrytan/gstack/pull/6053) — Ask before docker compose down -v in /careful (#6052)
+
+![Open](https://img.shields.io/badge/Open-1a7f37?style=flat-square&logo=github) · **Bug Fix** · **Careful / Destructive-command guard**
+
+**Opened:** 2027-01-02 · **Updated:** 2027-01-02
+
+**Diff:** `+12 / -4` across **5** files · **Commits:** 1 · **Branch:** `fix/careful-compose-down-volumes` → `main`
+
+**Linked Issue:** [#6052](https://github.com/garrytan/gstack/issues/6052) (/careful doesn't ask before `docker compose down -v`, which deletes the project's volumes)
+
+**Summary:** Makes the `/careful` guard ask before `docker compose down -v` (also `--volumes`, `docker-compose` and `podman compose`), which deletes the project's named volumes, usually its local database. The guard already asked before `docker volume rm`. Plain `docker compose down` still runs without a question.
+
+**Testing / Verification:** Added 7 rows to `test/careful-replay.test.ts`: the 4 that must ask fail on `main` and pass with the fix, and 3 controls stay allowed. Every CI check that ran passed (Linux, macOS, Windows). 13 existing guard tests fail locally on Windows 11, with or without the change.
+
+**Status & Maintainer Notes:** Open with no conflicts. No maintainer review yet. gstack rebuilds accepted outside PRs itself and closes the original with credit.
+
+<details>
+<summary>Files changed (5)</summary>
+
+| Status | File | Changes |
+| :--- | :--- | :---: |
+| `MODIFIED` | `careful/bin/check-careful.sh` | `+2 / -2` |
+| `ADDED` | `changelog.d/fix-careful-compose-down-volumes.md` | `+1 / -0` |
+| `MODIFIED` | `lib/careful-prefilter.ts` | `+1 / -1` |
+| `MODIFIED` | `test/careful-replay.test.ts` | `+7 / -0` |
+| `MODIFIED` | `test/helpers/hook-fuzz.ts` | `+1 / -1` |
+
+</details>
+
+---
 
 ### [NousResearch/hermes-agent#181520](https://github.com/NousResearch/hermes-agent/pull/181520) — fix(context): attach shell scripts, LaTeX and CSV files as text
 

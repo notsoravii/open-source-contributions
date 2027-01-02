@@ -11,9 +11,9 @@
 | **Forks** | 21,605 |
 | **Primary Language** | TypeScript |
 | **License** | MIT |
-| **Pull Requests** | **3** (0 merged, 3 landed on `main`, 0 open, 0 closed unmerged) |
+| **Pull Requests** | **4** (0 merged, 3 landed on `main`, 1 open, 0 closed unmerged) |
 | **External Code Reviews** | **2** (`#6016`, `#6003`) |
-| **Total Diff** | `+109 / -15` across 15 file changes |
+| **Total Diff** | `+121 / -19` across 20 file changes |
 
 ---
 
@@ -32,6 +32,37 @@
 ---
 
 ## Pull Requests
+
+### [garrytan/gstack#6053](https://github.com/garrytan/gstack/pull/6053) — Ask before docker compose down -v in /careful (#6052)
+
+![Open](https://img.shields.io/badge/Open-1a7f37?style=flat-square&logo=github) · **Bug Fix** · **Careful / Destructive-command guard**
+
+**Opened:** 2027-01-02 · **Updated:** 2027-01-02
+
+**Diff:** `+12 / -4` across **5** files · **Commits:** 1 · **Branch:** `fix/careful-compose-down-volumes` → `main`
+
+**Linked Issue:** [#6052](https://github.com/garrytan/gstack/issues/6052) (/careful doesn't ask before `docker compose down -v`, which deletes the project's volumes)
+
+**Summary:** Makes the `/careful` guard ask before `docker compose down -v` (also `--volumes`, `docker-compose` and `podman compose`), which deletes the project's named volumes, usually its local database. The guard already asked before `docker volume rm`. Plain `docker compose down` still runs without a question.
+
+**Testing / Verification:** Added 7 rows to `test/careful-replay.test.ts`: the 4 that must ask fail on `main` and pass with the fix, and 3 controls stay allowed. Every CI check that ran passed (Linux, macOS, Windows). 13 existing guard tests fail locally on Windows 11, with or without the change.
+
+**Status & Maintainer Notes:** Open with no conflicts. No maintainer review yet. gstack rebuilds accepted outside PRs itself and closes the original with credit.
+
+<details>
+<summary>Files changed (5)</summary>
+
+| Status | File | Changes |
+| :--- | :--- | :---: |
+| `MODIFIED` | `careful/bin/check-careful.sh` | `+2 / -2` |
+| `ADDED` | `changelog.d/fix-careful-compose-down-volumes.md` | `+1 / -0` |
+| `MODIFIED` | `lib/careful-prefilter.ts` | `+1 / -1` |
+| `MODIFIED` | `test/careful-replay.test.ts` | `+7 / -0` |
+| `MODIFIED` | `test/helpers/hook-fuzz.ts` | `+1 / -1` |
+
+</details>
+
+---
 
 ### [garrytan/gstack#5886](https://github.com/garrytan/gstack/pull/5886) — Warn when a declared test dependency can never select a test (#5377)
 

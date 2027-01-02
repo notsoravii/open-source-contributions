@@ -8,7 +8,7 @@
 | :--- | :--- |
 | **Category** | Third-Party Upstream Open-Source |
 | **Stars** | 7,961 |
-| **Forks** | 969 |
+| **Forks** | 970 |
 | **Primary Language** | Python |
 | **License** | See repo |
 | **Pull Requests** | **3** (1 merged, 0 landed on `main`, 0 open, 2 closed unmerged) |

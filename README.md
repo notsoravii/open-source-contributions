@@ -2,7 +2,7 @@
 
 A complete, verified record of every external public pull request authored by **armin** ([@notsoravii](https://github.com/notsoravii)).
 
-![External PRs](https://img.shields.io/badge/External_PRs-24-0969da?style=flat-square&logo=github) ![Upstream Repos](https://img.shields.io/badge/Upstream_Repos-8-24292f?style=flat-square) ![Merged](https://img.shields.io/badge/Directly_Merged-7-6f42c1?style=flat-square) ![Landed on main](https://img.shields.io/badge/Landed_on_main-6-2ea44f?style=flat-square) ![Open](https://img.shields.io/badge/Open-5-bf8700?style=flat-square) ![Snapshot](https://img.shields.io/badge/Snapshot-2027--01--01-57606a?style=flat-square)
+![External PRs](https://img.shields.io/badge/External_PRs-24-0969da?style=flat-square&logo=github) ![Upstream Repos](https://img.shields.io/badge/Upstream_Repos-8-24292f?style=flat-square) ![Merged](https://img.shields.io/badge/Directly_Merged-7-6f42c1?style=flat-square) ![Landed on main](https://img.shields.io/badge/Landed_on_main-6-2ea44f?style=flat-square) ![Open](https://img.shields.io/badge/Open-5-bf8700?style=flat-square) ![Snapshot](https://img.shields.io/badge/Snapshot-2027--01--02-57606a?style=flat-square)
 
 > **Transparency note:** Counts strictly separate **third-party upstream open-source PRs** (`19` PRs across `8` repos) from **organization open-source releases** (`5` PRs in `MemStack-AI/Memstack-plugins`) and **personal fork staging PRs** (`12` PRs in `notsoravii/freeCodeCamp`). Every closed PR includes its exact outcome from maintainer comments.
 
@@ -26,10 +26,10 @@ A complete, verified record of every external public pull request authored by **
 
 \* *"Landed on `main`" = closed pull requests whose fix was merged into upstream `main` via another maintainer PR with `@notsoravii` credited as author or co-author (`garrytan/gstack#5885` → `#5906`, `garrytan/gstack#5886` → `#5965`, `garrytan/gstack#5884` → `#5967` / `#5983`, `NousResearch/hermes-agent#176663` → `#178029`, `NousResearch/hermes-agent#176664` → `#180029`, `NousResearch/hermes-agent#176661` → `#180818`).*
 
-- **Combined stars across 8 third-party upstream repositories:** **1,094,349**
+- **Combined stars across 8 third-party upstream repositories:** **1,094,693**
 - **Core focus areas:** AI agent desktop UX, mobile responsiveness, CLI/proxy diagnostics, NLP/ML library bug fixes, shell security, accessibility, and developer tooling plugins
 - **Languages touched:** TypeScript, Python, JavaScript, CSS, Markdown
-- **Active window:** `2026-08-23` → `2027-01-01` (snapshot refreshed `2027-01-01`)
+- **Active window:** `2026-08-23` → `2027-01-01` (snapshot refreshed `2027-01-02`)
 
 ---
 
@@ -37,12 +37,12 @@ A complete, verified record of every external public pull request authored by **
 
 | Repository | Stars | Primary Lang | PRs | Breakdown | Detailed Page |
 | :--- | :---: | :---: | :---: | :--- | :---: |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,786 | TypeScript | **2** | 2 closed | [View](by-repository/freeCodeCamp-freeCodeCamp.md) |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,679 | Python | **5** | 3 landed, 1 open, 1 closed | [View](by-repository/NousResearch-hermes-agent.md) |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 146,754 | TypeScript | **3** | 3 landed | [View](by-repository/garrytan-gstack.md) |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,819 | TypeScript | **2** | 2 open | [View](by-repository/OpenHands-OpenHands.md) |
-| [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | 57,410 | Documentation / Markdown | **1** | 1 merged | [View](by-repository/firstcontributions-first-contributions.md) |
-| [google/zx](https://github.com/google/zx) | 45,891 | JavaScript | **1** | 1 closed | [View](by-repository/google-zx.md) |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,804 | TypeScript | **2** | 2 closed | [View](by-repository/freeCodeCamp-freeCodeCamp.md) |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,836 | Python | **5** | 3 landed, 1 open, 1 closed | [View](by-repository/NousResearch-hermes-agent.md) |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 146,894 | TypeScript | **3** | 3 landed | [View](by-repository/garrytan-gstack.md) |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,842 | TypeScript | **2** | 2 open | [View](by-repository/OpenHands-OpenHands.md) |
+| [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | 57,418 | Documentation / Markdown | **1** | 1 merged | [View](by-repository/firstcontributions-first-contributions.md) |
+| [google/zx](https://github.com/google/zx) | 45,889 | JavaScript | **1** | 1 closed | [View](by-repository/google-zx.md) |
 | [stanfordnlp/stanza](https://github.com/stanfordnlp/stanza) | 7,961 | Python | **3** | 1 merged, 2 closed | [View](by-repository/stanfordnlp-stanza.md) |
 | [nextjs/adapter-vercel](https://github.com/nextjs/adapter-vercel) | 49 | TypeScript | **2** | 2 open | [View](by-repository/nextjs-adapter-vercel.md) |
 | [MemStack-AI/Memstack-plugins](https://github.com/MemStack-AI/Memstack-plugins) *(org)* | 1 | JavaScript | **5** | 5 merged | [View](by-repository/MemStack-AI-Memstack-plugins.md) |
@@ -67,6 +67,8 @@ Full verbatim log with every PR, commit SHA, issue comment, and review link is i
 
 | Date | By | PR / Review / Comment | Credit / Mention |
 | :---: | :--- | :--- | :--- |
+| 2027-01-02 | `@teknium1` | [#181807](https://github.com/NousResearch/hermes-agent/pull/181807) | **Open** — *"Based on `#181520` by `@notsoravii`, with authorship kept."* |
+| 2027-01-02 | `@teknium1` | [#181520 comment](https://github.com/NousResearch/hermes-agent/pull/181520#issuecomment-8296301630) | *"Thanks `@notsoravii`! We opened `#181807`, which builds on this PR. It keeps your change as it is, with nothing added. Your commit keeps your authorship."* |
 | 2027-01-01 | `@teknium1` | [#180818](https://github.com/NousResearch/hermes-agent/pull/180818) ([`342e4ffbc3`](https://github.com/NousResearch/hermes-agent/commit/342e4ffbc322b2baa943e70d103438f8b609b58a)) | **Merged** — *"The search row builds on `#176661` by `@notsoravii` (co-author)."* with **`Co-authored-by: notsoravii`** |
 | 2026-12-31 | `@teknium1` | [#180029](https://github.com/NousResearch/hermes-agent/pull/180029) ([`2547c2d6b5`](https://github.com/NousResearch/hermes-agent/commit/2547c2d6b5d85fed81887733913ef3497a5e2c60)) | **Merged** — PR body credit: **`- Salvage of #176664 by @notsoravii.`** (own commit [`542c77e75e`](https://github.com/NousResearch/hermes-agent/commit/542c77e75eed6bd0d46430ab78bec61f98da91e9) included) |
 | 2026-12-31 | `@teknium1` | [#176664 comment](https://github.com/NousResearch/hermes-agent/pull/176664#issuecomment-8242908217) | *"Thank you `@notsoravii`. Your fix is on main with `#180029` (`2547c2d6b5`), with your authorship kept and credit in the PR. We rebuilt it on current main and tested it with related reports."* |
@@ -99,7 +101,7 @@ Full per-PR write-ups (summary, testing notes, maintainer comments, and every mo
 
 | PR | Title | Type | Status | Date | Diff | Outcome Note |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| [NousResearch/hermes-agent#181520](https://github.com/NousResearch/hermes-agent/pull/181520) | fix(context): attach shell scripts, LaTeX and CSV files as text | Bug Fix | 🟡 Open | 2027-01-01 | `+35/-4` (3f) | Open, no conflicts; awaiting first review (Fixes [#181509](https://github.com/NousResearch/hermes-agent/issues/181509)) |
+| [NousResearch/hermes-agent#181520](https://github.com/NousResearch/hermes-agent/pull/181520) | fix(context): attach shell scripts, LaTeX and CSV files as text | Bug Fix | 🟡 Open | 2027-01-01 | `+35/-4` (3f) | Open; carried forward unchanged by `@teknium1` in [#181807](https://github.com/NousResearch/hermes-agent/pull/181807), not merged yet (Fixes [#181509](https://github.com/NousResearch/hermes-agent/issues/181509)) |
 | [nextjs/adapter-vercel#213](https://github.com/nextjs/adapter-vercel/pull/213) | fix(routing): preserve anchor and skip external/unmatched afterFiles rewrites | Bug Fix | 🟡 Open | 2026-12-31 | `+152/-11` (3f) | Open & mergeable; 3/3 checks green (Fixes [#212](https://github.com/nextjs/adapter-vercel/issues/212)) |
 | [nextjs/adapter-vercel#211](https://github.com/nextjs/adapter-vercel/pull/211) | fix: omit images config when unoptimized or using a custom loader | Bug Fix | 🟡 Open | 2026-12-30 | `+131/-1` (3f) | Open & mergeable; 3/3 checks green (Fixes #133) |
 | [garrytan/gstack#5886](https://github.com/garrytan/gstack/pull/5886) | Warn when a declared test dependency can never select a test (#5377) | Enhancement | 🟢 Landed on `main`* | 2026-12-26 | `+38/-2` (5f) | Landed on `main` via #5965 (`217199ec`, co-author) |
@@ -158,7 +160,7 @@ Technical `COMMENT` reviews submitted on third-party open pull requests on `2026
 
 | Month | Upstream PRs | Org PRs | Key Activity |
 | :--- | :---: | :---: | :--- |
-| **Jan 2027** | 1 | 0 | `NousResearch/hermes-agent#181520` (`@file:` text detection); `#176661` landed on `main` via `#180818` |
+| **Jan 2027** | 1 | 0 | `NousResearch/hermes-agent#181520` (`@file:` text detection), carried forward in `#181807` (open); `#176661` landed on `main` via `#180818` |
 | **Dec 2026** | 11 | 5 | Fixes & features in `NousResearch/hermes-agent` (4), `garrytan/gstack` (3), `OpenHands/OpenHands` (2), and `nextjs/adapter-vercel` (2); `MemStack-AI/Memstack-plugins` releases `0.1.3`–`0.1.6` |
 | **Nov 2026** | 3 | 0 | `stanfordnlp/stanza#1751` (bundled 5-issue attempt) and `freeCodeCamp/freeCodeCamp#71812`–`#71813` (a11y + client state fixes) |
 | **Aug 2026** | 4 | 0 | First merged upstream bug fix (`stanfordnlp/stanza#1668`, superseding `#1667`), security fix (`google/zx#1508`), and `first-contributions#123686` |

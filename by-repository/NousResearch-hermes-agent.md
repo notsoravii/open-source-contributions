@@ -7,8 +7,8 @@
 | Field | Value |
 | :--- | :--- |
 | **Category** | Third-Party Upstream Open-Source |
-| **Stars** | 278,679 |
-| **Forks** | 64,085 |
+| **Stars** | 278,836 |
+| **Forks** | 64,167 |
 | **Primary Language** | Python |
 | **License** | See repo |
 | **Pull Requests** | **5** (0 merged, 3 landed on `main`, 1 open, 1 closed unmerged) |
@@ -20,6 +20,8 @@
 
 | Date | By | Reference | Status | Quote / Note |
 | :---: | :--- | :--- | :---: | :--- |
+| 2027-01-02 | `@teknium1` | [fix(context): @file: attaches shell scripts, LaTeX, PHP and CSV files as text (#181807)](https://github.com/NousResearch/hermes-agent/pull/181807) | OPEN | Based on #181520 by @notsoravii, with authorship kept. |
+| 2027-01-02 | `@teknium1` | [Comment on PR #181520](https://github.com/NousResearch/hermes-agent/pull/181520#issuecomment-8296301630) | OPEN | Thanks @notsoravii! We opened #181807, which builds on this PR. It keeps your change as it is, with nothing added. Your commit keeps your authorship. |
 | 2027-01-01 | `@teknium1` | [fix(desktop): small chat texts say what is so, and 40 more reviewed fixes (#180818)](https://github.com/NousResearch/hermes-agent/pull/180818) ([`342e4ffbc3`](https://github.com/NousResearch/hermes-agent/commit/342e4ffbc322b2baa943e70d103438f8b609b58a)) | MERGED | The search row builds on #176661 by @notsoravii (co-author). (Commit message: `Built on #176661`, `Co-authored-by: notsoravii`.) |
 | 2026-12-31 | `@teknium1` | [fix(desktop): the chat says when it is waiting for the network, and a dismissed credits banner stays away (#180029)](https://github.com/NousResearch/hermes-agent/pull/180029) ([`2547c2d6b5`](https://github.com/NousResearch/hermes-agent/commit/2547c2d6b5d85fed81887733913ef3497a5e2c60)) | MERGED | **Credit** — Salvage of #176664 by @notsoravii. (Commit [`542c77e75e`](https://github.com/NousResearch/hermes-agent/commit/542c77e75eed6bd0d46430ab78bec61f98da91e9) authored by `notsoravii`.) |
 | 2026-12-31 | `@teknium1` | [Closing thank-you on PR #176664](https://github.com/NousResearch/hermes-agent/pull/176664#issuecomment-8242908217) | CLOSED (landed via #180029) | Thank you @notsoravii. Your fix is on main with #180029 (2547c2d6b5), with your authorship kept and credit in the PR. We rebuilt it on current main and tested it with related reports. Closing this one, since the work has landed; if you still see the problem on current main, please say so here. |
@@ -37,9 +39,11 @@
 
 ![Open](https://img.shields.io/badge/Open-1a7f37?style=flat-square&logo=github) · **Bug Fix** · **Agent / Context References**
 
-**Opened:** 2027-01-01 · **Updated:** 2027-01-01
+**Opened:** 2027-01-01 · **Updated:** 2027-01-02
 
 **Diff:** `+35 / -4` across **3** files · **Commits:** 1 · **Branch:** `fix/context-ref-text-mime` → `main`
+
+**Labels:** `type/bug`, `tool/file`, `P2`, `os/windows`
 
 **Linked Issue:** [#181509](https://github.com/NousResearch/hermes-agent/issues/181509) ([Bug]: @file: treats shell scripts, LaTeX and PHP files (and CSV on Windows) as binary)
 
@@ -47,7 +51,7 @@
 
 **Testing / Verification:** Added one parametrized test; the `.sh` and `.csv` cases fail on `main` and pass with the fix. Run on Windows 11 only; some context-reference tests that already fail on `main` there still fail (listed in the PR).
 
-**Status & Maintainer Notes:** Open with no conflicts. No reviews, comments or CI results yet.
+**Status & Maintainer Notes:** Open with no conflicts. On 2027-01-02 maintainer `@teknium1` opened [#181807](https://github.com/NousResearch/hermes-agent/pull/181807), which carries this commit forward unchanged with authorship kept and is not merged yet. No CI results on this PR.
 
 <details>
 <summary>Files changed (3)</summary>

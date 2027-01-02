@@ -7,8 +7,8 @@
 | Field | Value |
 | :--- | :--- |
 | **Category** | Third-Party Upstream Open-Source |
-| **Stars** | 45,891 |
-| **Forks** | 1,343 |
+| **Stars** | 45,889 |
+| **Forks** | 1,344 |
 | **Primary Language** | JavaScript |
 | **License** | Apache-2.0 |
 | **Pull Requests** | **1** (0 merged, 0 landed on `main`, 0 open, 1 closed unmerged) |

@@ -2,11 +2,11 @@
 
 [← Back to README](README.md) · [All PR Details](CONTRIBUTIONS.md) · [Machine-Readable Data](data/contributions.json)
 
-Every public mention, co-authored commit on `main`, salvage credit, review verdict, and issue thank-you referencing [@notsoravii](https://github.com/notsoravii) across **`garrytan/gstack`** and **`NousResearch/hermes-agent`** (verified as of **2027-01-01**).
+Every public mention, co-authored commit on `main`, salvage credit, review verdict, and issue thank-you referencing [@notsoravii](https://github.com/notsoravii) across **`garrytan/gstack`** and **`NousResearch/hermes-agent`** (verified as of **2027-01-02**).
 
 ---
 
-## Garry Tan (CEO of YC) / [`garrytan/gstack`](https://github.com/garrytan/gstack) (146,754 stars)
+## Garry Tan (CEO of YC) / [`garrytan/gstack`](https://github.com/garrytan/gstack) (146,894 stars)
 
 **All 3 of `@notsoravii`'s PRs (`#5884`, `#5885`, `#5886`) landed on `main` via PRs authored by `@garrytan`, each carrying `Co-authored-by: notsoravii`.**
 
@@ -27,12 +27,14 @@ Every public mention, co-authored commit on `main`, salvage credit, review verdi
 
 ---
 
-## Nous Research / [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent) (278,679 stars)
+## Nous Research / [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent) (278,836 stars)
 
-**3 of 5 PRs are on `main` through `@teknium1`: `#176663` and `#176664` salvaged in `#178029` and `#180029` with authorship kept, and `#176661` built on in `#180818` with co-author credit. 4 PRs were independently `VERIFIED` by `@whyyagswhy`.**
+**3 of 5 PRs are on `main` through `@teknium1`: `#176663` and `#176664` salvaged in `#178029` and `#180029` with authorship kept, and `#176661` built on in `#180818` with co-author credit. `#181520` is carried forward unchanged in `#181807`, which is still open. 4 PRs were independently `VERIFIED` by `@whyyagswhy`.**
 
 | Date | By | PR / Review / Comment | Status | Verbatim Credit / Mention |
 | :---: | :--- | :--- | :---: | :--- |
+| 2027-01-02 | `@teknium1` | [fix(context): @file: attaches shell scripts, LaTeX, PHP and CSV files as text (#181807)](https://github.com/NousResearch/hermes-agent/pull/181807) | OPEN | Based on #181520 by @notsoravii, with authorship kept. |
+| 2027-01-02 | `@teknium1` | [Comment on PR #181520](https://github.com/NousResearch/hermes-agent/pull/181520#issuecomment-8296301630) | OPEN | Thanks @notsoravii! We opened #181807, which builds on this PR. It keeps your change as it is, with nothing added. Your commit keeps your authorship. |
 | 2027-01-01 | `@teknium1` | [fix(desktop): small chat texts say what is so, and 40 more reviewed fixes (#180818)](https://github.com/NousResearch/hermes-agent/pull/180818)<br>Commit: [`342e4ffbc3`](https://github.com/NousResearch/hermes-agent/commit/342e4ffbc322b2baa943e70d103438f8b609b58a) | MERGED | The search row builds on #176661 by @notsoravii (co-author). (Commit message: `Built on #176661`, `Co-authored-by: notsoravii`.) |
 | 2026-12-31 | `@teknium1` | [fix(desktop): the chat says when it is waiting for the network, and a dismissed credits banner stays away (#180029)](https://github.com/NousResearch/hermes-agent/pull/180029)<br>Merge commit: [`2547c2d6b5`](https://github.com/NousResearch/hermes-agent/commit/2547c2d6b5d85fed81887733913ef3497a5e2c60) | MERGED | **Credit** — Salvage of #176664 by @notsoravii. (Includes commit [`542c77e75e`](https://github.com/NousResearch/hermes-agent/commit/542c77e75eed6bd0d46430ab78bec61f98da91e9) authored by `notsoravii`.) |
 | 2026-12-31 | `@teknium1` | [Closing thank-you on PR #176664](https://github.com/NousResearch/hermes-agent/pull/176664#issuecomment-8242908217) | CLOSED (landed via #180029) | Thank you @notsoravii. Your fix is on main with #180029 (2547c2d6b5), with your authorship kept and credit in the PR. We rebuilt it on current main and tested it with related reports. Closing this one, since the work has landed; if you still see the problem on current main, please say so here. |

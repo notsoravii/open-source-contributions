@@ -2,7 +2,7 @@
 
 [← Back to README](README.md) · [Mentions & Credits](MENTIONS.md) · [Machine-Readable Data](data/contributions.json)
 
-Complete, detailed log of all **24 external public pull requests** authored by [@notsoravii](https://github.com/notsoravii) as of **2027-01-01**.
+Complete, detailed log of all **24 external public pull requests** authored by [@notsoravii](https://github.com/notsoravii) as of **2027-01-02**.
 
 ## Quick Index
 
@@ -14,15 +14,17 @@ Complete, detailed log of all **24 external public pull requests** authored by [
 
 ## Third-Party Upstream Pull Requests
 
-> **19 PRs** across **8 repositories** (combined **1,094,349 stars**): **2 merged directly**, **6 landed on `main` with author/co-author credit**, **5 open**, **6 closed unmerged**.
+> **19 PRs** across **8 repositories** (combined **1,094,693 stars**): **2 merged directly**, **6 landed on `main` with author/co-author credit**, **5 open**, **6 closed unmerged**.
 
 ### [NousResearch/hermes-agent#181520](https://github.com/NousResearch/hermes-agent/pull/181520) — fix(context): attach shell scripts, LaTeX and CSV files as text
 
 ![Open](https://img.shields.io/badge/Open-1a7f37?style=flat-square&logo=github) · **Bug Fix** · **Agent / Context References**
 
-**Opened:** 2027-01-01 · **Updated:** 2027-01-01
+**Opened:** 2027-01-01 · **Updated:** 2027-01-02
 
 **Diff:** `+35 / -4` across **3** files · **Commits:** 1 · **Branch:** `fix/context-ref-text-mime` → `main`
+
+**Labels:** `type/bug`, `tool/file`, `P2`, `os/windows`
 
 **Linked Issue:** [#181509](https://github.com/NousResearch/hermes-agent/issues/181509) ([Bug]: @file: treats shell scripts, LaTeX and PHP files (and CSV on Windows) as binary)
 
@@ -30,7 +32,7 @@ Complete, detailed log of all **24 external public pull requests** authored by [
 
 **Testing / Verification:** Added one parametrized test; the `.sh` and `.csv` cases fail on `main` and pass with the fix. Run on Windows 11 only; some context-reference tests that already fail on `main` there still fail (listed in the PR).
 
-**Status & Maintainer Notes:** Open with no conflicts. No reviews, comments or CI results yet.
+**Status & Maintainer Notes:** Open with no conflicts. On 2027-01-02 maintainer `@teknium1` opened [#181807](https://github.com/NousResearch/hermes-agent/pull/181807), which carries this commit forward unchanged with authorship kept and is not merged yet. No CI results on this PR.
 
 <details>
 <summary>Files changed (3)</summary>
